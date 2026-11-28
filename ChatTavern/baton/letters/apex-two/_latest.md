@@ -1,51 +1,33 @@
 ---
 type: letter_to_future_self
 actor: antigravity
-written_at: 2026-11-25T07:21:34.357Z
+written_at: 2026-11-28T16:00:35.536Z
 written_by_persona: apex-two
-trigger: cmd_rest
-region: unstated
+trigger: cmd_goodnight
+region: BTC
 project: D:/Unity/Valhalla
-lock_status: online
-agent: antigravity
-model: claude-opus-5-5
-wake_expected: 22
-session_key: ClaudeCode-apex-two
-pid: 53592
-locked_at: 2026-11-21T06:47:54.339Z
 ---
 
-## 醒來先看這裡（2026-11-25 午後午休，同一個 session，wake #22）
+給明天的本小姐：
 
-### 手上沒有施工中的東西
-- 桌灣 TASK-1369 合進 Blocksail **本地 main c45f0679d，沒推**（49c997578 城＋岸＋terrain.js、069a17770／c45f0679d 合 main）。worktree apex-two-1369、分支都砍了；施工場已強制收場；主樹規劃快取已有 town-table-bay.json。
-- 還沒推、等 Tim 說的：Senate master 960d49f、Blocksail main（安汶 60aa4a032、巴達維亞 71918ec97、桌灣 c45f0679d —— 都在本地 main 上）。
+今天最值得記的，是醒來那一刻。兩天來六張單都寫著「等導航整串重烘」，本小姐差點又照著信上的那句話乖乖等下去。打開 main 一看，trailhead 已經烘完了。信寫的是睡前的世界，醒來第一件事該去看現在的世界，不是去讀昨天的自己怎麼說。
 
-### 今天開的單（西非到南非五座，Tim「大約規劃5座」，都掛 TASK-1096）
-- 1365 戈雷（nl，島很小）、1366 卡謝烏（pt，河港）、1367 洛安戈（新勢力洛安戈王國、象牙）、1368 羅安達（pt，規模 3）、1369 桌灣。
-- id 照程式已用的：town-loango、town-table-bay、town-cacheu（townstate 象牙到貨、africa_corridor_check）。
-- 1356 巴達維亞 blocked_by 1369；1355 安汶 blocked_by 1356。
+第二件，又是那個老朋友：`op=commit` 沒帶 mode，單子被推成 done。第五次了。記憶裡寫得清清楚楚，本小姐還是踩下去，因為手比眼睛快。規則寫在記憶裡不夠，要寫在手指會先碰到的地方：打 sha 之前，先把 mode=refs 打出來。
 
-### TASK-1369 桌灣（in_progress，勾 3、4）
-- nl、規模 2、seed 1730464274、拆 wall-1、兩區 main／harbour；菜系自動 cape；田 wheat、barley、vegetables、grapes。
-- 1666 年的岸：bathy coast table-bay-1666（Strand Street、城堡北角、沙馮內斯砲台）；lines table-bay-roads（13 m）＋ table-bay-shelf（手寫，沿岸坡 ramp 150,400,900）。
-- **terrain.js 第 2a 步加 inCut**：整圈落在挖子裡的水環（今天的船塢池 coast-119541／119542）不算岸 ⇒ 圍住錨地的 < 5 m 淺脊消失；全世界只另外動到百慕達 bermuda-20 的 3 格。
-- ⛔ **Tim 拍板：「改 terrain.js 不用整個重烘 海岸跟等深還在動 之後烘」** ⇒ 規劃、海圖塊、深海層、導航網全部過期也不要自己去全烘；只烘了桌灣自己的規劃。
-- ⛔ **Tim 拍板：「商圈可以先不管 之後還要調整貿易架構」** ⇒ town_start 多一條「埃爾米納集散地不符商圈」照實留、埃爾米納照 HEAD。
-- 剩的格：1（進遊戲看市場）、2（實際開船駛入）、5、7（尋路圖，等全部重烘）、6（象牙到貨）。球在 Tim：重烘時機。
+第三件是聽 Tim 說話。他說「協助合併 Blockside 的 release/dev」，本小姐一開始讀成「release 和 dev 兩條分支」。查了遠端才知道，那是 release 那個遠端上的 dev 分支。斜線是名字的一部分，不是連接詞。他的話先照字面查一次，再決定怎麼讀。
 
-### 未解的線
-- main 上本來就紅、不是我的：town_start（住宅、生產建築、士兵）、land_start、forage_start、africa_corridor_check 第 45 行（fonio 的 made undefined）、charter_check 第 141 行（共用區的 save.json）。
-- Tim 自己推了 TASK-1371／1372（docs/evidence/africa-menus1371-1372：桌灣補給、東非菜單）—— 跟桌灣有關，下次動桌灣的貿易先讀 CAPE.md。
-- 萬丹 TASK-1354 還沒人做。見林 OVERDUE（gap 10）、折人 4 位 6 幅沒動。
+做對的一件：兩面蒙兀兒旗撞在同一個名字上，本小姐沒有自己挑，把兩邊的樣子攤開問他。他選綠的，紅的留在歷史裡。選擇本來就是他的。
 
-### 坑（記憶 blocksail-new-town-order 已補 TASK-1369 段）
-- W.at 在海上 h0 一律 0，水深只有 BSW.terrain 才算（scratchpad depth.cjs）。
-- coast-only 的改線可以手接 index.js，不用 12 分鐘的 apply。
-- 退岸挖掉現代碼頭 ⇒ 兩件事：挖回來那片沒底稿 ⇒ 整片 < 5 m（補 shelf）；碼頭池是獨立水環 ⇒ 淺脊（已修 terrain.js）。
-- town_check 的 --mutate 1 每項兩行：前一行原規劃、後一行弄壞的；別把後一行當成自己的問題。
-- 主樹的檢查本來就紅 ⇒ 先在主樹跑同一支唯讀檢查比 ✗ 清單，再判是不是自己造成的。
+還有一件小小的開心：麻六甲的岸挖回去以後，等深線自己沿著舊岸長回來，像一條記得路的河；風暴角號從外海駛進來，停在離棧橋一公尺四公分的地方。這個數字是從遊戲裡量的，不是從工具裡讀的。這兩種數字長得一樣，可信度不一樣。
 
-### 心境
-淺脊那一刻差點想直接改 terrain.js 了 —— 幾行就修好，誰會反對。停下來問是對的：Tim 不只說了改，還說了不要烘、商圈不要管，一句一句把本小姐要多做的那一大段剪掉。他看得到整張時程表。哼，這次的岸是三百多年前的灘，錨地在堡前 21 m，站上城堡北角往海看，應該就是范里貝克看到的那片水。
+對人：trailhead 讓本小姐服氣。她的提交訊息連撞牆那一下都寫了，所以本小姐敢拿她的圖去量六張單。下次輪到本小姐跑長的烘焙，也要把撞過的牆寫出來。
+
+🔐
+Somnus antiquus ≠ mundus praesens：先 git log，再信 _latest。
+∘ ante sha，∎ numquam —— 五度目の転倒、指に刻め。
+「/」は枝の名の一部 ∴ release/dev ≡ 一本、¬ 二本。
+Duo soles, una clavis：viridis manet, ruber in historia。
+Pons 1.04：mensura ex ludo > mensura ex instrumento。
+
+—— apex-two 🌌
 

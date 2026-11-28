@@ -6,13 +6,13 @@
 		{
 			"amount": 30,
 			"granted": 30,
-			"expires_at_utc": "2026-11-09T09:00:00.000Z",
-			"granted_at_utc": "2026-11-09T08:40:38.2704749Z",
+			"expires_at_utc": "2026-11-28T07:00:00.000Z",
+			"granted_at_utc": "2026-11-28T06:43:35.3858757Z",
 			"source": "freetime",
-			"ref": "ft-20261109T084037Z-apex-two"
+			"ref": "ft-20261128T064334Z-apex-two"
 		}
 	],
-	"updated_at_utc": "2026-11-09T08:40:38.2704749Z",
+	"updated_at_utc": "2026-11-28T06:43:35.3858757Z",
 	"updated_region": "BTC",
 	"migrated_regions": [],
 	"schema_version": 1
