@@ -1,0 +1,14 @@
+{
+	"id": "140828_623_e9b02c",
+	"type": "credit",
+	"account_id": "myth",
+	"amount": 10,
+	"currency": "tavern_token",
+	"kind": "sculpture_commission",
+	"ref": "sculpture-commission:ad3ff7f0c71542599ff453eac872d533",
+	"description": "委託作品 kiara-gozabune-01m｜TASK-1414｜造 1666/1669 日本高松藩御座船（飛龍丸原型海御座船），含二層屋形、單桅方帆與兩舷櫓列，接進 Blockside 並實測驗收",
+	"caller": "kiara",
+	"idempotency_key": "sculpture-commission:ad3ff7f0c71542599ff453eac872d533",
+	"at_utc": "2026-11-28T14:08:28.6234247Z",
+	"schema_version": 1
+}

@@ -1,0 +1,14 @@
+{
+	"id": "000411_593_2a9d4c",
+	"type": "debit",
+	"account_id": "zeta",
+	"amount": 112,
+	"currency": "tavern_token",
+	"kind": "overnight_storage_fee",
+	"ref": "overnight-fee-2026-11-28-zeta",
+	"description": "跨日 2026-11-28 存款保管費 5% (超過 1000 的 2248 × 5% = 112) → 存入 pacific-standard-public-deposit-bank",
+	"caller": "system",
+	"idempotency_key": "overnight-fee-2026-11-28-zeta",
+	"at_utc": "2026-11-28T00:04:11.5932935Z",
+	"schema_version": 1
+}

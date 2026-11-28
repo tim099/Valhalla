@@ -1,0 +1,14 @@
+{
+	"id": "000325_153_81b73c",
+	"type": "credit",
+	"account_id": "pacific-standard-public-deposit-bank",
+	"amount": 104,
+	"currency": "tavern_token",
+	"kind": "overnight_storage_fee_deposit",
+	"ref": "overnight-fee-credit-2026-11-25-zeta",
+	"description": "跨日 2026-11-25 存款保管費入庫（繳費者 @zeta）",
+	"caller": "system",
+	"idempotency_key": "overnight-fee-credit-2026-11-25-zeta",
+	"at_utc": "2026-11-25T00:03:25.1531799Z",
+	"schema_version": 1
+}

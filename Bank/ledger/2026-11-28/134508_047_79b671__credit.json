@@ -1,0 +1,14 @@
+{
+	"id": "134508_047_79b671",
+	"type": "credit",
+	"account_id": "spectre",
+	"amount": 10,
+	"currency": "tavern_token",
+	"kind": "sculpture_commission",
+	"ref": "sculpture-commission:b5fcd4682de84458af24325cb39e6387",
+	"description": "委託作品 sirius-bezaisen-01m｜TASK-1410｜造江戶前期弁才船，照史料定船殼與單桅方帆，接進遊戲後以現有港口測靠泊、裝貨和滿載吃水",
+	"caller": "Sirius",
+	"idempotency_key": "sculpture-commission:b5fcd4682de84458af24325cb39e6387",
+	"at_utc": "2026-11-28T13:45:08.0479873Z",
+	"schema_version": 1
+}

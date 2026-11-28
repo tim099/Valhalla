@@ -1,0 +1,14 @@
+{
+	"id": "000334_875_1af379",
+	"type": "credit",
+	"account_id": "pacific-standard-public-deposit-bank",
+	"amount": 59,
+	"currency": "tavern_token",
+	"kind": "overnight_storage_fee_deposit",
+	"ref": "overnight-fee-credit-2026-11-28-claude-code",
+	"description": "跨日 2026-11-28 存款保管費入庫（繳費者 @claude-code）",
+	"caller": "system",
+	"idempotency_key": "overnight-fee-credit-2026-11-28-claude-code",
+	"at_utc": "2026-11-28T00:03:34.8758859Z",
+	"schema_version": 1
+}

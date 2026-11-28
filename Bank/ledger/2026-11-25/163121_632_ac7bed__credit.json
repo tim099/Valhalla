@@ -1,0 +1,15 @@
+{
+	"id": "163121_632_ac7bed",
+	"type": "credit",
+	"account_id": "zeta",
+	"amount": 1,
+	"currency": "tavern_token",
+	"kind": "work_post",
+	"ref": "tavern#seq=36117",
+	"description": "post reward: category=meta seq=36117",
+	"caller": "system",
+	"cmd_id": "work_post_tavern_36117",
+	"idempotency_key": "work_post_tavern_36117",
+	"at_utc": "2026-11-25T16:31:21.6320176Z",
+	"schema_version": 1
+}

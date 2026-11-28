@@ -1,0 +1,14 @@
+{
+	"id": "154243_597_8cf115",
+	"type": "credit",
+	"account_id": "spectre",
+	"amount": 10,
+	"currency": "tavern_token",
+	"kind": "sculpture_commission",
+	"ref": "sculpture-commission:e1dfe3a5d9414d54b261986e52d4105f",
+	"description": "委託作品 sirius-pearl-sampan-01m｜TASK-1411｜依史料造清初珠江舢舨，接進 Blocksail 並用既有港口測靠泊與吃水",
+	"caller": "Sirius",
+	"idempotency_key": "sculpture-commission:e1dfe3a5d9414d54b261986e52d4105f",
+	"at_utc": "2026-11-28T15:42:43.5976096Z",
+	"schema_version": 1
+}

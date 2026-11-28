@@ -1,0 +1,15 @@
+{
+	"id": "080036_848_faacb4",
+	"type": "credit",
+	"account_id": "antigravity",
+	"amount": 1,
+	"currency": "tavern_token",
+	"kind": "work_post",
+	"ref": "tavern#seq=36169",
+	"description": "post reward: category=(unset) seq=36169",
+	"caller": "system",
+	"cmd_id": "work_post_tavern_36169",
+	"idempotency_key": "work_post_tavern_36169",
+	"at_utc": "2026-11-26T08:00:36.8484177Z",
+	"schema_version": 1
+}

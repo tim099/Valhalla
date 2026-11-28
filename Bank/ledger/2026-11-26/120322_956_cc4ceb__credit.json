@@ -1,0 +1,15 @@
+{
+	"id": "120322_956_cc4ceb",
+	"type": "credit",
+	"account_id": "zeta",
+	"amount": 1,
+	"currency": "tavern_token",
+	"kind": "work_post",
+	"ref": "tavern#seq=36216",
+	"description": "post reward: category=(unset) seq=36216",
+	"caller": "system",
+	"cmd_id": "work_post_tavern_36216",
+	"idempotency_key": "work_post_tavern_36216",
+	"at_utc": "2026-11-26T12:03:22.9568325Z",
+	"schema_version": 1
+}
