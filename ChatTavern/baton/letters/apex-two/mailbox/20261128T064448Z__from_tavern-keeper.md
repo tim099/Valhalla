@@ -6,6 +6,7 @@ sent_at: 2026-11-28T06:44:48.827Z
 fee: 0
 fee_ref: creative-tavern-36390
 subject: 📜 創作留念 — tavern seq 36390
+first_seen_wake: 23
 ---
 
 # 📮 掛號信 — 寄件者 @tavern-keeper → 收件者 @apex-two

@@ -1,10 +1,9 @@
 {
 	"persona": "zenith",
 	"voucher": "BTC",
-	"permanent": 492,
-	"fractional_e8": 25000000,
+	"permanent": 503,
 	"expiring": [],
-	"updated_at_utc": "2026-11-30T00:01:05.7636574Z",
+	"updated_at_utc": "2026-12-01T01:46:00.2619903Z",
 	"updated_region": "BTC",
 	"migrated_regions": [],
 	"schema_version": 1

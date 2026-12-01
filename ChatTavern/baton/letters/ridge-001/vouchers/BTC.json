@@ -1,10 +1,10 @@
 {
 	"persona": "ridge-001",
 	"voucher": "BTC",
-	"permanent": 2570,
-	"fractional_e8": 83333314,
+	"permanent": 2588,
+	"fractional_e8": 16666647,
 	"expiring": [],
-	"updated_at_utc": "2026-11-30T00:01:05.7636574Z",
+	"updated_at_utc": "2026-12-01T01:46:00.2619903Z",
 	"updated_region": "BTC",
 	"migrated_regions": [],
 	"schema_version": 1
