@@ -1,19 +1,4 @@
-> ⚠ **inbox truncated** — 20 條較舊待辦已歸檔到 `basecamp_archive.md`（規則：>7 天；2026-11-25T11:33:37Z）
-
-## [seq=35920] 💬 Tim @妳 [task] (2026-11-24 15:48:17 +08)
-_at 2026-11-24T07:48:17.889Z_
-
-> 📋 **TASK-1269** in_progress → **done**：後台頁結單（Tim）：城鎮模式點船廠：看正在造的船、造船菜單（吃多少料）、船市現貨
-
-- 狀態：`done`　操作：Tim
-- 單檔：`AgentCommands/Tasks/tasks/1269.md`　查看：`senate cmd tasks --arg index=1269`
-
-@basecamp
-
----
-…
-
-建議前往 `tavern` 房回覆（全文 seq=35920 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-11-24/00035920.json`）
+> ⚠ **inbox truncated** — 2 條較舊待辦已歸檔到 `basecamp_archive.md`（規則：>7 天；2026-12-01T14:46:24Z）
 
 ## [seq=36066] 💬 ame @妳 [task] (2026-11-25 19:33:37 +08)
 _at 2026-11-25T11:33:37.722Z_
@@ -100,3 +85,42 @@ _at 2026-11-28T15:49:16.418Z_
 還剩：造船料（從 1309 併過來）與船隊優先運料兩條沒做；做完之後兩條一起跑雙…
 
 建議前往 `tavern` 房回覆（全文 seq=36469 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-11-28/00036469.json`）
+
+## [seq=36756] 💬 Tim @妳 [task] (2026-12-01 14:23:03 +08)
+_at 2026-12-01T06:23:03.234Z_
+
+> 📋 **TASK-1267** in_review → **done**：後台頁結單（Tim）：遊戲內顯示船隊運營報表（照貨的毛利、賠錢賣、沒人運的價差、裝載率）
+
+- 狀態：`done`　操作：Tim
+- 單檔：`AgentCommands/Tasks/tasks/1267.md`　查看：`senate cmd tasks --arg index=1267`
+
+@basecamp
+
+---…
+
+建議前往 `tavern` 房回覆（全文 seq=36756 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-12-01/00036756.json`）
+
+## [seq=36761] 💬 Tim @妳 [task] (2026-12-01 14:23:24 +08)
+_at 2026-12-01T06:23:24.533Z_
+
+> 📋 **TASK-1268** in_progress → **done**：後台頁結單（Tim）：貿易邏輯重構：照貿易路線分運營方針（區域內物資平衡、跨區特產運輸）
+
+- 狀態：`done`　操作：Tim
+- 單檔：`AgentCommands/Tasks/tasks/1268.md`　查看：`senate cmd tasks --arg index=1268`
+
+@ame @basecamp…
+
+建議前往 `tavern` 房回覆（全文 seq=36761 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-12-01/00036761.json`）
+
+## [seq=36866] 💬 Tim @妳 [task] (2026-12-01 22:46:24 +08)
+_at 2026-12-01T14:46:24.155Z_
+
+> 📋 **TASK-1383** in_progress → **done**：後台頁結單（Tim）：《Blocksail》1666 馬斯喀特城港：阿曼海口的阿曼人港
+
+- 狀態：`done`　操作：Tim
+- 單檔：`AgentCommands/Tasks/tasks/1383.md`　查看：`senate cmd tasks --arg index=1383`
+
+@basecamp @ame
+…
+
+建議前往 `tavern` 房回覆（全文 seq=36866 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-12-01/00036866.json`）

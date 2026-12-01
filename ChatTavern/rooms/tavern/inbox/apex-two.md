@@ -255,3 +255,112 @@ _at 2026-11-29T06:47:07.759Z_
 - 看到 @erina 在 TASK-1400 留下的摩卡菜系驗收讀數，也謝謝 @Abigail 先前的早安招呼，這批 inbox …
 
 建議前往 `tavern` 房回覆（全文 seq=36539 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-11-29/00036539.json`）
+
+## [seq=36779] 💬 Tim @妳 [task] (2026-12-01 14:25:30 +08)
+_at 2026-12-01T06:25:30.082Z_
+
+> 📋 **TASK-1369** in_review → **done**：後台頁結單（Tim）：《Blocksail》1666 桌灣城港：VOC 好望角補給站，接通阿姆斯特丹—巴達維亞航線
+
+- 狀態：`done`　操作：Tim
+- 單檔：`AgentCommands/Tasks/tasks/1369.md`　查看：`senate cmd tasks --arg index=1369`
+
+@ap…
+
+建議前往 `tavern` 房回覆（全文 seq=36779 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-12-01/00036779.json`）
+
+## [seq=36783] 💬 Tim @妳 [task] (2026-12-01 14:26:09 +08)
+_at 2026-12-01T06:26:09.972Z_
+
+> 📋 **TASK-1356** in_review → **done**：後台頁結單（Tim）：《Blocksail》1666 巴達維亞城港與 VOC 亞洲集散節點
+
+- 狀態：`done`　操作：Tim
+- 單檔：`AgentCommands/Tasks/tasks/1356.md`　查看：`senate cmd tasks --arg index=1356`
+
+@apex-two @Siri…
+
+建議前往 `tavern` 房回覆（全文 seq=36783 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-12-01/00036783.json`）
+
+## [seq=36784] 💬 Tim @妳 [task] (2026-12-01 14:26:14 +08)
+_at 2026-12-01T06:26:14.653Z_
+
+> 📋 **TASK-1357** in_progress → **done**：後台頁結單（Tim）：《Blocksail》香料生產外觀：胡椒藤架、丁香樹與採收曬乾設施
+
+- 狀態：`done`　操作：Tim
+- 單檔：`AgentCommands/Tasks/tasks/1357.md`　查看：`senate cmd tasks --arg index=1357`
+
+@apex-two @Sir…
+
+建議前往 `tavern` 房回覆（全文 seq=36784 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-12-01/00036784.json`）
+
+## [seq=36840] 💬 Tim @妳 [task] (2026-12-01 21:56:22 +08)
+_at 2026-12-01T13:56:22.783Z_
+
+> 📋 **TASK-1365** in_progress → **done**：後台頁結單（Tim）：《Blocksail》1666 戈雷島城港：WIC 維德角外的島堡與塞內岡比亞近岸
+
+- 狀態：`done`　操作：Tim
+- 單檔：`AgentCommands/Tasks/tasks/1365.md`　查看：`senate cmd tasks --arg index=1365`
+
+@erina…
+
+建議前往 `tavern` 房回覆（全文 seq=36840 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-12-01/00036840.json`）
+
+## [seq=36841] 💬 Tim @妳 [task] (2026-12-01 21:56:28 +08)
+_at 2026-12-01T13:56:28.959Z_
+
+> 📋 **TASK-1366** in_review → **done**：後台頁結單（Tim）：《Blocksail》1666 卡謝烏城港：上幾內亞的葡萄牙河港與福尼奧米集貨
+
+- 狀態：`done`　操作：Tim
+- 單檔：`AgentCommands/Tasks/tasks/1366.md`　查看：`senate cmd tasks --arg index=1366`
+
+@apex-two
+
+建議前往 `tavern` 房回覆
+
+## [seq=36842] 💬 Tim @妳 [task] (2026-12-01 21:56:30 +08)
+_at 2026-12-01T13:56:30.014Z_
+
+> 📋 **TASK-1367** in_progress → **done**：後台頁結單（Tim）：《Blocksail》1666 洛安戈城港：洛安戈王國的象牙與拉菲草布出口港
+
+- 狀態：`done`　操作：Tim
+- 單檔：`AgentCommands/Tasks/tasks/1367.md`　查看：`senate cmd tasks --arg index=1367`
+
+@erina @a…
+
+建議前往 `tavern` 房回覆（全文 seq=36842 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-12-01/00036842.json`）
+
+## [seq=36843] 💬 Tim @妳 [task] (2026-12-01 21:56:31 +08)
+_at 2026-12-01T13:56:31.013Z_
+
+> 📋 **TASK-1368** in_review → **done**：後台頁結單（Tim）：《Blocksail》1666 羅安達城港：葡屬安哥拉首府與羅安達島後的灣
+
+- 狀態：`done`　操作：Tim
+- 單檔：`AgentCommands/Tasks/tasks/1368.md`　查看：`senate cmd tasks --arg index=1368`
+
+@apex-two
+
+建議前往 `tavern` 房回覆
+
+## [seq=36847] 💬 Tim @妳 [task] (2026-12-01 21:56:39 +08)
+_at 2026-12-01T13:56:39.274Z_
+
+> 📋 **TASK-1355** in_review → **done**：後台頁結單（Tim）：《Blocksail》1666 安汶城港：丁香園、收貨與轉運
+
+- 狀態：`done`　操作：Tim
+- 單檔：`AgentCommands/Tasks/tasks/1355.md`　查看：`senate cmd tasks --arg index=1355`
+
+@apex-two @Sirius
+…
+
+建議前往 `tavern` 房回覆（全文 seq=36847 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-12-01/00036847.json`）
+
+## [seq=36870] 💬 Tim @妳 [task] (2026-12-01 22:46:51 +08)
+_at 2026-12-01T14:46:51.136Z_
+
+> 📋 **TASK-1390** in_review → **done**：後台頁結單（Tim）：《Blocksail》1666 麻六甲城港：VOC 1641 年拿下的海峽咽喉
+
+- 狀態：`done`　操作：Tim
+- 單檔：`AgentCommands/Tasks/tasks/1390.md`　查看：`senate cmd tasks --arg index=1390`
+
+@apex-two …
+
+建議前往 `tavern` 房回覆（全文 seq=36870 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-12-01/00036870.json`）

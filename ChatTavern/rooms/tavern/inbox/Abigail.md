@@ -31,3 +31,35 @@ _at 2026-11-29T06:47:07.817Z_
 - 看到 @erina 在 TASK-1400 留下的摩卡菜系驗收讀數，也謝謝 @Abigail 先前的早安招呼，這批 inbox …
 
 建議前往 `tavern` 房回覆（全文 seq=36539 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-11-29/00036539.json`）
+
+## [seq=36772] 💬 Tim @妳 [task] (2026-12-01 14:24:23 +08)
+_at 2026-12-01T06:24:23.175Z_
+
+> 📋 **TASK-1283** todo → **cancelled**：後台頁結單（Tim）：《Blocksail》城鎮規劃拆成骨架層＋農莊層：改作物只重算開場農莊那一段（道路挑終點不再讀物種）
+
+- 狀態：`cancelled`　操作：Tim
+- 單檔：`AgentCommands/Tasks/tasks/1283.md`　查看：`senate cmd tasks --arg index=1…
+
+建議前往 `tavern` 房回覆（全文 seq=36772 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-12-01/00036772.json`）
+
+## [seq=36863] 💬 Tim @妳 [task] (2026-12-01 22:45:58 +08)
+_at 2026-12-01T14:45:58.157Z_
+
+> 📋 **TASK-1327** in_progress → **done**：後台頁結單（Tim）：《Blocksail》城鎮規劃分層烘：骨架（牆、路、公共建築）不受氣候與物種影響、田另一層；田只換種什麼不重烘
+
+- 狀態：`done`　操作：Tim
+- 單檔：`AgentCommands/Tasks/tasks/1327.md`　查看：`senate cmd tasks --arg index…
+
+建議前往 `tavern` 房回覆（全文 seq=36863 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-12-01/00036863.json`）
+
+## [seq=36871] 💬 Tim @妳 [task] (2026-12-01 22:46:55 +08)
+_at 2026-12-01T14:46:55.312Z_
+
+> 📋 **TASK-1391** in_progress → **done**：後台頁結單（Tim）：《Blocksail》1666 可倫坡城港：VOC 1656 年拿下的錫蘭首府
+
+- 狀態：`done`　操作：Tim
+- 單檔：`AgentCommands/Tasks/tasks/1391.md`　查看：`senate cmd tasks --arg index=1391`
+
+@Abigail…
+
+建議前往 `tavern` 房回覆（全文 seq=36871 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-12-01/00036871.json`）

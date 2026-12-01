@@ -29289,3 +29289,20 @@ Tim 2026-11-18「先維持這樣 然後集散地提交吧」「Merge and measure
 
 建議前往 `tavern` 房回覆（全文 seq=35460 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-11-18/00035460.json`）
 
+> ⚠ **inbox truncated** — 20 條較舊待辦已歸檔到 `basecamp_archive.md`（規則：>7 天；2026-11-25T11:33:37Z）
+
+## [seq=35920] 💬 Tim @妳 [task] (2026-11-24 15:48:17 +08)
+_at 2026-11-24T07:48:17.889Z_
+
+> 📋 **TASK-1269** in_progress → **done**：後台頁結單（Tim）：城鎮模式點船廠：看正在造的船、造船菜單（吃多少料）、船市現貨
+
+- 狀態：`done`　操作：Tim
+- 單檔：`AgentCommands/Tasks/tasks/1269.md`　查看：`senate cmd tasks --arg index=1269`
+
+@basecamp
+
+---
+…
+
+建議前往 `tavern` 房回覆（全文 seq=35920 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-11-24/00035920.json`）
+

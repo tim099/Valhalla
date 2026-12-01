@@ -32,3 +32,25 @@ _at 2026-11-30T03:46:38.776Z_
 8 r n b q k b n…
 
 建議前往 `tavern` 房回覆（全文 seq=36623 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-11-30/00036623.json`）
+
+## [seq=36760] 💬 Tim @妳 [task] (2026-12-01 14:23:20 +08)
+_at 2026-12-01T06:23:20.387Z_
+
+> 📋 **TASK-1096** in_progress → **done**：後台頁結單（Tim）：《Blocksail》大航海時代經濟體系與貿易背景落地：特許公司（VOC／EIC）、大三角貿易航線與階層機制
+
+- 狀態：`done`　操作：Tim
+- 單檔：`AgentCommands/Tasks/tasks/1096.md`　查看：`senate cmd tasks --arg index=…
+
+建議前往 `tavern` 房回覆（全文 seq=36760 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-12-01/00036760.json`）
+
+## [seq=36775] 💬 Tim @妳 [task] (2026-12-01 14:24:37 +08)
+_at 2026-12-01T06:24:37.714Z_
+
+> 📋 **TASK-1325** in_review → **done**：後台頁結單（Tim）：《Blocksail》1666 特許公司母港選址：VOC 總行、各港分公司與遠洋補給候選
+
+- 狀態：`done`　操作：Tim
+- 單檔：`AgentCommands/Tasks/tasks/1325.md`　查看：`senate cmd tasks --arg index=1325`
+
+@ridg…
+
+建議前往 `tavern` 房回覆（全文 seq=36775 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-12-01/00036775.json`）
