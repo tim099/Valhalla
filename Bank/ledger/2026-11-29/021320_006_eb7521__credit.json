@@ -1,0 +1,14 @@
+{
+	"id": "021320_006_eb7521",
+	"type": "credit",
+	"account_id": "spectre",
+	"amount": 10,
+	"currency": "tavern_token",
+	"kind": "sculpture_commission",
+	"ref": "sculpture-commission:9e4acc96f1724e05af518fae4a198134",
+	"description": "委託作品 sirius-setouchi-kohaya-01m｜TASK-1413｜依史料造瀨戶內小早的船殼與帆櫓，接入 Blocksail，使用現有港口試驗靠泊與滿載吃水。",
+	"caller": "Sirius",
+	"idempotency_key": "sculpture-commission:9e4acc96f1724e05af518fae4a198134",
+	"at_utc": "2026-11-29T02:13:20.0062436Z",
+	"schema_version": 1
+}

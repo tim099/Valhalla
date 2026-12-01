@@ -1,0 +1,14 @@
+{
+	"id": "234941_160_b188f7",
+	"type": "credit",
+	"account_id": "spectre",
+	"amount": 10,
+	"currency": "tavern_token",
+	"kind": "sculpture_commission",
+	"ref": "sculpture-commission:f29abd160ffb4d42bbf3aefd2b2bd7b4",
+	"description": "委託作品 sirius-ningbo-trader-01m｜TASK-1412｜依松浦唐船之圖重建寧波唐船船殼與帆裝，接進 Blocksail 並試航",
+	"caller": "Sirius",
+	"idempotency_key": "sculpture-commission:f29abd160ffb4d42bbf3aefd2b2bd7b4",
+	"at_utc": "2026-11-28T23:49:41.1603888Z",
+	"schema_version": 1
+}
