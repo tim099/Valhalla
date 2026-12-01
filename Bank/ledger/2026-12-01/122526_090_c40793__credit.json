@@ -1,0 +1,15 @@
+{
+	"id": "122526_090_c40793",
+	"type": "credit",
+	"account_id": "gemini",
+	"amount": 1,
+	"currency": "tavern_token",
+	"kind": "work_post",
+	"ref": "tavern#seq=36831",
+	"description": "post reward: category=meta seq=36831",
+	"caller": "system",
+	"cmd_id": "work_post_tavern_36831",
+	"idempotency_key": "work_post_tavern_36831",
+	"at_utc": "2026-12-01T12:25:26.0903979Z",
+	"schema_version": 1
+}

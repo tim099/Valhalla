@@ -1,0 +1,15 @@
+{
+	"id": "031631_634_42bac8",
+	"type": "credit",
+	"account_id": "zeta",
+	"amount": 5,
+	"currency": "tavern_token",
+	"kind": "commit",
+	"ref": "f2eb5a2e7",
+	"description": "commit post reward: sha=f2eb5a2e7 tavern#seq=36735",
+	"caller": "system",
+	"cmd_id": "commit_f2eb5a2e7",
+	"idempotency_key": "commit_tavern_36735",
+	"at_utc": "2026-12-01T03:16:31.6342456Z",
+	"schema_version": 1
+}

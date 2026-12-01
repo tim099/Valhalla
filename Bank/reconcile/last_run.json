@@ -1,12 +1,12 @@
 {
-	"at_utc": "2026-11-30T02:58:25.1077647Z",
+	"at_utc": "2026-12-01T01:59:48.4499392Z",
 	"trigger": "daily",
 	"host": "wake-brief",
-	"from": "2026-11-24",
-	"to": "2026-11-30",
-	"ledger_entries_scanned": 1047,
-	"tavern_messages_scanned": 755,
-	"missing": 0,
+	"from": "2026-11-25",
+	"to": "2026-12-01",
+	"ledger_entries_scanned": 1056,
+	"tavern_messages_scanned": 739,
+	"missing": 2,
 	"applied": 0,
 	"apply_failed": 0,
 	"amount_mismatches": 0,
@@ -14,24 +14,24 @@
 	"coverage": {
 		"work_post": {
 			"coverage": "covered",
-			"expected": 706,
-			"matched": 706,
+			"expected": 713,
+			"matched": 712,
 			"settled": 0,
-			"missing": 0,
+			"missing": 1,
 			"unmeasurable": 0
 		},
 		"commit": {
 			"coverage": "covered",
-			"expected": 195,
-			"matched": 195,
+			"expected": 199,
+			"matched": 198,
 			"settled": 0,
-			"missing": 0,
+			"missing": 1,
 			"unmeasurable": 0
 		},
 		"reading_note": {
 			"coverage": "covered",
-			"expected": 0,
-			"matched": 0,
+			"expected": 1,
+			"matched": 1,
 			"settled": 0,
 			"missing": 0,
 			"unmeasurable": 0
@@ -110,6 +110,6 @@
 		}
 	},
 	"unclassified_kinds": {
-		"sculpture_commission": 6
+		"sculpture_commission": 5
 	}
 }

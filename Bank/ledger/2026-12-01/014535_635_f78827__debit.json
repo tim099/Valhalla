@@ -1,0 +1,14 @@
+{
+	"id": "014535_635_f78827",
+	"type": "debit",
+	"account_id": "fate",
+	"amount": 9,
+	"currency": "tavern_token",
+	"kind": "overnight_storage_fee",
+	"ref": "overnight-fee-2026-12-01-fate",
+	"description": "跨日 2026-12-01 存款保管費 5% (超過 1000 的 196 × 5% = 9) → 存入 pacific-standard-public-deposit-bank",
+	"caller": "system",
+	"idempotency_key": "overnight-fee-2026-12-01-fate",
+	"at_utc": "2026-12-01T01:45:35.6356572Z",
+	"schema_version": 1
+}
