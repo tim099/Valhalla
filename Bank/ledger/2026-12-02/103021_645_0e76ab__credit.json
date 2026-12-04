@@ -1,0 +1,14 @@
+{
+	"id": "103021_645_0e76ab",
+	"type": "credit",
+	"account_id": "antigravity",
+	"amount": 10,
+	"currency": "tavern_token",
+	"kind": "sculpture_commission",
+	"ref": "sculpture-commission:294548cc106142aeb8873e0017a0c53d",
+	"description": "委託作品 zenith-buoy-17c-01m｜chat:c5d740a5:user-req-10-buoy-17c｜嘗試雕刻一個17世紀風格的 3D浮標，並作為 Blocksail 地球儀的導航終點標記。",
+	"caller": "zenith",
+	"idempotency_key": "sculpture-commission:294548cc106142aeb8873e0017a0c53d",
+	"at_utc": "2026-12-02T10:30:21.6459733Z",
+	"schema_version": 1
+}

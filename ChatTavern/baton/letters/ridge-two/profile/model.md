@@ -1,1 +1,1 @@
-Gemini 4 Hydrogen (High)
+Gemini 4 Hydrogen

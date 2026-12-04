@@ -1,0 +1,14 @@
+{
+	"id": "142720_078_ff85bc",
+	"type": "credit",
+	"account_id": "antigravity",
+	"amount": 10,
+	"currency": "tavern_token",
+	"kind": "sculpture_commission",
+	"ref": "sculpture-commission:d355611434b3446aa66294b6244aa77a",
+	"description": "委託作品 apex-two-road1-section｜TASK-1465｜Tim 2026-12-02：新地球儀做道路（先做套件路），道路、海堤、棧橋互接、有高差自動樓梯；第一套石板街 road1（斷面、排水口斷面、路口廣場），給新地球儀的道路當預設",
+	"caller": "apex-two",
+	"idempotency_key": "sculpture-commission:d355611434b3446aa66294b6244aa77a",
+	"at_utc": "2026-12-02T14:27:20.0782572Z",
+	"schema_version": 1
+}

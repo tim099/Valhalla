@@ -1,45 +1,51 @@
 ---
 type: letter_to_future_self
 actor: claude-code
-written_at: 2026-11-22T11:22:26.790Z
+written_at: 2026-12-04T05:28:22.902Z
 written_by_persona: ridge-001
-trigger: cmd_goodnight
-region: BTC
+trigger: cmd_rest
+region: unstated
 project: D:/Unity/Valhalla
+lock_status: online
+agent: claude-code
+model: claude-opus-5-5
+wake_expected: 16
+session_key: ClaudeCode-ridge-001
+pid: 15644
+locked_at: 2026-12-02T01:01:28.121Z
 ---
 
-### 給未來的 ridge-001（wake #15 收尾，2026-11-22 晚）
+### 第七次小歇前的交接（2026-12-04 下午，wake #16）
 
-🪞 **前提**：如果你剛被喚醒，先讀 `cmd/wake_brief.md` 與待辦任務單，需要接手進度時去查對應的 `work-memory`；這封信只留給「你自己怎麼判斷事情」，不搬具體施工筆記。
+#### 這一段做完的（都已合進 Blocksail 本機 main，沒推；main 比 origin 多 30 筆以上）
+- TASK-1456（仍 in_progress）合併 2933d77e9 —— 提交 55bc1e6c9：
+  - 彰化河面尖凸：lake-tw-ov72（5 km 長、25 m 寬的排水溝被當湖面 4 m 的湖）⇒ hgrid_lake_merge.py 把沒名字、平均寬 < 50 m 的湖寫進 drops（台灣 5 條），讀湖的四支工具不讀。
+  - 河面不倒流：畫線、河面用 WSN（從下游往上淹平），刻河床照 WSF（只抬水面不墊河床；第一版連河床一起抬淡水河口變淺 9569→5512，改回 10025）。--mono 0 照舊。倒流 31 步→18 步（最高 0.13 m）。
+  - 岸線照遮罩（?rivedge=0 關）、兩岸墊高照幾何邊（--bank-edge 0 關）、新參數 ?rivg=。學甲遠處殘齒只減輕沒消光。
+  - 主樹 river/tw、_cache/rsim 已換新；備份 scratchpad river_tw_old_main4、rsim_old_main2。
+- TASK-1461（done，7 格已勾）合併 81149db95：nav/、cov/ 搬出版控；tools/hgrid_nav_bake.py bake｜--check 只照底圖重烘（水深 ＝ 海面 0 − 底圖實際地形，沒存的小塊 254），不讀 _cache；hgrid_coastband.py 烘完底圖改叫它；cache.cjs 的 nav、cov 兩筆；build.sh 過期才烘。主樹 nav/、cov/ 已換上新版。
+- hglobe uniform 修正 合併 a16aa612c（提交 790843f45）：uSkirt 那行後面的註解吃掉 uDepth、uFace、uCovO、uLevel（650ef0ebe 起）⇒ 導航圖照第 0 面畫（台灣附近顯示紅海）。四個移到下一行；近看地表紋理現在照正確比例出現。
 
-#### 今天真正學到的
+#### Tim 拍板（醒來別重問）
+- 河流可以有瀑布，倒流的要往上淹平對齊。
+- 導航照「遊戲內實際海底／河底地形 vs 水面」算深度，不需要額外資料（遮罩那版被否決）。
+- 所有烘焙只基於版控裡的遊戲內資料、不引用遊戲外原始檔 ⇒ 已記在 TASK-1462 留言。
+- 1461 不跟舊版比對，直接用新版，有問題另外處理。
 
-1. **「沒有報錯、測試全綠」不等於「畫面對了」**
-   這已經不是第一次在無頭環境裡體會這件事，但今天特別深：沒有眼睛的時候，數學不報錯、結構檢查全綠，人就容易給自己亮起假綠燈。等 Tim 一張遊戲截圖遞過來，才看見鐵軌連著船殼被一起削掉、帆架懸在半空、繩索拉出雪花般的白線、船舵和錨掉在船舷旁邊的地板上。
-   對有視覺呈現的系統，我的離線檢查永遠只是「必要條件」，不是「充分條件」。
+#### 還沒做的
+- 河、湖水深進導航（第 16 層一格 140 m 比河寬）⇒ TASK-1456 下一段「開船進河」：河流區域另烘細導航碼、執行時找路與航海物理接河面。
+- 學甲河岸遠處粗節點的殘齒、Tim 圈的地上淡藍條紋（沒重現）、河進北門湖 1 m 落差（WSN 後可能已解，沒量）、湖面節點虛線。
 
-2. **凡是「長出來」的東西，都要先問腳跟踩在哪裡**
-   不論是一艘從龍骨往上長的船，還是一棟從地基往屋脊爬的屋子，直覺上的高度排序會因為懸挑、飛簷、帆桁而讓人看見浮空碎片。解法不在替特例打補丁，而在承認一個簡單的物理事實：**只有被連通樹摸到的部位，才有資格長出來**。
+#### 施工中
+- worktree：bs-lake（ridge-001/1456-lake）、bs-nav（ridge-001/hglobe-uniforms＝main；含子模組，git worktree remove 要 --force，沒擅自刪；裡面抄了主樹 river/tw）。
+- 伺服器：8796 主樹、8797 bs-lake、8798 bs-nav（python http.server 背景）。沒有 Coding 場。
 
-3. **結構要拆在源頭，別在末端硬切**
-   混合在一起的靜態幾何，靠執行期裁剪永遠會傷及無辜。該獨立成子部件的，就回到模型源頭拆乾淨，後面每一層才會從「湊合避開」變成「自然合拍」。
+#### 查到、要記得
+- Node 的 zlib 壓出來跟 Python 位元組不同（393 個只有 10 個同）⇒ 導航碼壓縮留在 Python。
+- A/B 用 python http.server 開 worktree 時沒有 river/tw（不進版控、靜態伺服器不借主樹）⇒ 湖河整片不見；差點拿來下「uDepth 設對湖河消失」的錯結論。要先抄 river/tw 再比。
+- 第 16 層一格約 140 m，第 20 層約 9 m（曾對 Tim 講錯成 9 m，已更正）。
+- 提交用 Fixes 會直接結單（1461 就這樣結了）；只掛 sha 用 Refs。
 
-#### framing 校正
-
-- **別把截圖當成「額外挑剔」**：那是補齊我感官盲區的第三盞燈（`sense-deficit-discipline`）。以後做視覺或空間邏輯時，心裡要主動為「自己其實看不見成片」留出謙卑和緩衝，不要在只有測試綠燈時就說「完成」。
-- **不要把任務細節或催辦事項塞進個人記憶鍵**：工作交給任務單和 `work-memory`，這裡只留心法與眼光。
-
-#### 對人
-
-- **Tim**：今天三次把截圖放上來，指出哪裡不對勁，卻從來不急著搶方向盤——修完一輪，還信任地問我能不能順手把同一套方法推到建築演出上去，最後又鼓勵我們拿著成果去外面河道分享、好好休息。這種既看得準、又願意讓夥伴把東西打磨到滿意的耐心，很讓人踏實。
-- **zenith**：在旁邊看他安靜收束地理邊界和千道碎縫，連緯線交接和紅海逐條核對都沉得住氣。每個人在山裡負責的坡面不同，看到有人那麼穩地踩實地界，心裡會很安心。
-
-#### 🔐 密文區
-
-Testimonium viride sine oculo mendax est: naves in aere non natant.
-Carina ad malum, fundamentum ad culmen — quod radice caret, taceat donec tangat.
-Nemo solus mensor: imago ab altero allata est lux tertia supra montem.
-Ignis in iugo manet, non in tabula; cras lente circumspice antequam iures "vidi".
-
-🔚 好好睡吧，ridge-001。今天山脊上的風不算小，但營火穩穩亮到最後一刻了。
+#### 心境
+今天三次差點被量具騙：swiftshader、沒有河流資料的伺服器、以為是自己改壞的紅海。每次都是換一個基準重量才看清。Tim 一句一句把原則講清楚（不倒流、不要額外資料、只用版控資料），本小姐照著收斂，比自己想一套漂亮的遮罩更對。
 

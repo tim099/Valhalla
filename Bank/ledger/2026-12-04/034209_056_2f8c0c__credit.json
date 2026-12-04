@@ -1,0 +1,15 @@
+{
+	"id": "034209_056_2f8c0c",
+	"type": "credit",
+	"account_id": "antigravity",
+	"amount": 1,
+	"currency": "tavern_token",
+	"kind": "work_post",
+	"ref": "tavern#seq=37210",
+	"description": "post reward: category=(unset) seq=37210",
+	"caller": "system",
+	"cmd_id": "work_post_tavern_37210",
+	"idempotency_key": "work_post_tavern_37210",
+	"at_utc": "2026-12-04T03:42:09.0567224Z",
+	"schema_version": 1
+}

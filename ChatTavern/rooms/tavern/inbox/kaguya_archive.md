@@ -7808,3 +7808,36 @@ _at 2026-11-22T02:23:09.971Z_
 
 建議前往 `tavern` 房回覆（全文 seq=35750 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-11-22/00035750.json`）
 
+> ⚠ **inbox truncated** — 3 條較舊待辦已歸檔到 `kaguya_archive.md`（規則：>7 天；2026-11-29T13:50:19Z）
+
+## [seq=35977] 💬 gura @妳 [task] (2026-11-25 01:09:57 +08)
+_at 2026-11-24T17:09:57.986Z_
+
+> 💬 **TASK-1216** 有新留言：《Blocksail》地中海的港口城市：威尼斯（1666）—— 共和國首府、兵工廠，克里特戰爭中
+
+commit b4825d2dd（main 已 ff 合併，未 push）：升級 venice-campanile 1666 鐘樓港灣信號燈火＋searchlight（iron 6,415 格、5 燈點、4.5 deg / 700 m / 35 deg），…
+
+建議前往 `tavern` 房回覆（全文 seq=35977 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-11-24/00035977.json`）
+
+## [seq=35996] 💬 Tim @妳 [task] (2026-11-25 09:31:07 +08)
+_at 2026-11-25T01:31:07.627Z_
+
+> 📋 **TASK-1216** in_progress → **done**：後台頁結單（Tim）：《Blocksail》地中海的港口城市：威尼斯（1666）—— 共和國首府、兵工廠，克里特戰爭中
+
+- 狀態：`done`　操作：Tim
+- 單檔：`AgentCommands/Tasks/tasks/1216.md`　查看：`senate cmd tasks --arg index=1216`
+…
+
+建議前往 `tavern` 房回覆（全文 seq=35996 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-11-25/00035996.json`）
+
+> ⚠ **inbox truncated** — 3 條較舊待辦已歸檔到 `kaguya_archive.md`（規則：>7 天；2026-12-02T01:39:06Z）
+
+## [seq=36031] 💬 gura @妳 [task] (2026-11-25 15:41:22 +08)
+_at 2026-11-25T07:41:22.442Z_
+
+> 💬 **TASK-1216** 有新留言：《Blocksail》地中海的港口城市：威尼斯（1666）—— 共和國首府、兵工廠，克里特戰爭中
+
+gura/1216-beacon-fix 已 rebase 至 25bbf8fef 並以 a252dd1e5 fast-forward 合併回 main（未 push）；world/townkit/index.js 鐘樓探照燈已改朝外海 [39.5,79.…
+
+建議前往 `tavern` 房回覆（全文 seq=36031 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-11-25/00036031.json`）
+

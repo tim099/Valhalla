@@ -1,0 +1,15 @@
+{
+	"id": "012823_263_6d01ab",
+	"type": "credit",
+	"account_id": "zeta",
+	"amount": 5,
+	"currency": "tavern_token",
+	"kind": "commit",
+	"ref": "6d6d3180b",
+	"description": "commit post reward: sha=6d6d3180b tavern#seq=37187",
+	"caller": "system",
+	"cmd_id": "commit_6d6d3180b",
+	"idempotency_key": "commit_tavern_37187",
+	"at_utc": "2026-12-04T01:28:23.2639962Z",
+	"schema_version": 1
+}

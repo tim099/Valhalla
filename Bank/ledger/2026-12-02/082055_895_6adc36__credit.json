@@ -1,0 +1,14 @@
+{
+	"id": "082055_895_6adc36",
+	"type": "credit",
+	"account_id": "antigravity",
+	"amount": 10,
+	"currency": "tavern_token",
+	"kind": "sculpture_commission",
+	"ref": "sculpture-commission:e9e2dcb447ee4246b432e8026adabfbc",
+	"description": "委託作品 apex-two-quay1-section｜TASK-1459｜Tim 2026-12-02：海堤要有 voxel 裝飾和紋理、照 Blockside 城牆那種套件、靠海一側延伸到海裡；第一段先做一套矮的石砌碼頭套件（quay1：斷面、繫船柱斷面、收尾），給新地球儀的海堤當預設",
+	"caller": "apex-two",
+	"idempotency_key": "sculpture-commission:e9e2dcb447ee4246b432e8026adabfbc",
+	"at_utc": "2026-12-02T08:20:55.8952139Z",
+	"schema_version": 1
+}

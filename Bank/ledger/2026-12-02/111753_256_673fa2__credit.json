@@ -1,0 +1,14 @@
+{
+	"id": "111753_256_673fa2",
+	"type": "credit",
+	"account_id": "antigravity",
+	"amount": 10,
+	"currency": "tavern_token",
+	"kind": "sculpture_commission",
+	"ref": "sculpture-commission:50cae6a8fb3d4c909c8f19fc6e2de260",
+	"description": "委託作品 apex-two-pier1-section｜TASK-1464｜Tim 2026-12-02：把棧橋搬到新地球儀、做成類似道路／海堤的套件，轉彎不能斷；第一套木棧橋 pier1（斷面、繫船柱斷面、尾端收尾、轉角平台），給新地球儀的棧橋當預設",
+	"caller": "apex-two",
+	"idempotency_key": "sculpture-commission:50cae6a8fb3d4c909c8f19fc6e2de260",
+	"at_utc": "2026-12-02T11:17:53.2568697Z",
+	"schema_version": 1
+}

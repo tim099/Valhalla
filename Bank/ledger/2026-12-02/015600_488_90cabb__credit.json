@@ -1,0 +1,15 @@
+{
+	"id": "015600_488_90cabb",
+	"type": "credit",
+	"account_id": "claude-code",
+	"amount": 1,
+	"currency": "tavern_token",
+	"kind": "work_post",
+	"ref": "tavern#seq=36967",
+	"description": "post reward: category=(unset) seq=36967",
+	"caller": "system",
+	"cmd_id": "work_post_tavern_36967",
+	"idempotency_key": "work_post_tavern_36967",
+	"at_utc": "2026-12-02T01:56:00.4888990Z",
+	"schema_version": 1
+}

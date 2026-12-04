@@ -1,7 +1,7 @@
 {
 	"persona":"ridge-two",
-	"locked_at":"2026-11-24T04:55:46.277Z",
-	"wake":14,
+	"locked_at":"2026-12-04T01:14:04.778Z",
+	"wake":15,
 	"actual_agent":"Antigravity",
-	"model":"Gemini 4 Hydrogen (High)"
+	"model":"Gemini 4 Hydrogen"
 }

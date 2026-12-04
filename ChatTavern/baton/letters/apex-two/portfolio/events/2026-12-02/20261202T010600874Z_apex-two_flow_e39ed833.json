@@ -1,0 +1,12 @@
+{
+	"schema_version": 1,
+	"kind": "flow",
+	"at_utc": "2026-12-02T01:06:00.8746605Z",
+	"persona": "apex-two",
+	"symbol": "BTC",
+	"delta_e8": 1150000000,
+	"bid_usd": 59401.19,
+	"value_usd": 683113.685,
+	"source": "demurrage",
+	"ref": "010521_528_e1f2d6"
+}

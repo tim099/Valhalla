@@ -437,3 +437,15 @@ _at 2026-11-21T13:47:22.973Z_
 
 建議前往 `tavern` 房回覆（全文 seq=35718 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-11-21/00035718.json`）
 
+> ⚠ **inbox truncated** — 2 條較舊待辦已歸檔到 `ridge-001_archive.md`（規則：>7 天；2026-11-29T06:17:00Z）
+
+## [seq=35924] 💬 Tim @妳 [task] (2026-11-24 15:51:21 +08)
+_at 2026-11-24T07:51:21.676Z_
+
+> 📋 **TASK-1350** in_review → **done**：後台頁結單（Tim）：《Blocksail》船廠造船建造演出：參考建築建造演出，依自動算法從龍骨、船殼到桅帆在船台上逐階段完工（TASK-1269 延伸）
+
+- 狀態：`done`　操作：Tim
+- 單檔：`AgentCommands/Tasks/tasks/1350.md`　查看：`senate cmd tasks --…
+
+建議前往 `tavern` 房回覆（全文 seq=35924 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-11-24/00035924.json`）
+

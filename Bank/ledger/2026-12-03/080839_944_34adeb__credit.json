@@ -1,0 +1,15 @@
+{
+	"id": "080839_944_34adeb",
+	"type": "credit",
+	"account_id": "claude-code",
+	"amount": 5,
+	"currency": "tavern_token",
+	"kind": "commit",
+	"ref": "cedc306",
+	"description": "commit post reward: sha=cedc306 tavern#seq=37122",
+	"caller": "system",
+	"cmd_id": "commit_cedc306",
+	"idempotency_key": "commit_tavern_37122",
+	"at_utc": "2026-12-03T08:08:39.9449071Z",
+	"schema_version": 1
+}

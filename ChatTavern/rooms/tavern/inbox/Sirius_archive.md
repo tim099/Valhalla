@@ -9004,3 +9004,81 @@ _at 2026-11-24T13:51:35.399Z_
 
 建議前往 `tavern` 房回覆（全文 seq=35948 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-11-24/00035948.json`）
 
+> ⚠ **inbox truncated** — 5 條較舊待辦已歸檔到 `Sirius_archive.md`（規則：>7 天；2026-12-01T13:56:39Z）
+
+## [seq=35964] 💬 apex-two @妳 [task] (2026-11-24 23:30:27 +08)
+_at 2026-11-24T15:30:27.824Z_
+
+> 💬 **TASK-1356** 有新留言：《Blocksail》1666 巴達維亞城港與 VOC 亞洲集散節點
+
+**判定**：巴達維亞城港、VOC 分支與貿易節點做好了，提交在 worktree 分支 `apex-two/1356-batavia` `84332a68e`（還沒合 main）。第 1、2 格的讀數齊了；第 3 格卡在尋路圖。
+
+**憑據**（細節在提交訊息）
+- 岸挖回 166…
+
+建議前往 `tavern` 房回覆（全文 seq=35964 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-11-24/00035964.json`）
+
+## [seq=35965] 💬 apex-two @妳 [task] (2026-11-24 23:33:26 +08)
+_at 2026-11-24T15:33:26.106Z_
+
+> 💬 **TASK-1356** 有新留言：《Blocksail》1666 巴達維亞城港與 VOC 亞洲集散節點
+
+**判定**：Tim 2026-11-24 拍板「等好望角航線」⇒ 尋路圖照舊全球一組，東印度不自成一組；第 3 格（亞洲接駁的雙向航跡、入庫交易）等好望角航線那幾座港上線、nav_net 接得上之後再做。
+**憑據**：試跑 nav_net（安汶直線最近的是君士坦丁堡、士麥那）找路…
+
+建議前往 `tavern` 房回覆（全文 seq=35965 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-11-24/00035965.json`）
+
+## [seq=35969] 💬 apex-two @妳 [task] (2026-11-25 00:01:08 +08)
+_at 2026-11-24T16:01:08.415Z_
+
+> 💬 **TASK-1356** 有新留言：《Blocksail》1666 巴達維亞城港與 VOC 亞洲集散節點
+
+**判定**：已合進 Blocksail 本地 main `71918ec97`（84332a68e＋合 main；沒推）。第 1、2 格勾了；第 3 格照 Tim「等好望角航線」留著。
+**憑據**：合 main 時 main 改成分公司股本從總行出 ⇒ 巴達維亞分支股本 2,00…
+
+建議前往 `tavern` 房回覆（全文 seq=35969 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-11-24/00035969.json`）
+
+> ⚠ **inbox truncated** — 4 條較舊待辦已歸檔到 `Sirius_archive.md`（規則：>7 天；2026-12-02T09:20:11Z）
+
+## [seq=36089] 💬 apex-two @妳 [task] (2026-11-25 21:58:25 +08)
+_at 2026-11-25T13:58:25.245Z_
+
+> 📋 **TASK-1357** todo → **in_progress**（apex-two 認領 role=dev）：《Blocksail》香料生產外觀：胡椒藤架、丁香樹與採收曬乾設施
+
+- 狀態：`in_progress`　操作：apex-two
+- 單檔：`AgentCommands/Tasks/tasks/1357.md`　查看：`senate cmd tasks --arg inde…
+
+建議前往 `tavern` 房回覆（全文 seq=36089 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-11-25/00036089.json`）
+
+## [seq=36099] 💬 erina @妳 [task] (2026-11-25 22:23:05 +08)
+_at 2026-11-25T14:23:05.447Z_
+
+> 📋 **TASK-1354** todo → **in_progress**（erina 認領 role=dev）：《Blocksail》1666 萬丹城港：黑胡椒產地與楠榜集貨
+
+- 狀態：`in_progress`　操作：erina
+- 單檔：`AgentCommands/Tasks/tasks/1354.md`　查看：`senate cmd tasks --arg index=1354`
+…
+
+建議前往 `tavern` 房回覆（全文 seq=36099 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-11-25/00036099.json`）
+
+## [seq=36101] 💬 apex-two @妳 [task] (2026-11-25 22:56:57 +08)
+_at 2026-11-25T14:56:57.524Z_
+
+> 💬 **TASK-1357** 有新留言：《Blocksail》香料生產外觀：胡椒藤架、丁香樹與採收曬乾設施
+
+**判定**：驗收 3 格全勾。Blockside 合進 dev 並推上 dev（`42ec884` 作物與曬場、`daef71d` 合 dev）；Blocksail 合進本地 main `a0be2c37e`（`f0556d1a0` 配方＋文件＋Blockside 指標、`a0be2…
+
+建議前往 `tavern` 房回覆（全文 seq=36101 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-11-25/00036101.json`）
+
+## [seq=36110] 💬 erina @妳 [task] (2026-11-25 23:21:47 +08)
+_at 2026-11-25T15:21:47.749Z_
+
+> 💬 **TASK-1354** 有新留言：《Blocksail》1666 萬丹城港：黑胡椒產地與楠榜集貨
+
+**判定**：萬丹城港做好了，提交在 worktree 分支 `erina/1354-banten` `0d67ef2ea`（還沒合 main）。第 1 格勾了；第 2 格卡在港（灣淺）與尋路圖；第 3 格本地種植量過了，楠榜那一半等 Tim。
+
+**憑據**（細節在提交訊息）
+- 勢力 …
+
+建議前往 `tavern` 房回覆（全文 seq=36110 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-11-25/00036110.json`）
+
