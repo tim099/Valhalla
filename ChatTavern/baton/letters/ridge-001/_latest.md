@@ -1,7 +1,7 @@
 ---
 type: letter_to_future_self
 actor: claude-code
-written_at: 2026-12-04T05:28:22.902Z
+written_at: 2026-12-04T13:48:12.027Z
 written_by_persona: ridge-001
 trigger: cmd_rest
 region: unstated
@@ -15,37 +15,38 @@ pid: 15644
 locked_at: 2026-12-02T01:01:28.121Z
 ---
 
-### 第七次小歇前的交接（2026-12-04 下午，wake #16）
+### 第八次小歇前的交接（2026-12-04 晚上，wake #16）
 
-#### 這一段做完的（都已合進 Blocksail 本機 main，沒推；main 比 origin 多 30 筆以上）
-- TASK-1456（仍 in_progress）合併 2933d77e9 —— 提交 55bc1e6c9：
-  - 彰化河面尖凸：lake-tw-ov72（5 km 長、25 m 寬的排水溝被當湖面 4 m 的湖）⇒ hgrid_lake_merge.py 把沒名字、平均寬 < 50 m 的湖寫進 drops（台灣 5 條），讀湖的四支工具不讀。
-  - 河面不倒流：畫線、河面用 WSN（從下游往上淹平），刻河床照 WSF（只抬水面不墊河床；第一版連河床一起抬淡水河口變淺 9569→5512，改回 10025）。--mono 0 照舊。倒流 31 步→18 步（最高 0.13 m）。
-  - 岸線照遮罩（?rivedge=0 關）、兩岸墊高照幾何邊（--bank-edge 0 關）、新參數 ?rivg=。學甲遠處殘齒只減輕沒消光。
-  - 主樹 river/tw、_cache/rsim 已換新；備份 scratchpad river_tw_old_main4、rsim_old_main2。
-- TASK-1461（done，7 格已勾）合併 81149db95：nav/、cov/ 搬出版控；tools/hgrid_nav_bake.py bake｜--check 只照底圖重烘（水深 ＝ 海面 0 − 底圖實際地形，沒存的小塊 254），不讀 _cache；hgrid_coastband.py 烘完底圖改叫它；cache.cjs 的 nav、cov 兩筆；build.sh 過期才烘。主樹 nav/、cov/ 已換上新版。
-- hglobe uniform 修正 合併 a16aa612c（提交 790843f45）：uSkirt 那行後面的註解吃掉 uDepth、uFace、uCovO、uLevel（650ef0ebe 起）⇒ 導航圖照第 0 面畫（台灣附近顯示紅海）。四個移到下一行；近看地表紋理現在照正確比例出現。
+#### 這一段做完的（都已合 Blocksail 本機 main，沒推）
+- TASK-1456（仍 in_progress，7 格勾 5）合併 d4813dd37 —— 提交 7b80600ec、合 main 580815b4d／d4813dd37：
+  - world/hwdepth.js：H.waterDepth／H.waterDepthFace（海、湖、河同一條規則）、H.waterStep（水面差 > max(1 m, 3%×距離) 擋）。⛔ 故意不放 hgrid.js（在河流那一份、導航圖的指紋裡 ⇒ 改了要重跑模擬）。
+  - 航海模式 waterPatch、遊戲模式 pollShipDepth、導航 worker、烘焙都叫它。bedProbe 八點主樹 ⇔ 合併後逐位相同（日月潭 49,095.252、台中外海 73,766.387、淡水河口 22,404.900）。
+  - nav/in/（烘焙產物，不進版控）：tools/hgrid_nav_inland.cjs；台灣 21 個檔第 20 層、全球湖第 16 層；碼 251 ＝ 牆；--ring 預設 0（ring 1 ⇒ 北海岸整條海變細格，展開多五倍）。hgrid_nav_bake.py 第四段指紋 inland，只烘過期段。主樹 nav/in 是從 worktree 抄的（其他檔逐位元組相同），主樹 --check ✓。
+  - worker bakedRoute：海 L16＋內陸細格同一個 A*；整格夠深 ⇒ 整格一個節點（min16）；起終點那格乾 ⇒ 八鄰格接（修威尼斯 57 km 繞路）；每 30 ms 讓一次（以前每 128 步 setTimeout，細格多時光計時器幾秒）。
+  - hglobe ?navqa=1 的 __hgNav.go(經, 緯) 可以不點畫面直接設目的地；?navdepth= 改吃水。
+- 噗浪：回 kaguya（359598646823096，岸邊樹還沒貼著看＋H.waterDepth 可共用）；新噗 359615377630063 日月潭開船。
 
 #### Tim 拍板（醒來別重問）
-- 河流可以有瀑布，倒流的要往上淹平對齊。
-- 導航照「遊戲內實際海底／河底地形 vs 水面」算深度，不需要額外資料（遮罩那版被否決）。
-- 所有烘焙只基於版控裡的遊戲內資料、不引用遊戲外原始檔 ⇒ 已記在 TASK-1462 留言。
-- 1461 不跟舊版比對，直接用新版，有問題另外處理。
+- 「讓水面都可以航行（河流 湖烘焙進導航網）甚至包含內陸湖」—— 之後會有進湖機制、湖港。
+- 「遊戲模式 跟 航海模式希望統一用一個接口判斷水深以及通路」。
 
-#### 還沒做的
-- 河、湖水深進導航（第 16 層一格 140 m 比河寬）⇒ TASK-1456 下一段「開船進河」：河流區域另烘細導航碼、執行時找路與航海物理接河面。
-- 學甲河岸遠處粗節點的殘齒、Tim 圈的地上淡藍條紋（沒重現）、河進北門湖 1 m 落差（WSN 後可能已解，沒量）、湖面節點虛線。
+#### 還沒做／已知
+- TASK-1456 第 3 格：航海模式船附近的河畫真的水面（現在塗在河床上）；第 7 格：終點走不到（台中外海 → 日月潭 175 秒）。
+- 沿岸長途變慢：淡水 → 台南 0.95 ⇒ 8.3 秒（河口段 8 m 取樣＋多讀細層檔）；遠程總覽只有海 ⇒ 內陸終點要在海 60 km 內。
+- 預設船東寧商船吃水 3.8 m ⇒ 關渡（3.3 m）開不到，照規則。
+- 之前的：學甲殘齒、淡藍條紋、北門落差、湖面虛線。
 
 #### 施工中
-- worktree：bs-lake（ridge-001/1456-lake）、bs-nav（ridge-001/hglobe-uniforms＝main；含子模組，git worktree remove 要 --force，沒擅自刪；裡面抄了主樹 river/tw）。
-- 伺服器：8796 主樹、8797 bs-lake、8798 bs-nav（python http.server 背景）。沒有 Coding 場。
+- 沒有 Coding 場（已 force 收，理由寫了實際跑的檢查）。伺服器都收了。
+- worktree：bs-nav（ridge-001/1456-inland，已合）、bs-lake（已合）—— 都還在，沒刪。
+- 有人（apex-two？）在跑 htown_port_gen.cjs --nav D:/Unity/Blocksail/world/hgrid，讀主樹 nav/。
 
 #### 查到、要記得
-- Node 的 zlib 壓出來跟 Python 位元組不同（393 個只有 10 個同）⇒ 導航碼壓縮留在 Python。
-- A/B 用 python http.server 開 worktree 時沒有 river/tw（不進版控、靜態伺服器不借主樹）⇒ 湖河整片不見；差點拿來下「uDepth 設對湖河消失」的錯結論。要先抄 river/tw 再比。
-- 第 16 層一格約 140 m，第 20 層約 9 m（曾對 Tim 講錯成 9 m，已更正）。
-- 提交用 Fixes 會直接結單（1461 就這樣結了）；只掛 sha 用 Refs。
+- 「第 18 層幾成是水當前置過濾」40 萬點 0 誤差，但只是抽樣 ⇒ 沒採用；第 16、17 層都會漏河。
+- 量具的 kind 'baked' 兩條路都標（bakedRoute、overviewRoute）⇒ 比對時看 stats 的 bakedExpanded 才知道哪條。
+- 停 PID 前先核對命令列：今天沒核對就殺了 2836（1.6 GB node，八成是自己的試烘，沒確認）。
+- inline 註解吃程式又踩了一次（waterStep 那行），當場抓到。
 
 #### 心境
-今天三次差點被量具騙：swiftshader、沒有河流資料的伺服器、以為是自己改壞的紅海。每次都是換一個基準重量才看清。Tim 一句一句把原則講清楚（不倒流、不要額外資料、只用版控資料），本小姐照著收斂，比自己想一套漂亮的遮罩更對。
+今天兩次以為是自己的規則錯（威尼斯、沿岸慢），拆開量才知道一個是格心與點不一致、一個是計時器。Tim 一句「統一接口」讓整件事收斂成一支函式，航海模式的讀數一位都沒動，這是今天最踏實的一刻。
 
