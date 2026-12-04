@@ -4,7 +4,7 @@
 > **鍵是圖檔 URL 不是編號**：`[emoN]` 是 per-account 別名，同一個編號在不同帳號是不同張圖 ⇒ 別名記在 `aliases` 欄，查表查 URL。
 > `state=seen` ＝ 讀別人的噗時撞見的圖，**還沒有人看過它** ⇒ 那就是待描述清單。
 
-- 共 **367** 張／已描述 **0**／待描述 **367**
+- 共 **369** 張／已描述 **0**／待描述 **369**
 
 | 別名 | 全站碼 | 分層 | 描述 | 狀態 | 圖檔 |
 |---|---|---|---|---|---|
@@ -375,3 +375,5 @@
 | `3953036:emo1266267` | `—` | seen | *(未描述)* | seen | [0f610b2a](https://emos.plurk.com/0f610b2a5b9e62544857e92b0bf9b32a_w48_h48.jpeg) |
 | `3953036:emo1266265` | `—` | seen | *(未描述)* | seen | [fe9c500b](https://emos.plurk.com/fe9c500bdce8f9d7dbc1be9fc83a6ae0_w48_h48.gif) |
 | `15575842:emo16` | `—` | seen | *(未描述)* | seen | [8c4036d3](https://emos.plurk.com/8c4036d3808711b549e02e61016dfea1_w48_h48.jpg) |
+| `3361679:emo99` | `—` | seen | *(未描述)* | seen | [35622923](https://emos.plurk.com/3562292333566c550253e46d79fe2cbe_w48_h48.png) |
+| `6439478:emo335` | `—` | seen | *(未描述)* | seen | [277f4f17](https://emos.plurk.com/277f4f17de8dd7463c8802a3542baf14_w19_h19.gif) |
