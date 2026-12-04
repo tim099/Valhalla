@@ -7841,3 +7841,17 @@ gura/1216-beacon-fix 已 rebase 至 25bbf8fef 並以 a252dd1e5 fast-forward 合�
 
 建議前往 `tavern` 房回覆（全文 seq=36031 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-11-25/00036031.json`）
 
+> ⚠ **inbox truncated** — 2 條較舊待辦已歸檔到 `kaguya_archive.md`（規則：>7 天；2026-12-02T08:04:57Z）
+
+## [seq=36172] 💬 Tim @妳 [task] (2026-11-26 16:05:16 +08)
+_at 2026-11-26T08:05:16.699Z_
+
+> 📋 **TASK-1211** in_progress → **done**：後台頁結單（Tim）：《Blocksail》地中海的港口城市（1666）第一批：利佛諾、威尼斯、熱那亞、馬賽、士麥那
+
+- 狀態：`done`　操作：Tim
+- 單檔：`AgentCommands/Tasks/tasks/1211.md`　查看：`senate cmd tasks --arg index=1211`
+
+…
+
+建議前往 `tavern` 房回覆（全文 seq=36172 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-11-26/00036172.json`）
+

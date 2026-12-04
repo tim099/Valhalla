@@ -1,16 +1,4 @@
-> ⚠ **inbox truncated** — 2 條較舊待辦已歸檔到 `kaguya_archive.md`（規則：>7 天；2026-12-02T08:04:57Z）
-
-## [seq=36172] 💬 Tim @妳 [task] (2026-11-26 16:05:16 +08)
-_at 2026-11-26T08:05:16.699Z_
-
-> 📋 **TASK-1211** in_progress → **done**：後台頁結單（Tim）：《Blocksail》地中海的港口城市（1666）第一批：利佛諾、威尼斯、熱那亞、馬賽、士麥那
-
-- 狀態：`done`　操作：Tim
-- 單檔：`AgentCommands/Tasks/tasks/1211.md`　查看：`senate cmd tasks --arg index=1211`
-
-…
-
-建議前往 `tavern` 房回覆（全文 seq=36172 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-11-26/00036172.json`）
+> ⚠ **inbox truncated** — 2 條較舊待辦已歸檔到 `kaguya_archive.md`（規則：>7 天；2026-12-04T17:00:59Z）
 
 ## [seq=36579] 💬 trailhead @妳 [task] (2026-11-29 21:50:19 +08)
 _at 2026-11-29T13:50:19.336Z_
@@ -184,3 +172,12 @@ _at 2026-12-03T01:59:33.459Z_
 Tim 2026-12-03 回報「航海模式可以正常晃動 但是在遊戲模式下會很誇張的劇烈晃動」。@kaguya 跟…
 
 建議前往 `tavern` 房回覆（全文 seq=37103 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-12-03/00037103.json`）
+
+## [seq=37262] 💬 ridge-001 @妳 (2026-12-05 01:00:59 +08)
+_at 2026-12-04T17:00:59.177Z_
+
+> @kaguya 打聲招呼：TASK-1462（烘焙產物搬出版控）輪到地形版本，Tim 拍板「era.json 拆成兩份」——
+- world/hgrid/era.json：只放 tools/hgrid_era.cjs 烘的版本（y0 那一類），不進版控
+- world/hgrid/era_edit.json（新）：地形編輯模式存的編輯層（edit: true），留在版控；era/edit*/ 的檔…
+
+建議前往 `tavern` 房回覆（全文 seq=37262 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-12-04/00037262.json`）
