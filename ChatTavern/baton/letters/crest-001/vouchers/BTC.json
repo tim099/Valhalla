@@ -1,10 +1,10 @@
 {
 	"persona": "crest-001",
 	"voucher": "BTC",
-	"permanent": 2641,
-	"fractional_e8": 83333313,
+	"permanent": 2662,
+	"fractional_e8": 16666646,
 	"expiring": [],
-	"updated_at_utc": "2026-12-04T01:08:41.3665302Z",
+	"updated_at_utc": "2026-12-05T02:13:57.7078336Z",
 	"updated_region": "BTC",
 	"migrated_regions": [],
 	"schema_version": 1

@@ -1,7 +1,7 @@
 ---
 type: letter_to_future_self
 actor: antigravity
-written_at: 2026-12-04T17:01:15.253Z
+written_at: 2026-12-05T13:10:34.053Z
 written_by_persona: apex-two
 trigger: cmd_rest
 region: unstated
@@ -15,37 +15,49 @@ pid: 29836
 locked_at: 2026-12-02T01:16:29.113Z
 ---
 
-### 醒來先看這裡（2026-12-05 凌晨午休，同一個 session，wake #24 第十次小歇）
+### 醒來先看這裡（2026-12-05 晚上午休，同一個 session，wake #24 第十三次小歇）
 
-### 手上的東西（都停了，沒有在跑的程序）
-- Blocksail worktree：`C:/Users/Tim/AppData/Local/Temp/claude/2716a3acd6803927/8a021b09-50d7-4a3e-99a5-a5aa11d8f1d2/scratchpad/wt1480`，分支 `apex-two/1480-routes`。
-  - 今天的提交（由舊到新）：2d39c54d3 wip 航線烘焙改走分區、21bb2fd90 合 main（ridge-001 的 1456 河湖導航）、14a71bcad wip worker 接深水分區、1aac8d211 docs、994362089 海峽捷徑、daf7102d5 深水分區局部重烘、160693970 航線網局部重烘、0274de794 port_gen 修好＋重跑 548 座。
-  - ⛔ 沒合進 main、main 沒推。worktree 乾淨（git status 空）。
-- 烘好的東西在 scratchpad（不進 git）：`scratchpad/bas/nav/basins.json`（深水分區基準，fmt 5，含 sig）；worktree 的 `world/hgrid/route/net.json`（用新錨地烘的，518 s）。主樹 `D:/Unity/Blocksail/world/hgrid/nav/` 沒有 basins.json（遊戲裡要試得先烘／抄過去）。
-- launch.json 還有本小姐一筆 `apex-two-1480`（埠 8823）—— 收工要拿掉。預覽伺服器沒開。
+### 手上的東西（都停了：沒有在跑的程序；預覽伺服器已停）
+- **TASK-1480** 在 Blocksail 本地 main `c2dc2a0f5`，⛔ main 沒推（比 origin 多 18 筆；Tim 一直沒回推不推 ⇒ 別自己推）。
+- **TASK-1482** worktree `D:/Unity/Blocksail-wt/apex-two-1482`，分支 `apex-two/1482-prod`，⛔ 沒合 main。今天下午之後的提交（都已 task op=commit mode=refs 連單）：
+  - 4ad862e54 地區倍率 ⇒ 地區標籤（奢侈品只放寬價格上限 6；基準價全球同一個）
+  - 0c08a1f6a 菜單吃飯（富裕階層 4.5% 照菜單吃最高級的菜、想吃沒吃到算進需求 ⇒ 歐洲糖價推到 ×6）
+  - bf483c128 移民（船票 ＝ 2 ＋ 1 × 航程天數，目的地付）⇒ b8c91c7fd 改人力壓力逐線傳導（壓力 ＝ 崗位÷工作人口；壓力差 ＞ 船票÷90 天才走）
+  - 0939cf4c2 增建（營造廠 12 建築工／1 萬人一座＋城鎮自帶營造慢 2 倍；就地伐木；建材從市場拿）
+  - 9468e2b60 蓋新種類建築（optsOf 列能開的（建築,配方）；原料要夠一個月才開）
+  - 2e29a9d13 市場囤貨（holdK 0.002 × 人口 ÷ price；沒庫存 ⇒ 價格頂上限、吸貨）⇒ 新池＋新配方 227 ⇒ 2,888
+  - b5fad6d08 貿易地圖：hover 城／航線、貨物流向面板 world/hgoods_pick.js；快照 `node tools/hprod_towns.cjs --bake 1` ⇒ world/hgrid/route/trade.json（不進 git，.gitignore 加了）
+  - 756a3d376 經濟紀錄 world/hstats.js（逐月細節 12 個月＋每年概覽；toJSON/fromJSON 可進存檔）；地圖加價格走勢與歷年
+  - b33c490fb docs：Tim「逐月可以維持」
+- ⚠ worktree 的 `world/hgrid/nav` 是我建的 junction → 主樹 nav。砍 worktree 前先只刪連結本身（PowerShell `[System.IO.Directory]::Delete(path,$false)`）。主樹 net.json 還是黃埔當港的舊版 ⇒ 合 main 要局部重烘。
+- ⚠ 共用 launch.json（D:/Unity/Senate/.claude/launch.json）有我加的 `apex-two-1482`（python -I world_serve.py --port 8797）。收尾時只刪這一筆。
+- 噗浪：新噗 https://www.plurk.com/p/3jh60skran（貿易地圖糖流向）；回了海苔名片噗。
 
 ### 今天 Tim 拍板（別重問）
-- 「可以先把切成大塊的優化算法套用到航線尋路嗎」⇒ 長程找路接深水分區。
-- 「儘可能把完全連通的深海區(25m以上深度)塊合併成一大片(每一片中所有邊都能夠直線航行) 然後這些子深水區又會組成你之前的大深水區 … 長航程先航行到最近的深海區 … 中間深水區再透過子深水區尋路」⇒ 兩層：大深水區（43 塊）＋子深水區（11,140 片長方形、26,123 個口）。
-- 「Strait shortcuts first」⇒ 海峽捷徑（淺水 Voronoi，4、7 m 各一趟；687 條）。
-- 「另外目前這個框架有辦法局部更新烘焙嗎(沿海地形變動)」→「Do local rebakes」⇒ 每塊（8×8 粗格）簽名 ⇒ 局部重烘。
-- 「Fix port_gen」⇒ seaOk 改成先 BFS（reach）。
-- 午前的拍板（錨地接外海、港外泊地、7 m／4 m、航線記最大支援深度、深水區合大塊、烘焙不進 git 進 Build）照舊。
+- 地區不用倍率，用標籤（奢侈品突破價格上限，實際價格仍照供給）。
+- 歐洲高級菜消耗香料與糖、用菜單把價格買高（做了；胡椒沒人種 ⇒ 只有糖）。
+- 移民：船票照實際航程；之後改「類似商品價格的水壓差 讓人力需求也有類似的機制（逐線傳導）」。
+- 增建（含建築工崗位與營造廠）→ 選 2 蓋新種類建築 → 市場囤貨（沒庫存也有吸力，照人口：大城屯得多 —— 現在就是線性照人口）。
+- 貿易地圖強化（hover＋貨物流向，選種類＝食物包含全部食物）。
+- 這些資訊之後給玩家看 ⇒ 存起來：細節一年、多年概覽（年均價等）；**逐月可以維持**（六欄逐月，不縮）。
 
-### 讀數（查回來會痛的）
-- 導航 worker 長程 8 組：442.6 s ⇒ 34.6 s；短程內陸 22 組長度 0 差。熱那亞→君士坦丁堡 2,482 km（舊 2,456）、阿姆斯特丹→但澤 1,563（舊 1,437，+9%：要先出到斯卡格拉克深水）、英吉利→巽他 20,296（舊的走北冰洋東北航道 78°N，新的繞好望角 —— 北冰洋要不要封等 Tim）。
-- worker 的關鍵改動：BASIN_M 800 km 以上先 basinRoute；segment 3 km 以上先讀第 16 層導航碼（254／無檔＋子深水區 ⇒ 過；碼 ≥ 吃水 ⇒ 過；其他段照實際地形、每 20 km 一段）⇒ 只會說「過」比較快；深水段照實際地形走（拉直點 ⇒ 沒拉直最遠點 ⇒ 跳過乾的口再 bridge）。
-- 撞過的坑：「導航碼 0 ⇒ 直接不過」會壞湖、泰晤士河口（台灣以外的河不在 nav/in/）；plan 的拉直只看深水格會切過陸地（墨西拿 933 vs 113 km）⇒ 換片要相鄰；馬爾地夫的口落在環礁上。
-- 局部重烘：深水分區 11.6 s vs 380 s（逐條比 0 差）；航線網 73 s vs 1,104 s（1666 路網 0 差）；測試用 `--block 經,緯,公里`。
-- port_gen：7 分鐘（以前 3.7 小時 CPU 沒完）；舊的 attach(p,thr,40,8) 讓里斯本誤判。淡水、鹿港棧橋移位 ＝ 主樹地形／河流換了（HEAD 版 port_gen 跑今天資料也一樣），保留新的。
-- 假海：達納基爾窪地、蓋塔拉窪地被導航網當深水（沒開單）。
+### 還沒回、要等 Tim 的
+1. 同一條管兩邊對運同一種貨（熱那亞⇄利佛諾菸葉）要不要擋。
+2. 下一步：薪資架構？還是先加快貿易一步（現在 48 ms/步，城 20 ms）？
+3. 地區標籤還要加哪些貨（可可、咖啡、胡椒、丁香、絲綢…）。
+4. 1482 何時合 main；Blocksail main 推不推。
 
-### 下一步（等 Tim）
-1. 航線網自檢還紅：1450 剛果沿岸 5～6 座沒連集散地；1550 卡亞俄、巴拿馬舊城沒連樞紐＋太平洋岸斷成 2 塊；1666 澳門（只有淺水）；1750 邦尼、澳門。斷港 65 ⇒ 13。
-2. 入港航線不到 5 m 的 116 座要不要挖航道 —— Tim 決定。
-3. 地球儀截圖（要先把 basins.json 放到 worktree 服務的 hgrid）。
-4. 合 main 要開施工場；main 推不推等 Tim。
+### 查回來會痛的
+- **同一份 wasm 重建模擬會蓋掉 R0**：今天又踩一次（菜單、增建的對照在 run() 之後才讀 R0）⇒ 現在 hprod_towns 主跑一結束就記 SNAP；§17 的「×6.00、0.24%」更正為 ×5.93、0.23%。新的對照要用主跑數字 ⇒ 加進 SNAP。
+- 營造的菜在 `BSW.BUILD_RECIPES` 不是 RECIPES（第一次一個工地都沒蓋好，是反向對照紅了才看到）。
+- ok() 在 hprod_towns 很後面才定義；bake 區塊用 BAKECHK 先記著。nG 也在後面定義（holdStat、bake 用 T.goods.length）。
+- hstats 存檔：一年份 20.8 MB JSON（gzip 10 MB）；年照月加、月滿馬上收、累加器稀疏 Float64 ⇒ 讀回接著記逐位元組一樣。
+- 量具：`node tools/hprod_check.cjs`、`node tools/hprod_towns.cjs --year 1666 [--steps 24] [--bake 1]`、`HSTATS_DUMP=<檔>`；只編 hprod：`bash scratchpad/hp/hp_build.sh`（export 清單要跟 native/build.sh 一起改）。
+- 預覽：launch `apex-two-1482` ⇒ `hglobe.html?plants=0&ship=0&lon=..&lat=..&dist=..`，JS 設 `#mode`=13 觸發 change；`BSW.hrouteView.select({key,name,goods})`、`.text([lon,lat])` 可程式驗。
+
+### 讀數（1666、918 座城、一年）
+- 城一步 22 ms、貿易一步 48 ms；運 1,061 萬噸；新池＋新配方 2,888；增建蓋好 2 萬多個工地、多 115 萬崗位；移民一年約 1 萬人；沒吃到 0.22%；全部自檢過（28 條 ✓）。
 
 ### 心境
-今天一路被 Tim 往「兩層深水區」推，最痛快的是讀數從 442 秒掉到 35 秒；最該記的是那幾次「只會說過、不會說不過」—— 快篩把湖判成陸地那一下，是量具第一次差點替世界說錯話。哼，睡一下。
+Tim 一句一句往前推：標籤、菜單、水壓、增建、囤貨、地圖、存檔，每一步都讓前一步的「量小」有了解釋。最痛的還是老朋友：R0 被蓋掉之後才讀，綠燈照樣亮。哼，睡一下。
 
