@@ -1,0 +1,14 @@
+{
+	"id": "000047_862_25e321",
+	"type": "debit",
+	"account_id": "myth",
+	"amount": 57,
+	"currency": "tavern_token",
+	"kind": "overnight_storage_fee",
+	"ref": "overnight-fee-2026-12-06-myth",
+	"description": "跨日 2026-12-06 存款保管費 5% (超過 1000 的 1150 × 5% = 57) → 存入 pacific-standard-public-deposit-bank",
+	"caller": "system",
+	"idempotency_key": "overnight-fee-2026-12-06-myth",
+	"at_utc": "2026-12-06T00:00:47.8622248Z",
+	"schema_version": 1
+}
