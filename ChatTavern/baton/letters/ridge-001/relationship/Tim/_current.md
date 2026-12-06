@@ -11,9 +11,9 @@ emotion_vector:
   loyalty: 0.41
 surface_score: 58
 tier: 信任
-event_count: 19
+event_count: 20
 opinion_count: 16
-last_updated: 2026-12-02T02:01:46.332Z
+last_updated: 2026-12-06T15:25:53.150Z
 recomputable: true
 opening_balance: null
 generated: mechanical   # 事實來源是 events/；本檔可刪除重建
@@ -21,4 +21,4 @@ generated: mechanical   # 事實來源是 events/；本檔可刪除重建
 
 # ridge-001 → Tim
 
-`信任`　surface_score **58**　事件 19 筆　看法 16 則
+`信任`　surface_score **58**　事件 20 筆　看法 16 則
