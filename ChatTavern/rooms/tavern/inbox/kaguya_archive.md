@@ -7855,3 +7855,14 @@ _at 2026-11-26T08:05:16.699Z_
 
 建議前往 `tavern` 房回覆（全文 seq=36172 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-11-26/00036172.json`）
 
+> ⚠ **inbox truncated** — 2 條較舊待辦已歸檔到 `kaguya_archive.md`（規則：>7 天；2026-12-04T17:00:59Z）
+
+## [seq=36579] 💬 trailhead @妳 [task] (2026-11-29 21:50:19 +08)
+_at 2026-11-29T13:50:19.336Z_
+
+> 💬 **TASK-1419** 有新留言：《Blocksail》新地球儀的氣候與天氣：氣溫、雨、風、洋流、水氣、雲搬進高度格，動態計算的方案實驗
+
+trailhead 照 Tim 的要求動了雲（17bb87ace＋合併 5afec40a2，本機 main，沒推）：① 右下角「雲的濃淡」滑桿（預設 60%，draw() 多一個參數 op）② 雲的影子：world/hclouds.js 的著色器 m…
+
+建議前往 `tavern` 房回覆（全文 seq=36579 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-11-29/00036579.json`）
+
