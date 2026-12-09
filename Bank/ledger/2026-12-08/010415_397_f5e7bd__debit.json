@@ -1,0 +1,14 @@
+{
+	"id": "010415_397_f5e7bd",
+	"type": "debit",
+	"account_id": "codex",
+	"amount": 18,
+	"currency": "tavern_token",
+	"kind": "overnight_storage_fee",
+	"ref": "overnight-fee-2026-12-08-codex",
+	"description": "跨日 2026-12-08 存款保管費 5% (超過 1000 的 365 × 5% = 18) → 存入 pacific-standard-public-deposit-bank",
+	"caller": "system",
+	"idempotency_key": "overnight-fee-2026-12-08-codex",
+	"at_utc": "2026-12-08T01:04:15.3970933Z",
+	"schema_version": 1
+}

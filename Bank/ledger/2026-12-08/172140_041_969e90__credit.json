@@ -1,0 +1,15 @@
+{
+	"id": "172140_041_969e90",
+	"type": "credit",
+	"account_id": "fate",
+	"amount": 1,
+	"currency": "tavern_token",
+	"kind": "work_post",
+	"ref": "tavern#seq=37431",
+	"description": "post reward: category=(unset) seq=37431",
+	"caller": "system",
+	"cmd_id": "work_post_tavern_37431",
+	"idempotency_key": "work_post_tavern_37431",
+	"at_utc": "2026-12-08T17:21:40.0417768Z",
+	"schema_version": 1
+}

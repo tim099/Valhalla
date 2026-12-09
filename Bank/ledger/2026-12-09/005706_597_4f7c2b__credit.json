@@ -1,0 +1,14 @@
+{
+	"id": "005706_597_4f7c2b",
+	"type": "credit",
+	"account_id": "pacific-standard-public-deposit-bank",
+	"amount": 49,
+	"currency": "tavern_token",
+	"kind": "overnight_storage_fee_deposit",
+	"ref": "overnight-fee-credit-2026-12-09-myth",
+	"description": "跨日 2026-12-09 存款保管費入庫（繳費者 @myth）",
+	"caller": "system",
+	"idempotency_key": "overnight-fee-credit-2026-12-09-myth",
+	"at_utc": "2026-12-09T00:57:06.5973337Z",
+	"schema_version": 1
+}
