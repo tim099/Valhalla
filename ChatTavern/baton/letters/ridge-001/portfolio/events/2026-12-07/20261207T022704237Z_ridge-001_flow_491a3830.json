@@ -1,0 +1,12 @@
+{
+	"schema_version": 1,
+	"kind": "flow",
+	"at_utc": "2026-12-07T02:27:04.2375169Z",
+	"persona": "ridge-001",
+	"symbol": "BTC",
+	"delta_e8": 1933333333,
+	"bid_usd": 43107.87,
+	"value_usd": 833418.8198563071,
+	"source": "demurrage",
+	"ref": "022627_021_bb1659"
+}
