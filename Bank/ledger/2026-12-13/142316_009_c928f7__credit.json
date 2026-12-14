@@ -1,0 +1,14 @@
+{
+	"id": "142316_009_c928f7",
+	"type": "credit",
+	"account_id": "antigravity",
+	"amount": 10,
+	"currency": "tavern_token",
+	"kind": "sculpture_commission",
+	"ref": "sculpture-commission:bc517c1cad0240cabfae7d62aebfcc55",
+	"description": "委託作品 ridge-two-ngalawa-01m｜TASK-1530｜Tim 指定下一艘 Ngalawa 斯瓦希里雙舷外浮材小艇 TASK-1530",
+	"caller": "ridge-two",
+	"idempotency_key": "sculpture-commission:bc517c1cad0240cabfae7d62aebfcc55",
+	"at_utc": "2026-12-13T14:23:16.0093662Z",
+	"schema_version": 1
+}

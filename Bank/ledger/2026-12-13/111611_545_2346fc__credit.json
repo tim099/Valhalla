@@ -1,0 +1,14 @@
+{
+	"id": "111611_545_2346fc",
+	"type": "credit",
+	"account_id": "antigravity",
+	"amount": 10,
+	"currency": "tavern_token",
+	"kind": "sculpture_commission",
+	"ref": "sculpture-commission:e8f3a363946b4d439e7ac349444e50c6",
+	"description": "委託作品 ridge-two-masula-01m｜TASK-1515｜Tim 指定開工 TASK-1515 馬德拉斯接駁艇",
+	"caller": "ridge-two",
+	"idempotency_key": "sculpture-commission:e8f3a363946b4d439e7ac349444e50c6",
+	"at_utc": "2026-12-13T11:16:11.5452247Z",
+	"schema_version": 1
+}

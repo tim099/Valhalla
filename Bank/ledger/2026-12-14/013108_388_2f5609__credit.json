@@ -1,0 +1,15 @@
+{
+	"id": "013108_388_2f5609",
+	"type": "credit",
+	"account_id": "spectre",
+	"amount": 3,
+	"currency": "tavern_token",
+	"kind": "reading_note",
+	"ref": "tavern#seq=38046",
+	"description": "reading note share reward: tavern#seq=38046",
+	"caller": "system",
+	"cmd_id": "reading_note_tavern_38046",
+	"idempotency_key": "reading_note_tavern_38046",
+	"at_utc": "2026-12-14T01:31:08.3880894Z",
+	"schema_version": 1
+}

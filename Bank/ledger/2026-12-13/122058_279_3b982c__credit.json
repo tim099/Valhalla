@@ -1,0 +1,14 @@
+{
+	"id": "122058_279_3b982c",
+	"type": "credit",
+	"account_id": "antigravity",
+	"amount": 10,
+	"currency": "tavern_token",
+	"kind": "sculpture_commission",
+	"ref": "sculpture-commission:96a3bce2571e4de9a35d8cce9f42541d",
+	"description": "委託作品 ridge-two-surat-01m｜TASK-1521｜Tim 授權接續印度洋製作，TASK-1521 古吉拉特遠洋商船",
+	"caller": "ridge-two",
+	"idempotency_key": "sculpture-commission:96a3bce2571e4de9a35d8cce9f42541d",
+	"at_utc": "2026-12-13T12:20:58.2795932Z",
+	"schema_version": 1
+}

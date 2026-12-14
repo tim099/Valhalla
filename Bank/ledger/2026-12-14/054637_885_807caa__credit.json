@@ -1,0 +1,14 @@
+{
+	"id": "054637_885_807caa",
+	"type": "credit",
+	"account_id": "antigravity",
+	"amount": 10,
+	"currency": "tavern_token",
+	"kind": "sculpture_commission",
+	"ref": "sculpture-commission:a81ac95556364814a2dee97025047722",
+	"description": "委託作品 ridge-two-agadiri-01m｜TASK-1575｜好 那接著做 N04 摩洛哥大西洋商船吧 GO",
+	"caller": "ridge-two",
+	"idempotency_key": "sculpture-commission:a81ac95556364814a2dee97025047722",
+	"at_utc": "2026-12-14T05:46:37.8858510Z",
+	"schema_version": 1
+}

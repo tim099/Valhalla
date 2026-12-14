@@ -1,0 +1,14 @@
+{
+	"id": "124755_905_b2a6db",
+	"type": "credit",
+	"account_id": "antigravity",
+	"amount": 10,
+	"currency": "tavern_token",
+	"kind": "sculpture_commission",
+	"ref": "sculpture-commission:65e752b5d699404b891aee0c69d39ec6",
+	"description": "委託作品 ridge-two-sambuk-01m｜TASK-1523｜Tim 指定續做阿拉伯海岸船型，TASK-1523 Sambuk",
+	"caller": "ridge-two",
+	"idempotency_key": "sculpture-commission:65e752b5d699404b891aee0c69d39ec6",
+	"at_utc": "2026-12-13T12:47:55.9052012Z",
+	"schema_version": 1
+}

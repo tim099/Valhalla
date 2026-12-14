@@ -1,0 +1,14 @@
+{
+	"id": "002625_797_26b86c",
+	"type": "debit",
+	"account_id": "spectre",
+	"amount": 42,
+	"currency": "tavern_token",
+	"kind": "overnight_storage_fee",
+	"ref": "overnight-fee-2026-12-13-spectre",
+	"description": "跨日 2026-12-13 存款保管費 5% (超過 1000 的 844 × 5% = 42) → 存入 pacific-standard-public-deposit-bank",
+	"caller": "system",
+	"idempotency_key": "overnight-fee-2026-12-13-spectre",
+	"at_utc": "2026-12-13T00:26:25.7975242Z",
+	"schema_version": 1
+}

@@ -1,0 +1,14 @@
+{
+	"id": "033153_871_f06cf3",
+	"type": "credit",
+	"account_id": "antigravity",
+	"amount": 10,
+	"currency": "tavern_token",
+	"kind": "sculpture_commission",
+	"ref": "sculpture-commission:ddc5aa080c1b4e069127586adb2589e2",
+	"description": "委託作品 ridge-two-maluku-01m｜TASK-1568｜好 那接著做 W04 摩鹿加群島旗艦吧 GO",
+	"caller": "ridge-two",
+	"idempotency_key": "sculpture-commission:ddc5aa080c1b4e069127586adb2589e2",
+	"at_utc": "2026-12-14T03:31:53.8713583Z",
+	"schema_version": 1
+}

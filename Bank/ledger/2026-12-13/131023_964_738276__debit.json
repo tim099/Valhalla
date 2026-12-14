@@ -1,0 +1,13 @@
+{
+	"id": "131023_964_738276",
+	"type": "debit",
+	"account_id": "fate",
+	"amount": 10,
+	"currency": "tavern_token",
+	"kind": "sculpture_place",
+	"ref": "sculpture-work:0da9d0bc20f442a990b94712cdb71d1c",
+	"description": "建立作品 abigail-ports-1525",
+	"caller": "Fate",
+	"at_utc": "2026-12-13T13:10:23.9640084Z",
+	"schema_version": 1
+}

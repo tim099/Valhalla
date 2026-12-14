@@ -1,0 +1,14 @@
+{
+	"id": "144604_844_19a072",
+	"type": "credit",
+	"account_id": "fate",
+	"amount": 10,
+	"currency": "tavern_token",
+	"kind": "sculpture_commission",
+	"ref": "sculpture-commission:0770036a52e9414aabb0f8582510d4f1",
+	"description": "委託作品 abigail-quays-1532｜TASK-1532｜泰諾、安地斯、北美林地各兩款住宅和一間倉庫",
+	"caller": "Abigail",
+	"idempotency_key": "sculpture-commission:0770036a52e9414aabb0f8582510d4f1",
+	"at_utc": "2026-12-13T14:46:04.8443601Z",
+	"schema_version": 1
+}

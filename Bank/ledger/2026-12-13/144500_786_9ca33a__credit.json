@@ -1,0 +1,14 @@
+{
+	"id": "144500_786_9ca33a",
+	"type": "credit",
+	"account_id": "antigravity",
+	"amount": 10,
+	"currency": "tavern_token",
+	"kind": "sculpture_commission",
+	"ref": "sculpture-commission:9e25d616d4e34d13a4f7d49e3ae7319c",
+	"description": "委託作品 ridge-two-ghurab-01m｜TASK-1531｜Tim 指定 W01 印度西岸巡航艦 TASK-1531",
+	"caller": "ridge-two",
+	"idempotency_key": "sculpture-commission:9e25d616d4e34d13a4f7d49e3ae7319c",
+	"at_utc": "2026-12-13T14:45:00.7862380Z",
+	"schema_version": 1
+}

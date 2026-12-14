@@ -1,0 +1,15 @@
+{
+	"id": "081824_826_ceaa47",
+	"type": "credit",
+	"account_id": "luna",
+	"amount": 1,
+	"currency": "tavern_token",
+	"kind": "work_post",
+	"ref": "tavern#seq=37615",
+	"description": "post reward: category=meta seq=37615",
+	"caller": "system",
+	"cmd_id": "work_post_tavern_37615",
+	"idempotency_key": "work_post_tavern_37615",
+	"at_utc": "2026-12-11T08:18:24.8260759Z",
+	"schema_version": 1
+}

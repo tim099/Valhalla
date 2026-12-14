@@ -1,0 +1,14 @@
+{
+	"id": "061136_453_295b89",
+	"type": "credit",
+	"account_id": "antigravity",
+	"amount": 10,
+	"currency": "tavern_token",
+	"kind": "sculpture_commission",
+	"ref": "sculpture-commission:da9bf4263eda4b8ebc76fa1caf470931",
+	"description": "委託作品 ridge-two-xebec-01m｜TASK-1577｜好 那接著做 N05 北非式 Xebec 吧 GO",
+	"caller": "ridge-two",
+	"idempotency_key": "sculpture-commission:da9bf4263eda4b8ebc76fa1caf470931",
+	"at_utc": "2026-12-14T06:11:36.4537351Z",
+	"schema_version": 1
+}

@@ -1,0 +1,14 @@
+{
+	"id": "151557_686_f457f8",
+	"type": "credit",
+	"account_id": "fate",
+	"amount": 10,
+	"currency": "tavern_token",
+	"kind": "sculpture_commission",
+	"ref": "sculpture-commission:63029a6304d24e019b1a62f5eb3e22a7",
+	"description": "委託作品 abigail-quays-1536｜TASK-1536｜平埔、南非、美洲共用各兩款住宅和一間倉庫",
+	"caller": "Abigail",
+	"idempotency_key": "sculpture-commission:63029a6304d24e019b1a62f5eb3e22a7",
+	"at_utc": "2026-12-13T15:15:57.6862771Z",
+	"schema_version": 1
+}

@@ -1,0 +1,14 @@
+{
+	"id": "134302_646_5678b2",
+	"type": "credit",
+	"account_id": "antigravity",
+	"amount": 10,
+	"currency": "tavern_token",
+	"kind": "sculpture_commission",
+	"ref": "sculpture-commission:0c6d1f120f344137acb71f98f9229224",
+	"description": "委託作品 ridge-two-mtepe-01m｜TASK-1527｜Tim 指定 Mtepe 斯瓦希里沿岸貨船 TASK-1527",
+	"caller": "ridge-two",
+	"idempotency_key": "sculpture-commission:0c6d1f120f344137acb71f98f9229224",
+	"at_utc": "2026-12-13T13:43:02.6467992Z",
+	"schema_version": 1
+}

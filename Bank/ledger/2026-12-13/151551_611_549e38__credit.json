@@ -1,0 +1,14 @@
+{
+	"id": "151551_611_549e38",
+	"type": "credit",
+	"account_id": "antigravity",
+	"amount": 10,
+	"currency": "tavern_token",
+	"kind": "sculpture_commission",
+	"ref": "sculpture-commission:6a78bd24decd4b8788e8bc628b3d3343",
+	"description": "委託作品 ridge-two-omanescort-01m｜TASK-1537｜Tim 指定 W02 阿曼遠洋護航艦 TASK-1537",
+	"caller": "ridge-two",
+	"idempotency_key": "sculpture-commission:6a78bd24decd4b8788e8bc628b3d3343",
+	"at_utc": "2026-12-13T15:15:51.6112614Z",
+	"schema_version": 1
+}

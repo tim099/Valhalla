@@ -1,0 +1,14 @@
+{
+	"id": "004048_548_590cf4",
+	"type": "credit",
+	"account_id": "fate",
+	"amount": 10,
+	"currency": "tavern_token",
+	"kind": "sculpture_commission",
+	"ref": "sculpture-commission:92801b651f064046a425d72d175b2cc1",
+	"description": "委託作品 abigail-quays-1551｜TASK-1551｜七款宗教建築與共用禮堂",
+	"caller": "Abigail",
+	"idempotency_key": "sculpture-commission:92801b651f064046a425d72d175b2cc1",
+	"at_utc": "2026-12-14T00:40:48.5482878Z",
+	"schema_version": 1
+}

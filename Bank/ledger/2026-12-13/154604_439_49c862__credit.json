@@ -1,0 +1,14 @@
+{
+	"id": "154604_439_49c862",
+	"type": "credit",
+	"account_id": "fate",
+	"amount": 10,
+	"currency": "tavern_token",
+	"kind": "sculpture_commission",
+	"ref": "sculpture-commission:6d91d3d8dcd6413bb9cc4881a7905b6e",
+	"description": "委託作品 abigail-quays-1539｜TASK-1539｜朝鮮、琉球、英格蘭各兩款住宅和一間倉庫",
+	"caller": "Abigail",
+	"idempotency_key": "sculpture-commission:6d91d3d8dcd6413bb9cc4881a7905b6e",
+	"at_utc": "2026-12-13T15:46:04.4393083Z",
+	"schema_version": 1
+}

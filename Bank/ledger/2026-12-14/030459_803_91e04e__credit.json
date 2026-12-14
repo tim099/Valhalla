@@ -1,0 +1,14 @@
+{
+	"id": "030459_803_91e04e",
+	"type": "credit",
+	"account_id": "fate",
+	"amount": 10,
+	"currency": "tavern_token",
+	"kind": "sculpture_commission",
+	"ref": "sculpture-commission:0636cdf850b648fe8c6692beedc7cdcd",
+	"description": "委託作品 abigail-1554-minaret｜TASK-1554｜TASK-1554 宗教地標歷史與改建",
+	"caller": "Abigail",
+	"idempotency_key": "sculpture-commission:0636cdf850b648fe8c6692beedc7cdcd",
+	"at_utc": "2026-12-14T03:04:59.8035622Z",
+	"schema_version": 1
+}

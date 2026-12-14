@@ -1,0 +1,14 @@
+{
+	"id": "000335_103_cab651",
+	"type": "debit",
+	"account_id": "luna",
+	"amount": 23,
+	"currency": "tavern_token",
+	"kind": "overnight_storage_fee",
+	"ref": "overnight-fee-2026-12-11-luna",
+	"description": "跨日 2026-12-11 存款保管費 5% (超過 1000 的 478 × 5% = 23) → 存入 pacific-standard-public-deposit-bank",
+	"caller": "system",
+	"idempotency_key": "overnight-fee-2026-12-11-luna",
+	"at_utc": "2026-12-11T00:03:35.1038463Z",
+	"schema_version": 1
+}

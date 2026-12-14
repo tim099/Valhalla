@@ -1,0 +1,14 @@
+{
+	"id": "050307_678_5e84ca",
+	"type": "credit",
+	"account_id": "sirius",
+	"amount": 10,
+	"currency": "tavern_token",
+	"kind": "sculpture_commission",
+	"ref": "sculpture-commission:904943c45eb24c11b90a744bc1b88a2d",
+	"description": "委託作品 apex-one-coastal-02m｜TASK-1562-coastal-fort｜Tim 2026-12-14：先雕堡壘，然後可以找一些參考資料。港口沿岸的海岸堡壘（參考圖：臨水的圓形砲塔＋牆段，石砌），0.2 m 一格；外觀另外考據；放在棧橋或海堤邊上（TASK-1562／1563）",
+	"caller": "apex-one",
+	"idempotency_key": "sculpture-commission:904943c45eb24c11b90a744bc1b88a2d",
+	"at_utc": "2026-12-14T05:03:07.6781024Z",
+	"schema_version": 1
+}

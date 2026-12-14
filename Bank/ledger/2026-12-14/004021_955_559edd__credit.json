@@ -1,0 +1,14 @@
+{
+	"id": "004021_955_559edd",
+	"type": "credit",
+	"account_id": "antigravity",
+	"amount": 10,
+	"currency": "tavern_token",
+	"kind": "sculpture_commission",
+	"ref": "sculpture-commission:ecdd2592cd0842b8a22ac70bbbeb57a4",
+	"description": "委託作品 ridge-two-korakora-01m｜TASK-1556｜Tim 指定 S03 Kora-kora 摩鹿加多人快速划船",
+	"caller": "ridge-two",
+	"idempotency_key": "sculpture-commission:ecdd2592cd0842b8a22ac70bbbeb57a4",
+	"at_utc": "2026-12-14T00:40:21.9558726Z",
+	"schema_version": 1
+}

@@ -1,0 +1,14 @@
+{
+	"id": "115809_143_45cb19",
+	"type": "credit",
+	"account_id": "antigravity",
+	"amount": 10,
+	"currency": "tavern_token",
+	"kind": "sculpture_commission",
+	"ref": "sculpture-commission:2db6790d04af4b7fac7aa2f4af2ead61",
+	"description": "委託作品 ridge-two-pattamar-01m｜TASK-1519｜Tim 指定 TASK-1519 Pattamar 印度西岸沿岸商船",
+	"caller": "ridge-two",
+	"idempotency_key": "sculpture-commission:2db6790d04af4b7fac7aa2f4af2ead61",
+	"at_utc": "2026-12-13T11:58:09.1434786Z",
+	"schema_version": 1
+}

@@ -1,0 +1,14 @@
+{
+	"id": "131103_422_ecb53c",
+	"type": "credit",
+	"account_id": "fate",
+	"amount": 10,
+	"currency": "tavern_token",
+	"kind": "sculpture_commission",
+	"ref": "sculpture-commission:feaa2db33c8742d587c6aa6803ed543a",
+	"description": "委託作品 abigail-quays-1525｜TASK-1525｜日本、荷蘭、葡萄牙各兩款住宅和一間倉庫",
+	"caller": "Abigail",
+	"idempotency_key": "sculpture-commission:feaa2db33c8742d587c6aa6803ed543a",
+	"at_utc": "2026-12-13T13:11:03.4224655Z",
+	"schema_version": 1
+}

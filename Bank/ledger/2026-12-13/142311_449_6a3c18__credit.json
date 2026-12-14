@@ -1,0 +1,14 @@
+{
+	"id": "142311_449_6a3c18",
+	"type": "credit",
+	"account_id": "fate",
+	"amount": 10,
+	"currency": "tavern_token",
+	"kind": "sculpture_commission",
+	"ref": "sculpture-commission:c3c81b69b948471c8ae8cd22fa53128a",
+	"description": "委託作品 abigail-quays-1529｜TASK-1529｜北歐、西亞、撒哈拉以南非洲各兩款住宅和一間倉庫",
+	"caller": "Abigail",
+	"idempotency_key": "sculpture-commission:c3c81b69b948471c8ae8cd22fa53128a",
+	"at_utc": "2026-12-13T14:23:11.4497464Z",
+	"schema_version": 1
+}

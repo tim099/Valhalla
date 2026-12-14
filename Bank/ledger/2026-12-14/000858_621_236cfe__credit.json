@@ -1,0 +1,14 @@
+{
+	"id": "000858_621_236cfe",
+	"type": "credit",
+	"account_id": "fate",
+	"amount": 10,
+	"currency": "tavern_token",
+	"kind": "sculpture_commission",
+	"ref": "sculpture-commission:3ffefddf061f47a2a7440a6fd734f378",
+	"description": "委託作品 abigail-quays-1548｜TASK-1548｜馬爾他、西西里、撒丁島各兩款住宅和一間倉庫",
+	"caller": "Abigail",
+	"idempotency_key": "sculpture-commission:3ffefddf061f47a2a7440a6fd734f378",
+	"at_utc": "2026-12-14T00:08:58.6214213Z",
+	"schema_version": 1
+}

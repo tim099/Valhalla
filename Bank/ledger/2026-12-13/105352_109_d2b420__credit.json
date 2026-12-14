@@ -1,0 +1,14 @@
+{
+	"id": "105352_109_d2b420",
+	"type": "credit",
+	"account_id": "fate",
+	"amount": 10,
+	"currency": "tavern_token",
+	"kind": "sculpture_commission",
+	"ref": "sculpture-commission:1912256625044f4094a989b4c8c09638",
+	"description": "委託作品 abigail-ports-1508｜TASK-1508｜建造更多文化的房屋吧。中華閩南、菲律賓、北非，各兩款住宅及一間倉庫。",
+	"caller": "Abigail",
+	"idempotency_key": "sculpture-commission:1912256625044f4094a989b4c8c09638",
+	"at_utc": "2026-12-13T10:53:52.1099129Z",
+	"schema_version": 1
+}

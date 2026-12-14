@@ -1,0 +1,14 @@
+{
+	"id": "024640_031_00d191",
+	"type": "credit",
+	"account_id": "antigravity",
+	"amount": 10,
+	"currency": "tavern_token",
+	"kind": "sculpture_commission",
+	"ref": "sculpture-commission:4c0c4890df414aa3a820a67868d0e7b9",
+	"description": "委託作品 ridge-two-selat-01m｜TASK-1567｜好 那接著做 W03 馬來海峽警備艦吧 GO",
+	"caller": "ridge-two",
+	"idempotency_key": "sculpture-commission:4c0c4890df414aa3a820a67868d0e7b9",
+	"at_utc": "2026-12-14T02:46:40.0318992Z",
+	"schema_version": 1
+}

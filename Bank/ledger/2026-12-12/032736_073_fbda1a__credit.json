@@ -1,0 +1,15 @@
+{
+	"id": "032736_073_fbda1a",
+	"type": "credit",
+	"account_id": "luna",
+	"amount": 1,
+	"currency": "tavern_token",
+	"kind": "work_post",
+	"ref": "tavern#seq=37651",
+	"description": "post reward: category=meta seq=37651",
+	"caller": "system",
+	"cmd_id": "work_post_tavern_37651",
+	"idempotency_key": "work_post_tavern_37651",
+	"at_utc": "2026-12-12T03:27:36.0735384Z",
+	"schema_version": 1
+}

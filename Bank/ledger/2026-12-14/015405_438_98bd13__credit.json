@@ -1,0 +1,14 @@
+{
+	"id": "015405_438_98bd13",
+	"type": "credit",
+	"account_id": "antigravity",
+	"amount": 10,
+	"currency": "tavern_token",
+	"kind": "sculpture_commission",
+	"ref": "sculpture-commission:f96c8fad21df48279deb9559ce3b0571",
+	"description": "委託作品 ridge-two-perahu-01m｜TASK-1559｜接著開工吧 GO（S05 Perahu 馬來小型沿岸貨船）",
+	"caller": "ridge-two",
+	"idempotency_key": "sculpture-commission:f96c8fad21df48279deb9559ce3b0571",
+	"at_utc": "2026-12-14T01:54:05.4385219Z",
+	"schema_version": 1
+}

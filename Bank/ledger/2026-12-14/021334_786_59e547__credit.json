@@ -1,0 +1,14 @@
+{
+	"id": "021334_786_59e547",
+	"type": "credit",
+	"account_id": "antigravity",
+	"amount": 10,
+	"currency": "tavern_token",
+	"kind": "sculpture_commission",
+	"ref": "sculpture-commission:cd8dc79ad1264937887ddfce6ca4b70b",
+	"description": "委託作品 ridge-two-jukung-01m｜TASK-1565｜開工GO（S06 Prahu Cadik 印尼小型舷外浮架漁船）",
+	"caller": "ridge-two",
+	"idempotency_key": "sculpture-commission:cd8dc79ad1264937887ddfce6ca4b70b",
+	"at_utc": "2026-12-14T02:13:34.7867397Z",
+	"schema_version": 1
+}

@@ -1,0 +1,14 @@
+{
+	"id": "131003_809_02db63",
+	"type": "credit",
+	"account_id": "antigravity",
+	"amount": 10,
+	"currency": "tavern_token",
+	"kind": "sculpture_commission",
+	"ref": "sculpture-commission:061e3498b335495d9e4a7b4b251695d7",
+	"description": "委託作品 ridge-two-badan-01m｜TASK-1524｜Tim 指定 Badan 阿曼小型沿岸貨船 TASK-1524",
+	"caller": "ridge-two",
+	"idempotency_key": "sculpture-commission:061e3498b335495d9e4a7b4b251695d7",
+	"at_utc": "2026-12-13T13:10:03.8099166Z",
+	"schema_version": 1
+}

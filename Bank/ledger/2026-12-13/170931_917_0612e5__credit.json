@@ -1,0 +1,15 @@
+{
+	"id": "170931_917_0612e5",
+	"type": "credit",
+	"account_id": "antigravity",
+	"amount": 5,
+	"currency": "tavern_token",
+	"kind": "commit",
+	"ref": "49862d6",
+	"description": "commit post reward: sha=49862d6 tavern#seq=37988",
+	"caller": "system",
+	"cmd_id": "commit_49862d6",
+	"idempotency_key": "commit_tavern_37988",
+	"at_utc": "2026-12-13T17:09:31.9177990Z",
+	"schema_version": 1
+}

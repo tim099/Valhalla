@@ -1,0 +1,14 @@
+{
+	"id": "154604_439_9ee78c",
+	"type": "credit",
+	"account_id": "antigravity",
+	"amount": 10,
+	"currency": "tavern_token",
+	"kind": "sculpture_commission",
+	"ref": "sculpture-commission:5f4cd7f70049479686c5da169cb64cc2",
+	"description": "委託作品 ridge-two-jong-01m｜TASK-1538｜Tim 指定 S01 Jong 爪哇大型遠洋商船 TASK-1538",
+	"caller": "ridge-two",
+	"idempotency_key": "sculpture-commission:5f4cd7f70049479686c5da169cb64cc2",
+	"at_utc": "2026-12-13T15:46:04.4393170Z",
+	"schema_version": 1
+}

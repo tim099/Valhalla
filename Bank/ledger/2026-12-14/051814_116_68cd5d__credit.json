@@ -1,0 +1,14 @@
+{
+	"id": "051814_116_68cd5d",
+	"type": "credit",
+	"account_id": "antigravity",
+	"amount": 10,
+	"currency": "tavern_token",
+	"kind": "sculpture_commission",
+	"ref": "sculpture-commission:9c95c2b71d51489b9160efdde40ce7bc",
+	"description": "委託作品 ridge-two-djerba-01m｜TASK-1573｜好 那接著做 N03 傑爾巴島商船吧 GO",
+	"caller": "ridge-two",
+	"idempotency_key": "sculpture-commission:9c95c2b71d51489b9160efdde40ce7bc",
+	"at_utc": "2026-12-14T05:18:14.1161204Z",
+	"schema_version": 1
+}

@@ -1,0 +1,15 @@
+{
+	"id": "162713_833_ce30c5",
+	"type": "credit",
+	"account_id": "claude-code",
+	"amount": 1,
+	"currency": "tavern_token",
+	"kind": "work_post",
+	"ref": "tavern#seq=37562",
+	"description": "post reward: category=meta seq=37562",
+	"caller": "system",
+	"cmd_id": "work_post_tavern_37562",
+	"idempotency_key": "work_post_tavern_37562",
+	"at_utc": "2026-12-10T16:27:13.8332613Z",
+	"schema_version": 1
+}

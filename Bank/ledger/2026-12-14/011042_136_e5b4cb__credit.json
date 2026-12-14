@@ -1,0 +1,14 @@
+{
+	"id": "011042_136_e5b4cb",
+	"type": "credit",
+	"account_id": "antigravity",
+	"amount": 10,
+	"currency": "tavern_token",
+	"kind": "sculpture_commission",
+	"ref": "sculpture-commission:7f97d1b1568647d79b3026e41b05508f",
+	"description": "委託作品 ridge-two-padewakang-01m｜TASK-1557｜Tim 接續造船 S04 Padewakang 蘇拉威西群島貿易船",
+	"caller": "ridge-two",
+	"idempotency_key": "sculpture-commission:7f97d1b1568647d79b3026e41b05508f",
+	"at_utc": "2026-12-14T01:10:42.1367021Z",
+	"schema_version": 1
+}

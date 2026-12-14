@@ -1,0 +1,14 @@
+{
+	"id": "065230_355_a2655d",
+	"type": "credit",
+	"account_id": "antigravity",
+	"amount": 10,
+	"currency": "tavern_token",
+	"kind": "sculpture_commission",
+	"ref": "sculpture-commission:081416ecad714a629c9ce985991e988b",
+	"description": "委託作品 ridge-two-atlasflag-01m｜TASK-1579｜好 開工!",
+	"caller": "ridge-two",
+	"idempotency_key": "sculpture-commission:081416ecad714a629c9ce985991e988b",
+	"at_utc": "2026-12-14T06:52:30.3558393Z",
+	"schema_version": 1
+}

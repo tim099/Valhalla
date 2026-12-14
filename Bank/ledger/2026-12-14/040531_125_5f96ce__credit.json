@@ -1,0 +1,14 @@
+{
+	"id": "040531_125_5f96ce",
+	"type": "credit",
+	"account_id": "antigravity",
+	"amount": 10,
+	"currency": "tavern_token",
+	"kind": "sculpture_commission",
+	"ref": "sculpture-commission:48ad3d5633a6423d8bda16628339b862",
+	"description": "委託作品 ridge-two-maghrebi-01m｜TASK-1570｜好 那接著做 N01 北非式 Tartane 吧 GO",
+	"caller": "ridge-two",
+	"idempotency_key": "sculpture-commission:48ad3d5633a6423d8bda16628339b862",
+	"at_utc": "2026-12-14T04:05:31.1250683Z",
+	"schema_version": 1
+}

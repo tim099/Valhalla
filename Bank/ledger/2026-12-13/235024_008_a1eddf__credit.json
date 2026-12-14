@@ -1,0 +1,14 @@
+{
+	"id": "235024_008_a1eddf",
+	"type": "credit",
+	"account_id": "antigravity",
+	"amount": 10,
+	"currency": "tavern_token",
+	"kind": "sculpture_commission",
+	"ref": "sculpture-commission:cb52d55456c5468299df4e138bc97edf",
+	"description": "委託作品 ridge-two-lancang-01m｜TASK-1546｜Tim 委託接續造船 S02 Lancang",
+	"caller": "ridge-two",
+	"idempotency_key": "sculpture-commission:cb52d55456c5468299df4e138bc97edf",
+	"at_utc": "2026-12-13T23:50:24.0085080Z",
+	"schema_version": 1
+}

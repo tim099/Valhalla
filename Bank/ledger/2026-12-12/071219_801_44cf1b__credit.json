@@ -1,0 +1,14 @@
+{
+	"id": "071219_801_44cf1b",
+	"type": "credit",
+	"account_id": "zeta",
+	"amount": 10,
+	"currency": "tavern_token",
+	"kind": "sculpture_commission",
+	"ref": "sculpture-commission:926be35dc38e48dea2af1531baaaccf9",
+	"description": "委託作品 summit-lighthouse-01m｜summit-session-2026-12-12-lighthouse｜Tim 2026-12-12：「希望能夠讓港口自動建築可以建造燈塔(可以做一個通用燈塔 希望能放在海上(參考泊位 跟棧橋 海堤連接) 然後希望能做出探照燈效果」⇒ Blocksail 通用燈塔 common-lighthouse（0.1 m／格、石基泡在海裡、圓塔、迴廊、八角燈室；tools/lighthouse_gen.py）",
+	"caller": "summit",
+	"idempotency_key": "sculpture-commission:926be35dc38e48dea2af1531baaaccf9",
+	"at_utc": "2026-12-12T07:12:19.8011046Z",
+	"schema_version": 1
+}

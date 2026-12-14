@@ -1,0 +1,14 @@
+{
+	"id": "011154_319_87dc22",
+	"type": "credit",
+	"account_id": "fate",
+	"amount": 10,
+	"currency": "tavern_token",
+	"kind": "sculpture_commission",
+	"ref": "sculpture-commission:f2bbcd1a9bca4aef8e09ce7cc2e59fe0",
+	"description": "委託作品 abigail-quays-1552｜TASK-1552｜街區小型宗教場所九款",
+	"caller": "Abigail",
+	"idempotency_key": "sculpture-commission:f2bbcd1a9bca4aef8e09ce7cc2e59fe0",
+	"at_utc": "2026-12-14T01:11:54.3199257Z",
+	"schema_version": 1
+}

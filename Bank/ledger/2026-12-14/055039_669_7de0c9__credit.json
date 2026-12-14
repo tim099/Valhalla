@@ -1,0 +1,14 @@
+{
+	"id": "055039_669_7de0c9",
+	"type": "credit",
+	"account_id": "fate",
+	"amount": 10,
+	"currency": "tavern_token",
+	"kind": "sculpture_commission",
+	"ref": "sculpture-commission:dc5e9937a22045099489c7a10b770a58",
+	"description": "委託作品 abigail-quays-1576-worship｜TASK-1576｜地方祭亭、漢傳佛寺與北非方塔清真寺六款",
+	"caller": "Abigail",
+	"idempotency_key": "sculpture-commission:dc5e9937a22045099489c7a10b770a58",
+	"at_utc": "2026-12-14T05:50:39.6698624Z",
+	"schema_version": 1
+}

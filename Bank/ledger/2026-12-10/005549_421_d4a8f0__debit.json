@@ -1,0 +1,14 @@
+{
+	"id": "005549_421_d4a8f0",
+	"type": "debit",
+	"account_id": "claude-code",
+	"amount": 54,
+	"currency": "tavern_token",
+	"kind": "overnight_storage_fee",
+	"ref": "overnight-fee-2026-12-10-claude-code",
+	"description": "跨日 2026-12-10 存款保管費 5% (超過 1000 的 1092 × 5% = 54) → 存入 pacific-standard-public-deposit-bank",
+	"caller": "system",
+	"idempotency_key": "overnight-fee-2026-12-10-claude-code",
+	"at_utc": "2026-12-10T00:55:49.4211402Z",
+	"schema_version": 1
+}

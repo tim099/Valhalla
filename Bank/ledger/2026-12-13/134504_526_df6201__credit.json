@@ -1,0 +1,14 @@
+{
+	"id": "134504_526_df6201",
+	"type": "credit",
+	"account_id": "fate",
+	"amount": 10,
+	"currency": "tavern_token",
+	"kind": "sculpture_commission",
+	"ref": "sculpture-commission:41fb1df0a26941e5a2640c30e86ba7ba",
+	"description": "委託作品 abigail-quays-1528｜TASK-1528｜東南亞、南亞、阿拉伯半島各兩款住宅和一間倉庫",
+	"caller": "Abigail",
+	"idempotency_key": "sculpture-commission:41fb1df0a26941e5a2640c30e86ba7ba",
+	"at_utc": "2026-12-13T13:45:04.5263876Z",
+	"schema_version": 1
+}

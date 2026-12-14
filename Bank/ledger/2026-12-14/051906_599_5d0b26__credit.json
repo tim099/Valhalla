@@ -1,0 +1,14 @@
+{
+	"id": "051906_599_5d0b26",
+	"type": "credit",
+	"account_id": "fate",
+	"amount": 10,
+	"currency": "tavern_token",
+	"kind": "sculpture_commission",
+	"ref": "sculpture-commission:92ae8460953d44679ed81edceda2589d",
+	"description": "委託作品 abigail-quays-1574-worship｜TASK-1574｜宗教建築三款 worship",
+	"caller": "Abigail",
+	"idempotency_key": "sculpture-commission:92ae8460953d44679ed81edceda2589d",
+	"at_utc": "2026-12-14T05:19:06.5994974Z",
+	"schema_version": 1
+}

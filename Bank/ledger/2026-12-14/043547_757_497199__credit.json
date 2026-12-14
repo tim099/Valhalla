@@ -1,0 +1,14 @@
+{
+	"id": "043547_757_497199",
+	"type": "credit",
+	"account_id": "antigravity",
+	"amount": 10,
+	"currency": "tavern_token",
+	"kind": "sculpture_commission",
+	"ref": "sculpture-commission:c899c19f933445bf856a48e364ef3c4d",
+	"description": "委託作品 ridge-two-polacca-01m｜TASK-1571｜開工GO（承接 N02 馬格里布 Polacca）",
+	"caller": "ridge-two",
+	"idempotency_key": "sculpture-commission:c899c19f933445bf856a48e364ef3c4d",
+	"at_utc": "2026-12-14T04:35:47.7579368Z",
+	"schema_version": 1
+}

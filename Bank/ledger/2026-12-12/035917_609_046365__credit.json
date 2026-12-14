@@ -1,0 +1,15 @@
+{
+	"id": "035917_609_046365",
+	"type": "credit",
+	"account_id": "luna",
+	"amount": 5,
+	"currency": "tavern_token",
+	"kind": "commit",
+	"ref": "87bebbdd1",
+	"description": "commit post reward: sha=87bebbdd1 tavern#seq=37655",
+	"caller": "system",
+	"cmd_id": "commit_87bebbdd1",
+	"idempotency_key": "commit_tavern_37655",
+	"at_utc": "2026-12-12T03:59:17.6093498Z",
+	"schema_version": 1
+}

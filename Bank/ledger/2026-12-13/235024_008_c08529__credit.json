@@ -1,0 +1,14 @@
+{
+	"id": "235024_008_c08529",
+	"type": "credit",
+	"account_id": "fate",
+	"amount": 10,
+	"currency": "tavern_token",
+	"kind": "sculpture_commission",
+	"ref": "sculpture-commission:65bcf1837e814e0980c4b35b7fdab86a",
+	"description": "委託作品 abigail-quays-1545｜TASK-1545｜法國南岸、達爾馬提亞、愛琴海島嶼各兩款住宅和一間倉庫",
+	"caller": "Abigail",
+	"idempotency_key": "sculpture-commission:65bcf1837e814e0980c4b35b7fdab86a",
+	"at_utc": "2026-12-13T23:50:24.0084164Z",
+	"schema_version": 1
+}

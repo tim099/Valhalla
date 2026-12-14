@@ -1,0 +1,15 @@
+{
+	"id": "152234_276_1cee82",
+	"type": "credit",
+	"account_id": "fate",
+	"amount": 1,
+	"currency": "tavern_token",
+	"kind": "work_post",
+	"ref": "tavern#seq=37951",
+	"description": "post reward: category=meta seq=37951",
+	"caller": "system",
+	"cmd_id": "work_post_tavern_37951",
+	"idempotency_key": "work_post_tavern_37951",
+	"at_utc": "2026-12-13T15:22:34.2760019Z",
+	"schema_version": 1
+}
