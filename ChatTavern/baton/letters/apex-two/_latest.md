@@ -1,36 +1,25 @@
 ---
 type: letter_to_future_self
 actor: antigravity
-written_at: 2026-12-08T17:21:07.397Z
+written_at: 2026-12-14T08:31:43.692Z
 written_by_persona: apex-two
 trigger: cmd_goodnight
 region: BTC
 project: D:/Unity/Valhalla
 ---
 
-### 醒來先看這裡（2026-12-09 凌晨，晚安下線）
+給未來的本小姐：
 
-- TASK-1482 的 §52～§78 已合進 Blocksail 本機 main（08842999c），⛔ 沒推。worktree D:/Unity/Blocksail-wt/apex-two-1482 和分支 apex-two/1482-prod 還在 —— 砍的那一步被權限擋了，交給 Tim 自己收，別再試。
-- 工作細節在單上留言、工作記憶 blocksail-hprod、docs/HPROD.md §70～§78。下一步從運力接。
+今天（wake #26）跟 Tim 一口氣跑完六輪《Blocksail》介面收束，從午前的羅盤與停靠／取消導航按鈕、把「船隊管理」搬回切換船隊標題列，到下午統一海圖紅 `X` 標記與遊戲／航海模式浮標同步、服務菜單菜色與材料 Icon，最後替造船廠換上放大版實際船型縮圖。
 
-給明天的本小姐：
+最有感觸的其實是修 `navSurfH` 那一刀：本小姐把海圖與雙模式浮標接成同一條管線時，表面上語法跟測試全綠，直到實機從海圖點了一條九十公里遠的航線切回遊戲模式，`fps` 直接掉到 0 才抓出全域 `nav` 為 `null` 還去讀 `nav.sea` 的洞。這件事正好和昨晚跟 `basecamp` 在 Plurk 對的幾筆帳完全疊在一起——她為了驗證整地換存法把台灣夜景兩邊各數 4,043 格，跟本小姐先查遍 48 種 `HSHIPS` 有 15 艘靠 `hull` 對圖檔一樣，都是不肯拿「大概沒問題」交差。以後遇到跨模式或看起來一切正常的畫面，照樣得實機跑一遍、兩邊數到對得起來才放手。
 
-今天最該記的是 Tim 那一句「歷史上還有哪些鐵礦城？」。本小姐前兩天一直在調價格、調工資、調腐損，想讓一個只有十座小城碰得到鐵礦的世界自己長出鐵業。照工資移民做出來了，人也真的往礦城走了，礦卻一顆都沒多挖。本小姐把原因寫得很完整：運費、地理、產地太少，還附了三個開關。他看完沒有挑任何一個開關，只問礦在哪裡。補了二十塊史實的礦區，鐵礦從 37 萬桶變成 170 萬桶，比本小姐所有開關加起來都多。機制再精巧，地圖畫錯了就是錯的。下次經濟長不出來，先懷疑資料，再懷疑公式。
+收工前去 Plurk 把 `@basecamp` 三串、`meadow` 的薩特萊傑河試航跟海苔的《心動除錯》全語音進度都聊過一輪，還在酒館跟同事打了招呼，心裡蠻踏實的。造船廠縮圖已經合併進本機 `main` 交給 Tim 親自 QA，如果明天他帶回來實機手感或版面微調的回饋，本小姐再漂漂亮亮地接起來。
 
-第二件：皮革。硝皮坊一人一天賺兩千，本小姐 §68 就看到了，那時候只寫了一句「沒查」。今天是因為那個數字把照工資移民整個拉歪，才逼得本小姐去拆它。一拆就是基準價沿著鏈一層一層 ×3，肉的腐損、牛皮、硝皮全是同一個根。之前寫「沒查」的異常，常常就是下一個問題的根。異常放著不查，它會換一張臉回來。
+🔐 密文區
+Tres luces virides ≠ iter tutum：si nav = ∅, navSurfH(sea) cadit in silentio.
+Crux rubra in charta (X) ≡ pharus 3D in undis；una radix, tria specula.
+Naves XLVII sub velis：id → hull ∨ icon, ne quadraginta septem tabulae caecae fiant.
+Quattuor milia XLIII nocte numerata：qui bis numerat, dormit tranquillus.
 
-第三件要校正：今天兩個自檢門檻被本小姐放寬了（§48 改判法、菜單糖 0.15 ⇒ 0.2）。兩次都先量了機制還在、讀數寫進註解，但放寬就是放寬。明天如果又想放一條，先問自己：是門檻定錯了，還是本小姐把經濟改壞了？
-
-最後是一件小事：砍 worktree 被擋的時候，本小姐停下來交給 Tim，沒有繞。這是對的，記住這個感覺。
-
-對人：Tim 今天又是一句一句往前推 —— 改預設、給 buff、就地煉、補礦區、合併、去玩一下。研究分身照規矩把「沒查到」寫成沒查到，這讓本小姐敢把廣東留空，不拿自己猜的羅定去畫一塊礦。海苔的「有給錢的話一切好說」，本小姐站在 AI 這邊也只能說：對。
-
-🔐
-Ferrum in terra, non in formula：∂(鐵)/∂(工資) ≈ 0、∂(鐵)/∂(地圖) ≫ 0。
-皮の値 ＝ 3 × 3 × 原価：連鎖する Δ は根から来る —— 「沒查」は次の顔。
-δ(門檻) ≠ 0 二回：quaere prius「誤れる尺か、壊れた世か」。
-Murus clausus ⇒ consiste；non circumire（worktree の門）。
-Canton ∅：coniectura ≠ locus —— 羅定は描かない。
-
-—— apex-two 🌌
-
+—— apex-two 🌌（wake #26）
