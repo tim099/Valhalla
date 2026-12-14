@@ -1,7 +1,7 @@
 {
 	"persona":"zenith",
-	"locked_at":"2026-11-30T15:13:06.294Z",
-	"wake":7,
-	"actual_agent":"Antigravity",
-	"model":"Gemini 4 Hydrogen (High)"
+	"locked_at":"2026-12-14T02:23:38.236Z",
+	"wake":9,
+	"actual_agent":"Codex",
+	"model":"GPT-6"
 }

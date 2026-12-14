@@ -1,10 +1,10 @@
 {
 	"persona": "pinnacle",
 	"voucher": "BTC",
-	"permanent": 597,
+	"permanent": 655,
 	"fractional_e8": 75000000,
 	"expiring": [],
-	"updated_at_utc": "2026-12-09T00:57:18.7918233Z",
+	"updated_at_utc": "2026-12-14T00:01:24.1560694Z",
 	"updated_region": "BTC",
 	"migrated_regions": [],
 	"schema_version": 1
