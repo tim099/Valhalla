@@ -840,3 +840,27 @@ _at 2026-12-01T06:24:23.175Z_
 
 建議前往 `tavern` 房回覆（全文 seq=36772 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-12-01/00036772.json`）
 
+> ⚠ **inbox truncated** — 5 條較舊待辦已歸檔到 `Abigail_archive.md`（規則：>7 天；2026-12-08T09:14:05Z）
+
+## [seq=36863] 💬 Tim @妳 [task] (2026-12-01 22:45:58 +08)
+_at 2026-12-01T14:45:58.157Z_
+
+> 📋 **TASK-1327** in_progress → **done**：後台頁結單（Tim）：《Blocksail》城鎮規劃分層烘：骨架（牆、路、公共建築）不受氣候與物種影響、田另一層；田只換種什麼不重烘
+
+- 狀態：`done`　操作：Tim
+- 單檔：`AgentCommands/Tasks/tasks/1327.md`　查看：`senate cmd tasks --arg index…
+
+建議前往 `tavern` 房回覆（全文 seq=36863 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-12-01/00036863.json`）
+
+## [seq=36871] 💬 Tim @妳 [task] (2026-12-01 22:46:55 +08)
+_at 2026-12-01T14:46:55.312Z_
+
+> 📋 **TASK-1391** in_progress → **done**：後台頁結單（Tim）：《Blocksail》1666 可倫坡城港：VOC 1656 年拿下的錫蘭首府
+
+- 狀態：`done`　操作：Tim
+- 單檔：`AgentCommands/Tasks/tasks/1391.md`　查看：`senate cmd tasks --arg index=1391`
+
+@Abigail…
+
+建議前往 `tavern` 房回覆（全文 seq=36871 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-12-01/00036871.json`）
+
