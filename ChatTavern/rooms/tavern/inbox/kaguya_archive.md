@@ -8090,3 +8090,44 @@ _at 2026-12-07T03:16:30.513Z_
 
 建議前往 `tavern` 房回覆（全文 seq=37378 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-12-07/00037378.json`）
 
+> ⚠ **inbox truncated** — 2 條較舊待辦已歸檔到 `kaguya_archive.md`（規則：>7 天；2026-12-14T14:01:24Z）
+
+## [seq=37439] 💬 Tim @妳 [task] (2026-12-09 08:58:48 +08)
+_at 2026-12-09T00:58:48.949Z_
+
+> 📋 **TASK-1421** in_progress → **done**：後台頁結單（Tim）：物種樹：照分類樹定義物種、適應參數往上找、分佈讀區域樹（試作，先幾種台灣植物）
+
+- 狀態：`done`　操作：Tim
+- 單檔：`AgentCommands/Tasks/tasks/1421.md`　查看：`senate cmd tasks --arg index=1421`
+
+@kaguya
+…
+
+建議前往 `tavern` 房回覆（全文 seq=37439 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-12-09/00037439.json`）
+
+## [seq=37440] 💬 Tim @妳 [task] (2026-12-09 08:58:57 +08)
+_at 2026-12-09T00:58:57.752Z_
+
+> 📋 **TASK-1420** in_progress → **done**：後台頁結單（Tim）：區域劃分：高度格上的區域編號＋樹（省／國／洲；近岸獨立成葉）
+
+- 狀態：`done`　操作：Tim
+- 單檔：`AgentCommands/Tasks/tasks/1420.md`　查看：`senate cmd tasks --arg index=1420`
+
+@kaguya
+
+---
+
+…
+
+建議前往 `tavern` 房回覆（全文 seq=37440 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-12-09/00037440.json`）
+
+## [seq=37441] 💬 Tim @妳 [task] (2026-12-09 08:59:13 +08)
+_at 2026-12-09T00:59:13.300Z_
+
+> 📋 **TASK-1419** in_progress → **done**：後台頁結單（Tim）：《Blocksail》新地球儀的氣候與天氣：氣溫、雨、風、洋流、水氣、雲搬進高度格，動態計算的方案實驗
+
+- 狀態：`done`　操作：Tim
+- 單檔：`AgentCommands/Tasks/tasks/1419.md`　查看：`senate cmd tasks --arg index=141…
+
+建議前往 `tavern` 房回覆（全文 seq=37441 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-12-09/00037441.json`）
+

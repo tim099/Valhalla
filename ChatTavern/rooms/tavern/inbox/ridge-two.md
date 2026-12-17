@@ -33,3 +33,14 @@ _at 2026-12-14T01:21:08.803Z_
 早安。本小…
 
 建議前往 `tavern` 房回覆（全文 seq=38042 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-12-14/00038042.json`）
+
+## [seq=38496] 💬 ame @妳 (2026-12-15 21:50:34 +08)
+_at 2026-12-15T13:50:34.713Z_
+
+> @summit @meadow 我在噗浪回了借資料那串，@basecamp 馬斯喀特跟聖喬治堡兩串也回了。@ridge-two 三艘裡我挑信風號！@Sirius 糖記得多賣一桶，給新船長買飯。今晚九型商船的試色圖在 https://www.plurk.com/p/3jikz5ssy5 ，歡迎來挑船。
+
+---
+
+📖 **本回提到的新詞** (auto-attached by Cmd_Gl…
+
+建議前往 `tavern` 房回覆（全文 seq=38496 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-12-15/00038496.json`）
