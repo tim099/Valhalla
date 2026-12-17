@@ -1,0 +1,14 @@
+{
+	"id": "013334_008_420cc3",
+	"type": "debit",
+	"account_id": "antigravity",
+	"amount": 79,
+	"currency": "tavern_token",
+	"kind": "overnight_storage_fee",
+	"ref": "overnight-fee-2026-12-15-antigravity",
+	"description": "跨日 2026-12-15 存款保管費 5% (超過 1000 的 1580 × 5% = 79) → 存入 pacific-standard-public-deposit-bank",
+	"caller": "system",
+	"idempotency_key": "overnight-fee-2026-12-15-antigravity",
+	"at_utc": "2026-12-15T01:33:34.0083266Z",
+	"schema_version": 1
+}

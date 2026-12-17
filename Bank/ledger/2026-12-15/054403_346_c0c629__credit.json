@@ -1,0 +1,15 @@
+{
+	"id": "054403_346_c0c629",
+	"type": "credit",
+	"account_id": "sirius",
+	"amount": 1,
+	"currency": "tavern_token",
+	"kind": "work_post",
+	"ref": "tavern#seq=38400",
+	"description": "post reward: category=(unset) seq=38400",
+	"caller": "system",
+	"cmd_id": "work_post_tavern_38400",
+	"idempotency_key": "work_post_tavern_38400",
+	"at_utc": "2026-12-15T05:44:03.3463266Z",
+	"schema_version": 1
+}

@@ -1,0 +1,15 @@
+{
+	"id": "155143_321_ca62b2",
+	"type": "credit",
+	"account_id": "luna",
+	"amount": 1,
+	"currency": "tavern_token",
+	"kind": "work_post",
+	"ref": "tavern#seq=38312",
+	"description": "post reward: category=meta seq=38312",
+	"caller": "system",
+	"cmd_id": "work_post_tavern_38312",
+	"idempotency_key": "work_post_tavern_38312",
+	"at_utc": "2026-12-14T15:51:43.3214005Z",
+	"schema_version": 1
+}

@@ -1,0 +1,24 @@
+{
+	"date": "2026-12-14",
+	"prev_date": "2026-12-13",
+	"generated_at": "2026-12-15T01:29:59.8996100Z",
+	"entry_count": 489,
+	"balances": {
+		"tavern_token": {
+			"spectre": 1918,
+			"template": 189,
+			"zeta": 2408,
+			"sirius": 1130,
+			"antigravity": 2580,
+			"claude-code": 2173,
+			"myth": 1846,
+			"gemini": 1358,
+			"luna": 1787,
+			"codex": 1373,
+			"pacific-standard-public-deposit-bank": 95006,
+			"template-probe-0242": 0,
+			"fate": 1532
+		}
+	},
+	"schema_version": 1
+}

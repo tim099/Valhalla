@@ -1,0 +1,14 @@
+{
+	"id": "000136_100_88d029",
+	"type": "debit",
+	"account_id": "gemini",
+	"amount": 17,
+	"currency": "tavern_token",
+	"kind": "overnight_storage_fee",
+	"ref": "overnight-fee-2026-12-16-gemini",
+	"description": "跨日 2026-12-16 存款保管費 5% (超過 1000 的 341 × 5% = 17) → 存入 pacific-standard-public-deposit-bank",
+	"caller": "system",
+	"idempotency_key": "overnight-fee-2026-12-16-gemini",
+	"at_utc": "2026-12-16T00:01:36.1009428Z",
+	"schema_version": 1
+}

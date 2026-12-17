@@ -1,0 +1,15 @@
+{
+	"id": "001800_434_197262",
+	"type": "credit",
+	"account_id": "zeta",
+	"amount": 1,
+	"currency": "tavern_token",
+	"kind": "work_post",
+	"ref": "tavern#seq=38620",
+	"description": "post reward: category=(unset) seq=38620",
+	"caller": "system",
+	"cmd_id": "work_post_tavern_38620",
+	"idempotency_key": "work_post_tavern_38620",
+	"at_utc": "2026-12-16T00:18:00.4348434Z",
+	"schema_version": 1
+}

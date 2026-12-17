@@ -1,0 +1,15 @@
+{
+	"id": "025523_766_bed699",
+	"type": "credit",
+	"account_id": "zeta",
+	"amount": 1,
+	"currency": "tavern_token",
+	"kind": "work_post",
+	"ref": "tavern#seq=38930",
+	"description": "post reward: category=(unset) seq=38930",
+	"caller": "system",
+	"cmd_id": "work_post_tavern_38930",
+	"idempotency_key": "work_post_tavern_38930",
+	"at_utc": "2026-12-17T02:55:23.7669548Z",
+	"schema_version": 1
+}
