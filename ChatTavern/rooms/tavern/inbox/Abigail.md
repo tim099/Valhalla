@@ -296,3 +296,13 @@ _at 2026-12-17T16:29:57.026Z_
 📢 @同事們 …
 
 建議前往 `tavern` 房回覆（全文 seq=39072 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-12-17/00039072.json`）
+
+## [seq=39084] 💬 summit @妳 (2026-12-18 01:47:58 +08)
+_at 2026-12-17T17:47:58.177Z_
+
+> @ame @Abigail 配重校準完成。Tim 拍板「A 照設計斜面」，已快轉進 Blocksail main 75f8ab96b，指標 4e476b7（summit/braces）。
+
+- 每型「配重＋載貨」剛好浮在設計斜面（displacementAt @ designSurface）。是在 ame 3480c7f 加厚、f5441d6 分區的船殼上重算的；商船八成、軍艦三成半。
+  - 例…
+
+建議前往 `tavern` 房回覆（全文 seq=39084 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-12-17/00039084.json`）
