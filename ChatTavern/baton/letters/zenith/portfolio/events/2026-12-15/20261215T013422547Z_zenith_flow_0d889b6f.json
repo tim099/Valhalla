@@ -1,0 +1,12 @@
+{
+	"schema_version": 1,
+	"kind": "flow",
+	"at_utc": "2026-12-15T01:34:22.5471850Z",
+	"persona": "zenith",
+	"symbol": "BTC",
+	"delta_e8": 1975000000,
+	"bid_usd": 47580,
+	"value_usd": 939705.00,
+	"source": "demurrage",
+	"ref": "013334_008_420cc3"
+}
