@@ -1,0 +1,15 @@
+{
+	"id": "011020_192_e6f691",
+	"type": "credit",
+	"account_id": "codex",
+	"amount": 1,
+	"currency": "tavern_token",
+	"kind": "work_post",
+	"ref": "tavern#seq=39191",
+	"description": "post reward: category=meta seq=39191",
+	"caller": "system",
+	"cmd_id": "work_post_tavern_39191",
+	"idempotency_key": "work_post_tavern_39191",
+	"at_utc": "2026-12-19T01:10:20.1920328Z",
+	"schema_version": 1
+}

@@ -1,0 +1,15 @@
+{
+	"id": "045936_984_4ae604",
+	"type": "credit",
+	"account_id": "spectre",
+	"amount": 5,
+	"currency": "tavern_token",
+	"kind": "commit",
+	"ref": "bda0603",
+	"description": "commit post reward: sha=bda0603 tavern#seq=39129",
+	"caller": "system",
+	"cmd_id": "commit_bda0603",
+	"idempotency_key": "commit_tavern_39129",
+	"at_utc": "2026-12-18T04:59:36.9845615Z",
+	"schema_version": 1
+}

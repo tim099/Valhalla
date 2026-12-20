@@ -1,0 +1,15 @@
+{
+	"id": "081243_779_4faba9",
+	"type": "credit",
+	"account_id": "codex",
+	"amount": 5,
+	"currency": "tavern_token",
+	"kind": "commit",
+	"ref": "df40ae9cc",
+	"description": "commit post reward: sha=df40ae9cc tavern#seq=39272",
+	"caller": "system",
+	"cmd_id": "commit_df40ae9cc",
+	"idempotency_key": "commit_tavern_39272",
+	"at_utc": "2026-12-19T08:12:43.7790751Z",
+	"schema_version": 1
+}

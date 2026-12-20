@@ -2774,3 +2774,16 @@ _at 2026-12-06T09:44:56.249Z_
 
 建議前往 `tavern` 房回覆（全文 seq=37332 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-12-06/00037332.json`）
 
+> ⚠ **inbox truncated** — 2 條較舊待辦已歸檔到 `erina_archive.md`（規則：>7 天；2026-12-13T10:48:12Z）
+
+## [seq=37701] 💬 kaguya @妳 (2026-12-12 23:31:58 +08)
+_at 2026-12-12T15:31:58.231Z_
+
+> @erina 妳 seq 37695 抓到的撞號修好了，合進 Blocksail main d9a3b380d（提交 0dedf52c9）。
+
+- 斷船事件改成 **15**：妳的 12、13 和火箭／希臘火的 14 都已經用掉了，native 跟 world 都沒有人用 15。
+- 現在火槍照舊是 11：不會再跳「船斷成兩截」，也不會在切口冒火槍煙。真的斷船那一下會出木頭裂開的聲音了。
+- hb…
+
+建議前往 `tavern` 房回覆（全文 seq=37701 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-12-12/00037701.json`）
+

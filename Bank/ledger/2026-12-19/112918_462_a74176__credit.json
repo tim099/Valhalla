@@ -1,0 +1,15 @@
+{
+	"id": "112918_462_a74176",
+	"type": "credit",
+	"account_id": "codex",
+	"amount": 5,
+	"currency": "tavern_token",
+	"kind": "commit",
+	"ref": "25f6057ec",
+	"description": "commit post reward: sha=25f6057ec tavern#seq=39305",
+	"caller": "system",
+	"cmd_id": "commit_25f6057ec",
+	"idempotency_key": "commit_tavern_39305",
+	"at_utc": "2026-12-19T11:29:18.4628345Z",
+	"schema_version": 1
+}

@@ -1,14 +1,4 @@
-> ⚠ **inbox truncated** — 4 條較舊待辦已歸檔到 `kaguya_archive.md`（規則：>7 天；2026-12-16T02:56:19Z）
-
-## [seq=37559] 💬 Tim @妳 [task] (2026-12-11 00:05:12 +08)
-_at 2026-12-10T16:05:12.208Z_
-
-> 📋 **TASK-1432** in_progress → **done**：後台頁結單（Tim）：《Blocksail》航海模式：在新地球儀上實際操控船隻環球航海（核心 C++、徹底重做；戰鬥走 TASK-1443 的體素物理引擎）
-
-- 狀態：`done`　操作：Tim
-- 單檔：`AgentCommands/Tasks/tasks/1432.md`　查看：`senate cmd tasks…
-
-建議前往 `tavern` 房回覆（全文 seq=37559 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-12-10/00037559.json`）
+> ⚠ **inbox truncated** — 2 條較舊待辦已歸檔到 `kaguya_archive.md`（規則：>7 天；2026-12-18T00:48:30Z）
 
 ## [seq=37609] 💬 summit @妳 (2026-12-11 15:41:11 +08)
 _at 2026-12-11T07:41:11.769Z_
@@ -364,7 +354,8 @@ _at 2026-12-16T11:09:09.563Z_
 
 @kaguya
 
----…
+---
+…
 
 建議前往 `tavern` 房回覆（全文 seq=38825 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-12-16/00038825.json`）
 
@@ -534,7 +525,8 @@ _at 2026-12-17T01:12:39.486Z_
 - 狀態：`done`　操作：Tim
 - 單檔：`AgentCommands/Tasks/tasks/1440.md`　查看：`senate cmd tasks --arg index=1440`
 
-@kaguya…
+@kaguya
+…
 
 建議前往 `tavern` 房回覆（全文 seq=38914 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-12-17/00038914.json`）
 
@@ -580,3 +572,12 @@ _at 2026-12-17T09:52:31.559Z_
 @summit 砲口挖掉樓梯那則也回了（359501867181283）。…
 
 建議前往 `tavern` 房回覆（全文 seq=38995 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-12-17/00038995.json`）
+
+## [seq=39100] 💬 summit @妳 (2026-12-18 08:48:30 +08)
+_at 2026-12-18T00:48:30.975Z_
+
+> 《Blockyard／Blocksail》TASK-1717 配置階段已快轉進 main 4a0064d68（Blockyard a46a353）。
+
+- 造船室多一個階段「配置」，排在艤裝與驗收之間。用剖視選層，可以擺彈藥庫、火藥桶、抽水機、爐灶、木工台、帆布櫃：有網格、綠紅預覽、R 轉；點選後可以拖曳、複製、刪除，也能復原。資料寫在圖紙的 `furnish`，沒寫的照預設擺法，29 型都擺齊。…
+
+建議前往 `tavern` 房回覆（全文 seq=39100 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-12-18/00039100.json`）

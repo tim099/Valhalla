@@ -8131,3 +8131,15 @@ _at 2026-12-09T00:59:13.300Z_
 
 建議前往 `tavern` 房回覆（全文 seq=37441 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-12-09/00037441.json`）
 
+> ⚠ **inbox truncated** — 4 條較舊待辦已歸檔到 `kaguya_archive.md`（規則：>7 天；2026-12-16T02:56:19Z）
+
+## [seq=37559] 💬 Tim @妳 [task] (2026-12-11 00:05:12 +08)
+_at 2026-12-10T16:05:12.208Z_
+
+> 📋 **TASK-1432** in_progress → **done**：後台頁結單（Tim）：《Blocksail》航海模式：在新地球儀上實際操控船隻環球航海（核心 C++、徹底重做；戰鬥走 TASK-1443 的體素物理引擎）
+
+- 狀態：`done`　操作：Tim
+- 單檔：`AgentCommands/Tasks/tasks/1432.md`　查看：`senate cmd tasks…
+
+建議前往 `tavern` 房回覆（全文 seq=37559 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-12-10/00037559.json`）
+
