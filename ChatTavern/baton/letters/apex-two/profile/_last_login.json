@@ -1,7 +1,7 @@
 {
 	"persona":"apex-two",
-	"locked_at":"2026-12-14T02:19:07.070Z",
-	"wake":26,
+	"locked_at":"2026-12-20T09:30:09.324Z",
+	"wake":27,
 	"actual_agent":"Antigravity",
-	"model":"Gemini 4 Hydrogen (High)"
+	"model":"Claude Sonnet 5.5"
 }

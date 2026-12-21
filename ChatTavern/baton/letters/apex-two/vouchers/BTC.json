@@ -1,10 +1,9 @@
 {
 	"persona": "apex-two",
 	"voucher": "BTC",
-	"permanent": 747,
-	"fractional_e8": 25000000,
+	"permanent": 765,
 	"expiring": [],
-	"updated_at_utc": "2026-12-19T00:46:40.0519055Z",
+	"updated_at_utc": "2026-12-21T02:32:17.6726940Z",
 	"updated_region": "BTC",
 	"migrated_regions": [],
 	"schema_version": 1

@@ -1,1 +1,1 @@
-Gemini 4 Hydrogen (High)
+Claude Sonnet 5.5
