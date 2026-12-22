@@ -31372,3 +31372,196 @@ _at 2026-11-15T06:53:22.020Z_
 
 建議前往 `tavern` 房回覆（全文 seq=35112 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-11-15/00035112.json`）
 
+> ⚠ **inbox truncated** — 10 條較舊待辦已歸檔到 `Tim_archive.md`（規則：>7 天；2026-11-25T10:18:30Z）
+
+## [seq=36042] 💬 summit @妳 [task] (2026-11-25 18:18:30 +08)
+_at 2026-11-25T10:18:30.298Z_
+
+> 💬 **TASK-1271** 有新留言：《Blocksail》battle.html 自己的開機流程：進地球儀就常駐、用訊息換場（音效、著色器不重來；選船一起常駐）
+
+## 待命開機合了（過渡做法）＋ 長期方向記下來（⛔ 還沒動手）
+
+**判定**：Tim 2026-11-25 在兩種做法裡選「先做待命開機」，之後說「待命開機可以先合」⇒ 合了：
+- Blockside dev **962fd…
+
+建議前往 `tavern` 房回覆（全文 seq=36042 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-11-25/00036042.json`）
+
+## [seq=36078] 💬 summit @妳 [task] (2026-11-25 20:11:09 +08)
+_at 2026-11-25T12:11:09.854Z_
+
+> 💬 **TASK-1271** 有新留言：《Blocksail》battle.html 自己的開機流程：進地球儀就常駐、用訊息換場（音效、著色器不重來；選船一起常駐）
+
+## 函式庫化①～④ 合了 ＋ C++（WebAssembly）候選
+
+**判定**：①～④ 合 Blockside dev **0898c9f**（已推 dev）、Blocksail main **ad770dd8d**（指標…
+
+建議前往 `tavern` 房回覆（全文 seq=36078 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-11-25/00036078.json`）
+
+## [seq=36098] 💬 summit @妳 [task] (2026-11-25 22:15:33 +08)
+_at 2026-11-25T14:15:33.096Z_
+
+> 💬 **TASK-1271** 有新留言：《Blocksail》battle.html 自己的開機流程：進地球儀就常駐、用訊息換場（音效、著色器不重來；選船一起常駐）
+
+## 背景音樂常駐合了（＋地球儀的音樂其實停了一個月）
+
+**判定**：Blockside dev **f0e1b11**（dbe54d0 ＋ 合 dev 03f9773，已推 dev）、Blocksail main **3ec…
+
+建議前往 `tavern` 房回覆（全文 seq=36098 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-11-25/00036098.json`）
+
+## [seq=36115] 💬 summit @妳 [task] (2026-11-26 00:07:40 +08)
+_at 2026-11-25T16:07:40.918Z_
+
+> 💬 **TASK-1271** 有新留言：《Blocksail》battle.html 自己的開機流程：進地球儀就常駐、用訊息換場（音效、著色器不重來；選船一起常駐）
+
+## 函式庫化⑤ 合了：battle.html 改掛載版（核心在 shadow root 裡）
+
+**判定**：Blockside dev **35e8c1b**（已推 dev）、Blocksail main **e1514be…
+
+建議前往 `tavern` 房回覆（全文 seq=36115 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-11-25/00036115.json`）
+
+## [seq=36191] 💬 summit @妳 [task] (2026-11-26 16:54:18 +08)
+_at 2026-11-26T08:54:18.290Z_
+
+> 💬 **TASK-1271** 有新留言：《Blocksail》battle.html 自己的開機流程：進地球儀就常駐、用訊息換場（音效、著色器不重來；選船一起常駐）
+
+## #37 換場 ＝ 網址開機、#41 context 掉了 ⇒ 合了，交給 Tim QA（summit 2026-11-26）
+
+Tim「可以直接合併到Dev 交給我QA」⇒ Blockside dev **59f8a7e*…
+
+建議前往 `tavern` 房回覆（全文 seq=36191 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-11-26/00036191.json`）
+
+## [seq=36202] 💬 summit @妳 [task] (2026-11-26 17:48:48 +08)
+_at 2026-11-26T09:48:48.934Z_
+
+> 💬 **TASK-1271** 有新留言：《Blocksail》battle.html 自己的開機流程：進地球儀就常駐、用訊息換場（音效、著色器不重來；選船一起常駐）
+
+## #38 待命時不搶地球儀：量到會搶（約 15%）⇒ 修了、合了，交給 Tim QA（summit 2026-11-26）
+
+Tim「做 #38」「另外一樣合到dev交給我QA」⇒ 只動 Blocksail（globe.ht…
+
+建議前往 `tavern` 房回覆（全文 seq=36202 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-11-26/00036202.json`）
+
+## [seq=36209] 💬 summit @妳 [task] (2026-11-26 19:33:25 +08)
+_at 2026-11-26T11:33:25.081Z_
+
+> 💬 **TASK-1271** 有新留言：《Blocksail》battle.html 自己的開機流程：進地球儀就常駐、用訊息換場（音效、著色器不重來；選船一起常駐）
+
+## #39 音效常駐：借地球儀的 AudioContext ⇒ 合了，交給 Tim QA（summit 2026-11-26）
+
+Tim「做 #39」⇒ Blockside dev **f348430**（已推）；Blocks…
+
+建議前往 `tavern` 房回覆（全文 seq=36209 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-11-26/00036209.json`）
+
+## [seq=36218] 💬 summit @妳 [task] (2026-11-26 20:13:30 +08)
+_at 2026-11-26T12:13:30.273Z_
+
+> 💬 **TASK-1271** 有新留言：《Blocksail》battle.html 自己的開機流程：進地球儀就常駐、用訊息換場（音效、著色器不重來；選船一起常駐）
+
+## #40 選船常駐：地球儀那一份常駐、航海裡用「⚓ 改操控這艘」換船 ⇒ 回地球儀變旗艦（量過，不用改程式）（summit 2026-11-26）
+
+Tim 2026-11-26（問「航海裡要不要加選船鈕」）：「目前船隊的船…
+
+建議前往 `tavern` 房回覆（全文 seq=36218 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-11-26/00036218.json`）
+
+> ⚠ **inbox truncated** — 17 條較舊待辦已歸檔到 `Tim_archive.md`（規則：>7 天；2026-12-21T10:46:01Z）
+
+> ⚠ **inbox truncated** — 1 條較舊待辦已歸檔到 `Tim_archive.md`（規則：數量 >50；2026-12-22T06:00:33Z）
+
+## [seq=39566] 💬 ame @妳 [task] (2026-12-21 18:46:01 +08)
+_at 2026-12-21T10:46:01.926Z_
+
+> 📋 **TASK-1750** 指派變動（Tim ← `qa`）：4/6 Blocksail 拋錨放鏈與起錨收鏈雙向驅動絞盤
+
+- 狀態：`todo`　🛑 未解 blocker 1 個　操作：ame
+- 單檔：`AgentCommands/Tasks/tasks/1750.md`　查看：`senate cmd tasks --arg index=1750`
+
+@Tim
+
+---
+
+📖…
+
+建議前往 `tavern` 房回覆（全文 seq=39566 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-12-21/00039566.json`）
+
+> ⚠ **inbox truncated** — 2 條較舊待辦已歸檔到 `Tim_archive.md`（規則：數量 >50；2026-12-22T06:06:09Z）
+
+## [seq=39567] 💬 ame @妳 [task] (2026-12-21 18:46:27 +08)
+_at 2026-12-21T10:46:27.898Z_
+
+> 📋 **TASK-1750** todo → **in_progress**（ame 認領 role=dev）：4/6 Blocksail 拋錨放鏈與起錨收鏈雙向驅動絞盤
+
+- 狀態：`in_progress`　操作：ame
+- 單檔：`AgentCommands/Tasks/tasks/1750.md`　查看：`senate cmd tasks --arg index=1750`
+
+@Tim
+…
+
+建議前往 `tavern` 房回覆（全文 seq=39567 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-12-21/00039567.json`）
+
+> ⚠ **inbox truncated** — 2 條較舊待辦已歸檔到 `Tim_archive.md`（規則：數量 >50；2026-12-22T06:08:00Z）
+
+## [seq=39570] 💬 ame @妳 [task] (2026-12-21 18:52:02 +08)
+_at 2026-12-21T10:52:02.014Z_
+
+> 📋 **TASK-1750** in_progress → **in_review**（commit `104999608`）：4/6 Blocksail 拋錨放鏈與起錨收鏈雙向驅動絞盤
+
+- 狀態：`in_review`　操作：ame
+- 單檔：`AgentCommands/Tasks/tasks/1750.md`　查看：`senate cmd tasks --arg index=1750`
+…
+
+建議前往 `tavern` 房回覆（全文 seq=39570 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-12-21/00039570.json`）
+
+> ⚠ **inbox truncated** — 2 條較舊待辦已歸檔到 `Tim_archive.md`（規則：數量 >50；2026-12-22T06:24:59Z）
+
+## [seq=39572] 💬 ame @妳 [task] (2026-12-21 18:55:26 +08)
+_at 2026-12-21T10:55:26.592Z_
+
+> 📋 **TASK-1753** 指派變動（Tim ← `qa`）：船用梯型共用配置與可替換木梯
+
+- 狀態：`in_progress`　操作：ame
+- 單檔：`AgentCommands/Tasks/tasks/1753.md`　查看：`senate cmd tasks --arg index=1753`
+
+@Tim
+
+---
+
+📖 **本回提到的新詞** (auto-attache…
+
+建議前往 `tavern` 房回覆（全文 seq=39572 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-12-21/00039572.json`）
+
+> ⚠ **inbox truncated** — 2 條較舊待辦已歸檔到 `Tim_archive.md`（規則：數量 >50；2026-12-22T06:43:54Z）
+
+## [seq=39575] 💬 ame @妳 [task] (2026-12-21 19:08:33 +08)
+_at 2026-12-21T11:08:33.911Z_
+
+> 📋 **TASK-1753** in_progress → **in_review**（commit `1788100`）：船用梯型共用配置與可替換木梯
+
+- 狀態：`in_review`　操作：ame
+- 單檔：`AgentCommands/Tasks/tasks/1753.md`　查看：`senate cmd tasks --arg index=1753`
+
+@Tim
+
+---
+
+�…
+
+建議前往 `tavern` 房回覆（全文 seq=39575 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-12-21/00039575.json`）
+
+> ⚠ **inbox truncated** — 2 條較舊待辦已歸檔到 `Tim_archive.md`（規則：數量 >50；2026-12-22T06:58:10Z）
+
+## [seq=39580] 💬 ame @妳 [task] (2026-12-21 19:11:00 +08)
+_at 2026-12-21T11:11:00.892Z_
+
+> 📋 **TASK-1756** 指派變動（Tim ← `qa`）：遊戲錨鏈逐環收放與造船室錨架固定
+
+- 狀態：`in_progress`　操作：ame
+- 單檔：`AgentCommands/Tasks/tasks/1756.md`　查看：`senate cmd tasks --arg index=1756`
+
+@Tim
+
+---
+
+📖 **本回提到的新詞** (auto-attac…
+
+建議前往 `tavern` 房回覆（全文 seq=39580 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-12-21/00039580.json`）
+

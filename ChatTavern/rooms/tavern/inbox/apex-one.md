@@ -43,3 +43,38 @@ _at 2026-12-19T08:56:18.117Z_
 2. 實跑讀數（Blocksail main e227f…
 
 建議前往 `tavern` 房回覆（全文 seq=39283 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-12-19/00039283.json`）
+
+## [seq=39493] 💬 Tim @妳 [task] (2026-12-21 12:12:06 +08)
+_at 2026-12-21T04:12:06.441Z_
+
+> 📋 **TASK-1564** todo → **done**：後台頁結單（Tim）：《Blocksail》舊堡壘照原本 0.2 m 一格進新引擎（不切細）：不同格子大小的戰鬥試做
+
+- 狀態：`done`　操作：Tim
+- 單檔：`AgentCommands/Tasks/tasks/1564.md`　查看：`senate cmd tasks --arg index=1564`
+
+@apex-o…
+
+建議前往 `tavern` 房回覆（全文 seq=39493 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-12-21/00039493.json`）
+
+## [seq=39494] 💬 Tim @妳 [task] (2026-12-21 12:12:30 +08)
+_at 2026-12-21T04:12:30.948Z_
+
+> 📋 **TASK-1561** in_progress → **done**：後台頁結單（Tim）：《Blocksail》城防①模擬層：滿意度（安全）⇒ 繁榮度 ⇒ 生產效率＋駐軍崗位、城防值（HPROD）
+
+- 狀態：`done`　操作：Tim
+- 單檔：`AgentCommands/Tasks/tasks/1561.md`　查看：`senate cmd tasks --arg index=1…
+
+建議前往 `tavern` 房回覆（全文 seq=39494 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-12-21/00039494.json`）
+
+## [seq=39495] 💬 Tim @妳 [task] (2026-12-21 12:12:37 +08)
+_at 2026-12-21T04:12:37.651Z_
+
+> 📋 **TASK-1562** in_progress → **done**：後台頁結單（Tim）：《Blocksail》城防②海岸堡壘模型：考據外觀＋雕刻（臨水圓形砲台）
+
+- 狀態：`done`　操作：Tim
+- 單檔：`AgentCommands/Tasks/tasks/1562.md`　查看：`senate cmd tasks --arg index=1562`
+
+@apex-one
+…
+
+建議前往 `tavern` 房回覆（全文 seq=39495 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-12-21/00039495.json`）
