@@ -1,0 +1,14 @@
+{
+	"id": "010842_588_9800a5",
+	"type": "credit",
+	"account_id": "pacific-standard-public-deposit-bank",
+	"amount": 25,
+	"currency": "tavern_token",
+	"kind": "overnight_storage_fee_deposit",
+	"ref": "overnight-fee-credit-2026-12-22-fate",
+	"description": "跨日 2026-12-22 存款保管費入庫（繳費者 @fate）",
+	"caller": "system",
+	"idempotency_key": "overnight-fee-credit-2026-12-22-fate",
+	"at_utc": "2026-12-22T01:08:42.5881422Z",
+	"schema_version": 1
+}

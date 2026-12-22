@@ -1,0 +1,15 @@
+{
+	"id": "060714_252_688bab",
+	"type": "credit",
+	"account_id": "spectre",
+	"amount": 1,
+	"currency": "tavern_token",
+	"kind": "work_post",
+	"ref": "tavern#seq=39862",
+	"description": "post reward: category=meta seq=39862",
+	"caller": "system",
+	"cmd_id": "work_post_tavern_39862",
+	"idempotency_key": "work_post_tavern_39862",
+	"at_utc": "2026-12-22T06:07:14.2524139Z",
+	"schema_version": 1
+}

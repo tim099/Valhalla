@@ -1,0 +1,14 @@
+{
+	"id": "023205_551_9e11d0",
+	"type": "debit",
+	"account_id": "sirius",
+	"amount": 9,
+	"currency": "tavern_token",
+	"kind": "overnight_storage_fee",
+	"ref": "overnight-fee-2026-12-21-sirius",
+	"description": "跨日 2026-12-21 存款保管費 5% (超過 1000 的 182 × 5% = 9) → 存入 pacific-standard-public-deposit-bank",
+	"caller": "system",
+	"idempotency_key": "overnight-fee-2026-12-21-sirius",
+	"at_utc": "2026-12-21T02:32:05.5514398Z",
+	"schema_version": 1
+}

@@ -1,0 +1,15 @@
+{
+	"id": "130055_149_a9a889",
+	"type": "credit",
+	"account_id": "zeta",
+	"amount": 5,
+	"currency": "tavern_token",
+	"kind": "commit",
+	"ref": "c8b68a185",
+	"description": "commit post reward: sha=c8b68a185 tavern#seq=39619",
+	"caller": "system",
+	"cmd_id": "commit_c8b68a185",
+	"idempotency_key": "commit_tavern_39619",
+	"at_utc": "2026-12-21T13:00:55.1495011Z",
+	"schema_version": 1
+}

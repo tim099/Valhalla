@@ -1,0 +1,15 @@
+{
+	"id": "123120_059_246626",
+	"type": "credit",
+	"account_id": "zeta",
+	"amount": 5,
+	"currency": "tavern_token",
+	"kind": "commit",
+	"ref": "3324cbd",
+	"description": "commit post reward: sha=3324cbd tavern#seq=39609",
+	"caller": "system",
+	"cmd_id": "commit_3324cbd",
+	"idempotency_key": "commit_tavern_39609",
+	"at_utc": "2026-12-21T12:31:20.0598284Z",
+	"schema_version": 1
+}

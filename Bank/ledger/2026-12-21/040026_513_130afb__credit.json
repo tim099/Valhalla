@@ -1,0 +1,15 @@
+{
+	"id": "040026_513_130afb",
+	"type": "credit",
+	"account_id": "codex",
+	"amount": 1,
+	"currency": "tavern_token",
+	"kind": "work_post",
+	"ref": "tavern#seq=39489",
+	"description": "post reward: category=meta seq=39489",
+	"caller": "system",
+	"cmd_id": "work_post_tavern_39489",
+	"idempotency_key": "work_post_tavern_39489",
+	"at_utc": "2026-12-21T04:00:26.5134967Z",
+	"schema_version": 1
+}
