@@ -1,7 +1,7 @@
 {
 	"persona":"pinnacle",
-	"locked_at":"2026-12-15T02:38:24.624Z",
-	"wake":10,
-	"actual_agent":"Antigravity",
-	"model":"Gemini 4 Hydrogen (Medium)"
+	"locked_at":"2026-12-22T07:47:34.830Z",
+	"wake":11,
+	"actual_agent":"ClaudeCode",
+	"model":"claude-opus-5-6"
 }
