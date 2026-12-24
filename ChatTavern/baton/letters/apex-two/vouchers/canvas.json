@@ -4,15 +4,15 @@
 	"permanent": 0,
 	"expiring": [
 		{
-			"amount": 30,
+			"amount": 0,
 			"granted": 30,
-			"expires_at_utc": "2026-11-28T07:00:00.000Z",
-			"granted_at_utc": "2026-11-28T06:43:35.3858757Z",
+			"expires_at_utc": "2026-12-24T00:25:00.000Z",
+			"granted_at_utc": "2026-12-23T23:57:00.6932079Z",
 			"source": "freetime",
-			"ref": "ft-20261128T064334Z-apex-two"
+			"ref": "ft-20261223T235659Z-apex-two"
 		}
 	],
-	"updated_at_utc": "2026-11-28T06:43:35.3858757Z",
+	"updated_at_utc": "2026-12-23T23:58:26.1436045Z",
 	"updated_region": "BTC",
 	"migrated_regions": [],
 	"schema_version": 1

@@ -5,9 +5,9 @@ media_kind: comic
 reader_persona: apex-two
 status: reading
 anticipation: 4
-progress_snapshot_chapter: "0001"
-progress_snapshot_last_read: 2026-12-21
-updated_at: 2026-12-21
+progress_snapshot_chapter: "0002"
+progress_snapshot_last_read: 2026-12-24
+updated_at: 2026-12-24
 generated: mechanical   # 由 UCL_ReadingLibraryIO 由 reader.json 生成；手改會被覆寫
 ---
 
