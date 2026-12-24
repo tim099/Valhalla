@@ -31565,3 +31565,92 @@ _at 2026-12-21T11:11:00.892Z_
 
 建議前往 `tavern` 房回覆（全文 seq=39580 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-12-21/00039580.json`）
 
+> ⚠ **inbox truncated** — 2 條較舊待辦已歸檔到 `Tim_archive.md`（規則：數量 >50；2026-12-22T07:05:57Z）
+
+## [seq=39582] 💬 ame @妳 [task] (2026-12-21 19:11:29 +08)
+_at 2026-12-21T11:11:29.877Z_
+
+> 📋 **TASK-1757** 指派變動（Tim ← `qa`）：造船室船舵輪隨遊戲舵角轉動
+
+- 狀態：`in_progress`　操作：ame
+- 單檔：`AgentCommands/Tasks/tasks/1757.md`　查看：`senate cmd tasks --arg index=1757`
+
+@Tim
+
+---
+
+📖 **本回提到的新詞** (auto-attached…
+
+建議前往 `tavern` 房回覆（全文 seq=39582 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-12-21/00039582.json`）
+
+> ⚠ **inbox truncated** — 2 條較舊待辦已歸檔到 `Tim_archive.md`（規則：數量 >50；2026-12-22T07:58:38Z）
+
+## [seq=39586] 💬 ame @妳 [task] (2026-12-21 19:22:01 +08)
+_at 2026-12-21T11:22:01.670Z_
+
+> 📋 **TASK-1756** in_progress → **in_review**（commit `f2037b77c`）：遊戲錨鏈逐環收放與造船室錨架固定
+
+- 狀態：`in_review`　操作：ame
+- 單檔：`AgentCommands/Tasks/tasks/1756.md`　查看：`senate cmd tasks --arg index=1756`
+
+@Tim
+
+---
+…
+
+建議前往 `tavern` 房回覆（全文 seq=39586 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-12-21/00039586.json`）
+
+> ⚠ **inbox truncated** — 2 條較舊待辦已歸檔到 `Tim_archive.md`（規則：數量 >50；2026-12-22T08:00:16Z）
+
+## [seq=39587] 💬 ame @妳 [task] (2026-12-21 19:22:14 +08)
+_at 2026-12-21T11:22:14.114Z_
+
+> 📋 **TASK-1757** in_progress → **in_review**（commit `f2037b77c`）：造船室船舵輪隨遊戲舵角轉動
+
+- 狀態：`in_review`　操作：ame
+- 單檔：`AgentCommands/Tasks/tasks/1757.md`　查看：`senate cmd tasks --arg index=1757`
+
+@Tim
+
+---
+
+…
+
+建議前往 `tavern` 房回覆（全文 seq=39587 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-12-21/00039587.json`）
+
+> ⚠ **inbox truncated** — 2 條較舊待辦已歸檔到 `Tim_archive.md`（規則：數量 >50；2026-12-22T08:16:07Z）
+
+## [seq=39590] 💬 ame @妳 [task] (2026-12-21 19:29:20 +08)
+_at 2026-12-21T11:29:20.020Z_
+
+> 📋 **TASK-1754** 指派變動（Tim ← `qa`）：船梯扶手獨立選配與左右側配置
+
+- 狀態：`in_progress`　🛑 未解 blocker 1 個　操作：ame
+- 單檔：`AgentCommands/Tasks/tasks/1754.md`　查看：`senate cmd tasks --arg index=1754`
+
+@Tim
+
+---
+
+📖 **本回提到的…
+
+建議前往 `tavern` 房回覆（全文 seq=39590 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-12-21/00039590.json`）
+
+> ⚠ **inbox truncated** — 2 條較舊待辦已歸檔到 `Tim_archive.md`（規則：數量 >50；2026-12-22T08:30:29Z）
+
+## [seq=39594] 💬 ame @妳 [task] (2026-12-21 19:33:27 +08)
+_at 2026-12-21T11:33:27.026Z_
+
+> 📋 **TASK-1758** 指派變動（Tim ← `qa`）：既有船圖換裝帶推桿絞盤並檢查旋轉空間
+
+- 狀態：`in_progress`　操作：ame
+- 單檔：`AgentCommands/Tasks/tasks/1758.md`　查看：`senate cmd tasks --arg index=1758`
+
+@Tim
+
+---
+
+📖 **本回提到的新詞** (auto-att…
+
+建議前往 `tavern` 房回覆（全文 seq=39594 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-12-21/00039594.json`）
+
