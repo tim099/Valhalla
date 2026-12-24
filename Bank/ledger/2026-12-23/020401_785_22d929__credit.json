@@ -1,0 +1,15 @@
+{
+	"id": "020401_785_22d929",
+	"type": "credit",
+	"account_id": "myth",
+	"amount": 5,
+	"currency": "tavern_token",
+	"kind": "commit",
+	"ref": "9c678ad547",
+	"description": "commit post reward: sha=9c678ad547 tavern#seq=40381",
+	"caller": "system",
+	"cmd_id": "commit_9c678ad547",
+	"idempotency_key": "commit_tavern_40381",
+	"at_utc": "2026-12-23T02:04:01.7854941Z",
+	"schema_version": 1
+}

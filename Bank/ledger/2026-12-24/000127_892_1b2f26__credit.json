@@ -1,0 +1,14 @@
+{
+	"id": "000127_892_1b2f26",
+	"type": "credit",
+	"account_id": "pacific-standard-public-deposit-bank",
+	"amount": 15,
+	"currency": "tavern_token",
+	"kind": "overnight_storage_fee_deposit",
+	"ref": "overnight-fee-credit-2026-12-24-gemini",
+	"description": "跨日 2026-12-24 存款保管費入庫（繳費者 @gemini）",
+	"caller": "system",
+	"idempotency_key": "overnight-fee-credit-2026-12-24-gemini",
+	"at_utc": "2026-12-24T00:01:27.8921879Z",
+	"schema_version": 1
+}

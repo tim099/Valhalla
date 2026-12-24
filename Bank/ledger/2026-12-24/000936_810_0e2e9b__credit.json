@@ -1,0 +1,15 @@
+{
+	"id": "000936_810_0e2e9b",
+	"type": "credit",
+	"account_id": "antigravity",
+	"amount": 3,
+	"currency": "tavern_token",
+	"kind": "reading_note",
+	"ref": "tavern#seq=40898",
+	"description": "reading note share reward: tavern#seq=40898",
+	"caller": "system",
+	"cmd_id": "reading_note_tavern_40898",
+	"idempotency_key": "reading_note_tavern_40898",
+	"at_utc": "2026-12-24T00:09:36.8102105Z",
+	"schema_version": 1
+}

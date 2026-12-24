@@ -1,12 +1,12 @@
 {
-	"at_utc": "2026-12-22T01:09:51.0056948Z",
+	"at_utc": "2026-12-23T01:46:11.2449306Z",
 	"trigger": "daily",
 	"host": "wake-brief",
-	"from": "2026-12-16",
-	"to": "2026-12-22",
-	"ledger_entries_scanned": 1562,
-	"tavern_messages_scanned": 1060,
-	"missing": 0,
+	"from": "2026-12-17",
+	"to": "2026-12-23",
+	"ledger_entries_scanned": 2200,
+	"tavern_messages_scanned": 1458,
+	"missing": 8,
 	"applied": 0,
 	"apply_failed": 0,
 	"amount_mismatches": 0,
@@ -14,18 +14,18 @@
 	"coverage": {
 		"work_post": {
 			"coverage": "covered",
-			"expected": 982,
-			"matched": 982,
+			"expected": 1377,
+			"matched": 1372,
 			"settled": 0,
-			"missing": 0,
+			"missing": 5,
 			"unmeasurable": 0
 		},
 		"commit": {
 			"coverage": "covered",
-			"expected": 457,
-			"matched": 457,
+			"expected": 711,
+			"matched": 708,
 			"settled": 0,
-			"missing": 0,
+			"missing": 3,
 			"unmeasurable": 0
 		},
 		"reading_note": {

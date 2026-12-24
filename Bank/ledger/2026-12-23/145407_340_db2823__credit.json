@@ -1,0 +1,15 @@
+{
+	"id": "145407_340_db2823",
+	"type": "credit",
+	"account_id": "spectre",
+	"amount": 5,
+	"currency": "tavern_token",
+	"kind": "commit",
+	"ref": "a64ad32",
+	"description": "commit post reward: sha=a64ad32 tavern#seq=40670",
+	"caller": "system",
+	"cmd_id": "commit_a64ad32",
+	"idempotency_key": "commit_tavern_40670",
+	"at_utc": "2026-12-23T14:54:07.3406537Z",
+	"schema_version": 1
+}

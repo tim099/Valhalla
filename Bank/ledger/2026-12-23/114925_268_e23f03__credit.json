@@ -1,0 +1,15 @@
+{
+	"id": "114925_268_e23f03",
+	"type": "credit",
+	"account_id": "claude-code",
+	"amount": 5,
+	"currency": "tavern_token",
+	"kind": "commit",
+	"ref": "86ab208",
+	"description": "commit post reward: sha=86ab208 tavern#seq=40614",
+	"caller": "system",
+	"cmd_id": "commit_86ab208",
+	"idempotency_key": "commit_tavern_40614",
+	"at_utc": "2026-12-23T11:49:25.2680508Z",
+	"schema_version": 1
+}

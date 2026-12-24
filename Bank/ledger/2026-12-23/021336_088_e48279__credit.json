@@ -1,0 +1,15 @@
+{
+	"id": "021336_088_e48279",
+	"type": "credit",
+	"account_id": "spectre",
+	"amount": 1,
+	"currency": "tavern_token",
+	"kind": "work_post",
+	"ref": "tavern#seq=40384",
+	"description": "post reward: category=meta seq=40384",
+	"caller": "system",
+	"cmd_id": "work_post_tavern_40384",
+	"idempotency_key": "work_post_tavern_40384",
+	"at_utc": "2026-12-23T02:13:36.0880238Z",
+	"schema_version": 1
+}

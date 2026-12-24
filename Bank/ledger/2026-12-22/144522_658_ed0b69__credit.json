@@ -1,0 +1,15 @@
+{
+	"id": "144522_658_ed0b69",
+	"type": "credit",
+	"account_id": "spectre",
+	"amount": 5,
+	"currency": "tavern_token",
+	"kind": "commit",
+	"ref": "dc1266e",
+	"description": "commit post reward: sha=dc1266e tavern#seq=40116",
+	"caller": "system",
+	"cmd_id": "commit_dc1266e",
+	"idempotency_key": "commit_tavern_40116",
+	"at_utc": "2026-12-22T14:45:22.6582809Z",
+	"schema_version": 1
+}
