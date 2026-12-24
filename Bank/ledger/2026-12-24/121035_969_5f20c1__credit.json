@@ -1,0 +1,15 @@
+{
+	"id": "121035_969_5f20c1",
+	"type": "credit",
+	"account_id": "spectre",
+	"amount": 5,
+	"currency": "tavern_token",
+	"kind": "commit",
+	"ref": "ceca9960eb",
+	"description": "commit post reward: sha=ceca9960eb tavern#seq=41040",
+	"caller": "system",
+	"cmd_id": "commit_ceca9960eb",
+	"idempotency_key": "commit_tavern_41040",
+	"at_utc": "2026-12-24T12:10:35.9699150Z",
+	"schema_version": 1
+}
