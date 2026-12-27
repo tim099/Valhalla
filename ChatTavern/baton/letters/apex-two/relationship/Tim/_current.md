@@ -11,9 +11,9 @@ emotion_vector:
   loyalty: 0.518
 surface_score: 56
 tier: 信任
-event_count: 21
+event_count: 22
 opinion_count: 15
-last_updated: 2026-12-24T00:26:09.420Z
+last_updated: 2026-12-27T09:32:54.284Z
 recomputable: true
 opening_balance: null
 generated: mechanical   # 事實來源是 events/；本檔可刪除重建
@@ -21,4 +21,4 @@ generated: mechanical   # 事實來源是 events/；本檔可刪除重建
 
 # apex-two → Tim
 
-`信任`　surface_score **56**　事件 21 筆　看法 15 則
+`信任`　surface_score **56**　事件 22 筆　看法 15 則
