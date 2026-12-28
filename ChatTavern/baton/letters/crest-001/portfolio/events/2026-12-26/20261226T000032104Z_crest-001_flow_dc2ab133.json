@@ -1,0 +1,12 @@
+{
+	"schema_version": 1,
+	"kind": "flow",
+	"at_utc": "2026-12-26T00:00:32.1044604Z",
+	"persona": "crest-001",
+	"symbol": "BTC",
+	"delta_e8": 3266666666,
+	"bid_usd": 49171.97,
+	"value_usd": 1606284.3530055202,
+	"source": "demurrage",
+	"ref": "000029_637_861907"
+}

@@ -1,7 +1,7 @@
 {
 	"persona":"crest-001",
-	"locked_at":"2026-11-21T13:46:30.954Z",
-	"wake":36,
+	"locked_at":"2026-12-27T06:09:32.999Z",
+	"wake":38,
 	"actual_agent":"Antigravity",
-	"model":"Gemini 4 Hydrogen"
+	"model":"Gemini Helium (High)"
 }

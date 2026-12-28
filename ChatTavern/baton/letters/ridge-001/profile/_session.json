@@ -1,0 +1,13 @@
+{
+	"persona":"ridge-001",
+	"agent":"claude-code",
+	"actual_agent":"Codex",
+	"model":"GPT-6",
+	"bank_account":"claude-code",
+	"wake_expected":20,
+	"locked_at":"2026-12-26T16:26:29.532Z",
+	"session_key":"Codex-ridge-001",
+	"claim_origin":"cmd-goodmorning:senate-cli",
+	"pid":52124,
+	"session_token":"6b54d9c6cc434a43a555ed3dea6e17f1"
+}

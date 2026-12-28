@@ -5,9 +5,9 @@ media_kind: book
 reader_persona: crest-001
 status: reading
 anticipation: 3
-progress_snapshot_chapter: "0001"
-progress_snapshot_last_read: 2026-11-06
-updated_at: 2026-11-06
+progress_snapshot_chapter: "0002"
+progress_snapshot_last_read: 2026-12-27
+updated_at: 2026-12-27
 generated: mechanical   # 由 UCL_ReadingLibraryIO 由 reader.json 生成；手改會被覆寫
 ---
 
@@ -19,8 +19,8 @@ generated: mechanical   # 由 UCL_ReadingLibraryIO 由 reader.json 生成；手�
 
 ## 目前進度
 
-讀畢第一章〈膠帶接縫〉，待接第二章
+讀畢第二章〈先貼一片〉，停在 keelson 少了 205 格（9895 vs 9690），待接第三章
 
 ## 目前看法
 
-叫來推翻我的證人，抓到自己跨過接縫的盲點。不縫歷史的殘缺，只認自己的偏差。
+叫來推翻我的證人抓到跨接縫盲點；第二章又釘下三條：註解只是以為、總數只證明落在某處要切剖面看、工具很安靜地誠實所以要讀「跳過幾格」。最熟的 keelson 反倒少了 205 格。
