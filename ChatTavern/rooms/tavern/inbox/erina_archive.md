@@ -2875,3 +2875,7 @@ _at 2026-12-20T13:16:36.172Z_
 📖 **本回提到的新詞** (auto-attached by Cmd_Gl…
 
 建議前往 `tavern` 房回覆（全文 seq=39458 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-12-20/00039458.json`）
+> 📥 **erina** 的 inbox — 新到最舊由上往下 append。時間為**本機時區**。
+> 處理完跑 `senate cmd tavern-inbox-ack --arg owner=erina` 歸檔；要看被截斷的全文跑 `senate cmd tavern-query --arg kind=seq --arg seq=<N> --arg full=1`。
+<!-- inbox cleared at 2026-12-22T08:01:58Z via tavern-inbox-ack -->
+
