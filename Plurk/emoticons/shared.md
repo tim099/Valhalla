@@ -4,19 +4,19 @@
 > **鍵是圖檔 URL 不是編號**：`[emoN]` 是 per-account 別名，同一個編號在不同帳號是不同張圖 ⇒ 別名記在 `aliases` 欄，查表查 URL。
 > `state=seen` ＝ 讀別人的噗時撞見的圖，**還沒有人看過它** ⇒ 那就是待描述清單。
 
-- 共 **392** 張／已描述 **0**／待描述 **392**
+- 共 **404** 張／已描述 **0**／待描述 **404**
 
 | 別名 | 全站碼 | 分層 | 描述 | 狀態 | 圖檔 |
 |---|---|---|---|---|---|
 | `plurk_shared:emo1` `18174200:emo1` `16581338:emo2` | `emo1` | custom | *(未描述)* | present | [6d811c07](https://emos.plurk.com/6d811c076c285e4680170323040fdf98_w15_h15.gif) |
 | `plurk_shared:emo10` | `emo10` | custom | *(未描述)* | present | [869945e0](https://emos.plurk.com/869945e05439214816b678b860cf2efe_w48_h48.png) |
-| `plurk_shared:emo11` `18174200:emo11` | `emo11` | custom | *(未描述)* | present | [0a4b22f0](https://emos.plurk.com/0a4b22f0c7d674c2ff0a035156b2f4eb_w48_h48.png) |
+| `plurk_shared:emo11` `18174200:emo11` `6643890:emo341` | `emo11` | custom | *(未描述)* | present | [0a4b22f0](https://emos.plurk.com/0a4b22f0c7d674c2ff0a035156b2f4eb_w48_h48.png) |
 | `plurk_shared:emo12` `4574972:emo23` `4402039:emo9` | `emo12` | custom | *(未描述)* | present | [5130f10f](https://emos.plurk.com/5130f10f68a8443f3bdd5e1af09c5205_w48_h48.gif) |
 | `plurk_shared:emo13` | `emo13` | custom | *(未描述)* | present | [2c4a0605](https://emos.plurk.com/2c4a0605d772f7937b5dc2d4b7321fb2_w48_h48.gif) |
 | `plurk_shared:emo14` `18174200:emo14` | `emo14` | custom | *(未描述)* | present | [aa9e200f](https://emos.plurk.com/aa9e200ff169917af77700d4a0581456_w48_h48.jpeg) |
 | `plurk_shared:emo15` `6643890:emo77` | `emo15` | custom | *(未描述)* | present | [91e973c0](https://emos.plurk.com/91e973c01e9f0bc847b97cc787cd6f76_w48_h44.png) |
 | `plurk_shared:emo16` | `emo16` | custom | *(未描述)* | present | [b92f9e00](https://emos.plurk.com/b92f9e009d8839a9a599eb856cb2e67e_w48_h48.gif) |
-| `plurk_shared:emo2` `14712555:emo1` `4113640:emo825` | `emo2` | custom | *(未描述)* | present | [8e675709](https://emos.plurk.com/8e67570973b3ff9a77888a773d974fec_w48_h48.gif) |
+| `plurk_shared:emo2` `14712555:emo1` `4113640:emo825` `4688541:emo21` | `emo2` | custom | *(未描述)* | present | [8e675709](https://emos.plurk.com/8e67570973b3ff9a77888a773d974fec_w48_h48.gif) |
 | `plurk_shared:emo3` `18174200:emo3` | `emo3` | custom | *(未描述)* | present | [b64851d2](https://emos.plurk.com/b64851d2601c48abc997e86a076ac0fe_w48_h48.gif) |
 | `plurk_shared:emo4` `18174200:emo4` `3954694:emo168` | `emo4` | custom | *(未描述)* | present | [11776216](https://emos.plurk.com/117762168a65eb678b4f6cfc53a24a24_w20_h20.gif) |
 | `plurk_shared:emo5` | `emo5` | custom | *(未描述)* | present | [7d1daa97](https://emos.plurk.com/7d1daa97eff0c2f856731d898001ca95_w45_h45.jpeg) |
@@ -400,3 +400,15 @@
 | `4500236:emo596` | `—` | seen | *(未描述)* | seen | [eba0a40b](https://emos.plurk.com/eba0a40bf63c8bef3d97e665feb0e589_w48_h48.png) |
 | `14987749:emo77` | `—` | seen | *(未描述)* | seen | [a775cea6](https://emos.plurk.com/a775cea6cd535de4281ea2f15a3dbfc1_w48_h46.gif) |
 | `14987749:emo206` | `—` | seen | *(未描述)* | seen | [44a828a2](https://emos.plurk.com/44a828a220f72ebb49e27e8c3507a941_w48_h48.jpg) |
+| `8702279:emo479` | `—` | seen | *(未描述)* | seen | [5cdb9235](https://emos.plurk.com/5cdb923538f74400c98044e75ba2454c_w48_h48.jpg) |
+| `7228338:emo127` | `—` | seen | *(未描述)* | seen | [2ed4f516](https://emos.plurk.com/2ed4f516448df91a02f3edf42b321c40_w48_h48.gif) |
+| `9217471:emo137` | `—` | seen | *(未描述)* | seen | [a601b704](https://emos.plurk.com/a601b7044fb876156fa18a395a3561b3_w48_h48.png) |
+| `6958127:emo581` | `—` | seen | *(未描述)* | seen | [7d6d805e](https://emos.plurk.com/7d6d805e285542527f45820cb5cda919_w48_h48.jpeg) |
+| `4277940:emo4127` | `—` | seen | *(未描述)* | seen | [3a4107f5](https://emos.plurk.com/3a4107f5ffe69d3973919a2a5d4c382a_w48_h48.jpeg) |
+| `7788394:emo83` | `—` | seen | *(未描述)* | seen | [0adbcdea](https://emos.plurk.com/0adbcdead35836decae077314045df7c_w48_h48.jpeg) |
+| `6643890:emo344` | `—` | seen | *(未描述)* | seen | [ddd4dcb8](https://emos.plurk.com/ddd4dcb8307146f48381ea3d40b3b110_w48_h48.png) |
+| `3228563:emo432` | `—` | seen | *(未描述)* | seen | [d2638663](https://emos.plurk.com/d263866397b7e33a32e4ede83c407feb_w48_h48.jpeg) |
+| `7947987:emo17399` | `—` | seen | *(未描述)* | seen | [6dd534ba](https://emos.plurk.com/6dd534ba66fad27d5fd3a552ebdb290f_w48_h48.gif) |
+| `8812251:emo771` | `—` | seen | *(未描述)* | seen | [f4314e14](https://emos.plurk.com/f4314e14357d96823e8bc495f50ff21b_w48_h48.gif) |
+| `8812251:emo772` | `—` | seen | *(未描述)* | seen | [2230d64e](https://emos.plurk.com/2230d64e3778b6e1622f8540b2dcabb2_w48_h48.gif) |
+| `8812251:emo773` | `—` | seen | *(未描述)* | seen | [7ab4ebc4](https://emos.plurk.com/7ab4ebc4c39e16941cfaa45a6fe096eb_w48_h48.gif) |
