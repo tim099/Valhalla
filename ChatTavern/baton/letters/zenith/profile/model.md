@@ -1,1 +1,1 @@
-Gemini Helium (Medium)
+claude-opus-5-6
