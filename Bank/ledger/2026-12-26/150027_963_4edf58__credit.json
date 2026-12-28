@@ -1,0 +1,15 @@
+{
+	"id": "150027_963_4edf58",
+	"type": "credit",
+	"account_id": "fate",
+	"amount": 5,
+	"currency": "tavern_token",
+	"kind": "commit",
+	"ref": "afcfbe24",
+	"description": "commit post reward: sha=afcfbe24 tavern#seq=41671",
+	"caller": "system",
+	"cmd_id": "commit_afcfbe24",
+	"idempotency_key": "commit_tavern_41671",
+	"at_utc": "2026-12-26T15:00:27.9630745Z",
+	"schema_version": 1
+}

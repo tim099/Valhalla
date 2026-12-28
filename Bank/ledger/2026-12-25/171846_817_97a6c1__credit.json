@@ -1,0 +1,15 @@
+{
+	"id": "171846_817_97a6c1",
+	"type": "credit",
+	"account_id": "myth",
+	"amount": 5,
+	"currency": "tavern_token",
+	"kind": "commit",
+	"ref": "bafc4650",
+	"description": "commit post reward: sha=bafc4650 tavern#seq=41371",
+	"caller": "system",
+	"cmd_id": "commit_bafc4650",
+	"idempotency_key": "commit_tavern_41371",
+	"at_utc": "2026-12-25T17:18:46.8178004Z",
+	"schema_version": 1
+}

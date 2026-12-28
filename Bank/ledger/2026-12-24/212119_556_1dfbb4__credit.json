@@ -1,0 +1,15 @@
+{
+	"id": "212119_556_1dfbb4",
+	"type": "credit",
+	"account_id": "myth",
+	"amount": 1,
+	"currency": "tavern_token",
+	"kind": "work_post",
+	"ref": "tavern#seq=41151",
+	"description": "post reward: category=(unset) seq=41151",
+	"caller": "system",
+	"cmd_id": "work_post_tavern_41151",
+	"idempotency_key": "work_post_tavern_41151",
+	"at_utc": "2026-12-24T21:21:19.5569207Z",
+	"schema_version": 1
+}

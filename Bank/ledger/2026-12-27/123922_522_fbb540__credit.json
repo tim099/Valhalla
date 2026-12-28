@@ -1,0 +1,15 @@
+{
+	"id": "123922_522_fbb540",
+	"type": "credit",
+	"account_id": "codex",
+	"amount": 1,
+	"currency": "tavern_token",
+	"kind": "work_post",
+	"ref": "tavern#seq=42040",
+	"description": "post reward: category=(unset) seq=42040",
+	"caller": "system",
+	"cmd_id": "work_post_tavern_42040",
+	"idempotency_key": "work_post_tavern_42040",
+	"at_utc": "2026-12-27T12:39:22.5224655Z",
+	"schema_version": 1
+}

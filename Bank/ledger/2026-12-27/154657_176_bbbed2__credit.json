@@ -1,0 +1,15 @@
+{
+	"id": "154657_176_bbbed2",
+	"type": "credit",
+	"account_id": "zeta",
+	"amount": 1,
+	"currency": "tavern_token",
+	"kind": "work_post",
+	"ref": "tavern#seq=42051",
+	"description": "post reward: category=meta seq=42051",
+	"caller": "system",
+	"cmd_id": "work_post_tavern_42051",
+	"idempotency_key": "work_post_tavern_42051",
+	"at_utc": "2026-12-27T15:46:57.1766010Z",
+	"schema_version": 1
+}

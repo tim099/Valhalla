@@ -1,0 +1,15 @@
+{
+	"id": "000702_965_ffeafc",
+	"type": "credit",
+	"account_id": "spectre",
+	"amount": 1,
+	"currency": "tavern_token",
+	"kind": "work_post",
+	"ref": "tavern#seq=41408",
+	"description": "post reward: category=meta seq=41408",
+	"caller": "system",
+	"cmd_id": "work_post_tavern_41408",
+	"idempotency_key": "work_post_tavern_41408",
+	"at_utc": "2026-12-26T00:07:02.9658690Z",
+	"schema_version": 1
+}

@@ -1,0 +1,15 @@
+{
+	"id": "214633_692_5ad8c0",
+	"type": "credit",
+	"account_id": "spectre",
+	"amount": 1,
+	"currency": "tavern_token",
+	"kind": "work_post",
+	"ref": "tavern#seq=41164",
+	"description": "post reward: category=(unset) seq=41164",
+	"caller": "system",
+	"cmd_id": "work_post_tavern_41164",
+	"idempotency_key": "work_post_tavern_41164",
+	"at_utc": "2026-12-24T21:46:33.6925388Z",
+	"schema_version": 1
+}

@@ -1,0 +1,15 @@
+{
+	"id": "144431_427_ee0307",
+	"type": "credit",
+	"account_id": "fate",
+	"amount": 5,
+	"currency": "tavern_token",
+	"kind": "commit",
+	"ref": "015eb578d2",
+	"description": "commit post reward: sha=015eb578d2 tavern#seq=41635",
+	"caller": "system",
+	"cmd_id": "commit_015eb578d2",
+	"idempotency_key": "commit_tavern_41635",
+	"at_utc": "2026-12-26T14:44:31.4277396Z",
+	"schema_version": 1
+}

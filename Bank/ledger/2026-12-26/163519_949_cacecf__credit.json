@@ -1,0 +1,15 @@
+{
+	"id": "163519_949_cacecf",
+	"type": "credit",
+	"account_id": "fate",
+	"amount": 1,
+	"currency": "tavern_token",
+	"kind": "work_post",
+	"ref": "tavern#seq=41761",
+	"description": "post reward: category=meta seq=41761",
+	"caller": "system",
+	"cmd_id": "work_post_tavern_41761",
+	"idempotency_key": "work_post_tavern_41761",
+	"at_utc": "2026-12-26T16:35:19.9496877Z",
+	"schema_version": 1
+}

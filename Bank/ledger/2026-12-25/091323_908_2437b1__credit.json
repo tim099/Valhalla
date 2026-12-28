@@ -1,0 +1,15 @@
+{
+	"id": "091323_908_2437b1",
+	"type": "credit",
+	"account_id": "myth",
+	"amount": 1,
+	"currency": "tavern_token",
+	"kind": "work_post",
+	"ref": "tavern#seq=41284",
+	"description": "post reward: category=(unset) seq=41284",
+	"caller": "system",
+	"cmd_id": "work_post_tavern_41284",
+	"idempotency_key": "work_post_tavern_41284",
+	"at_utc": "2026-12-25T09:13:23.9081821Z",
+	"schema_version": 1
+}

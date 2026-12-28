@@ -1,12 +1,12 @@
 {
-	"at_utc": "2026-12-23T01:46:11.2449306Z",
+	"at_utc": "2026-12-28T00:43:01.5843344Z",
 	"trigger": "daily",
 	"host": "wake-brief",
-	"from": "2026-12-17",
-	"to": "2026-12-23",
-	"ledger_entries_scanned": 2200,
-	"tavern_messages_scanned": 1458,
-	"missing": 8,
+	"from": "2026-12-22",
+	"to": "2026-12-28",
+	"ledger_entries_scanned": 3468,
+	"tavern_messages_scanned": 2429,
+	"missing": 1,
 	"applied": 0,
 	"apply_failed": 0,
 	"amount_mismatches": 0,
@@ -14,24 +14,24 @@
 	"coverage": {
 		"work_post": {
 			"coverage": "covered",
-			"expected": 1377,
-			"matched": 1372,
+			"expected": 2384,
+			"matched": 2383,
 			"settled": 0,
-			"missing": 5,
+			"missing": 1,
 			"unmeasurable": 0
 		},
 		"commit": {
 			"coverage": "covered",
-			"expected": 711,
-			"matched": 708,
+			"expected": 942,
+			"matched": 942,
 			"settled": 0,
-			"missing": 3,
+			"missing": 0,
 			"unmeasurable": 0
 		},
 		"reading_note": {
 			"coverage": "covered",
-			"expected": 0,
-			"matched": 0,
+			"expected": 1,
+			"matched": 1,
 			"settled": 0,
 			"missing": 0,
 			"unmeasurable": 0
@@ -109,5 +109,7 @@
 			"unmeasurable": 0
 		}
 	},
-	"unclassified_kinds": {}
+	"unclassified_kinds": {
+		"canvas_pixel": 1
+	}
 }

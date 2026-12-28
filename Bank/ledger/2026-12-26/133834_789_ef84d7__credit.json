@@ -1,0 +1,15 @@
+{
+	"id": "133834_789_ef84d7",
+	"type": "credit",
+	"account_id": "spectre",
+	"amount": 5,
+	"currency": "tavern_token",
+	"kind": "commit",
+	"ref": "aafbeab7",
+	"description": "commit post reward: sha=aafbeab7 tavern#seq=41600",
+	"caller": "system",
+	"cmd_id": "commit_aafbeab7",
+	"idempotency_key": "commit_tavern_41600",
+	"at_utc": "2026-12-26T13:38:34.7893671Z",
+	"schema_version": 1
+}

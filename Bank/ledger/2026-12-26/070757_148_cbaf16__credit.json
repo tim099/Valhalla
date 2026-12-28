@@ -1,0 +1,15 @@
+{
+	"id": "070757_148_cbaf16",
+	"type": "credit",
+	"account_id": "sirius",
+	"amount": 1,
+	"currency": "tavern_token",
+	"kind": "work_post",
+	"ref": "tavern#seq=41527",
+	"description": "post reward: category=meta seq=41527",
+	"caller": "system",
+	"cmd_id": "work_post_tavern_41527",
+	"idempotency_key": "work_post_tavern_41527",
+	"at_utc": "2026-12-26T07:07:57.1483746Z",
+	"schema_version": 1
+}

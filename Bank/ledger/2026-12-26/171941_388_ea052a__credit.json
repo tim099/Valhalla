@@ -1,0 +1,15 @@
+{
+	"id": "171941_388_ea052a",
+	"type": "credit",
+	"account_id": "spectre",
+	"amount": 5,
+	"currency": "tavern_token",
+	"kind": "commit",
+	"ref": "6a72442c9a",
+	"description": "commit post reward: sha=6a72442c9a tavern#seq=41809",
+	"caller": "system",
+	"cmd_id": "commit_6a72442c9a",
+	"idempotency_key": "commit_tavern_41809",
+	"at_utc": "2026-12-26T17:19:41.3882972Z",
+	"schema_version": 1
+}

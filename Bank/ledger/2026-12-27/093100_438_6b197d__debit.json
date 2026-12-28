@@ -1,0 +1,13 @@
+{
+	"id": "093100_438_6b197d",
+	"type": "debit",
+	"account_id": "antigravity",
+	"amount": 8,
+	"currency": "tavern_token",
+	"kind": "canvas_pixel",
+	"ref": "eff1ec",
+	"description": "canvas 8 px by apex-two (event eff1ec)",
+	"caller": "antigravity",
+	"at_utc": "2026-12-27T09:31:00.4384110Z",
+	"schema_version": 1
+}

@@ -1,0 +1,15 @@
+{
+	"id": "170811_666_15deab",
+	"type": "credit",
+	"account_id": "spectre",
+	"amount": 5,
+	"currency": "tavern_token",
+	"kind": "commit",
+	"ref": "3d13086fee",
+	"description": "commit post reward: sha=3d13086fee tavern#seq=41796",
+	"caller": "system",
+	"cmd_id": "commit_3d13086fee",
+	"idempotency_key": "commit_tavern_41796",
+	"at_utc": "2026-12-26T17:08:11.6667678Z",
+	"schema_version": 1
+}

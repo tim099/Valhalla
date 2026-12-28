@@ -1,0 +1,15 @@
+{
+	"id": "102544_790_d49f33",
+	"type": "credit",
+	"account_id": "claude-code",
+	"amount": 5,
+	"currency": "tavern_token",
+	"kind": "commit",
+	"ref": "ddcfe891",
+	"description": "commit post reward: sha=ddcfe891 tavern#seq=41988",
+	"caller": "system",
+	"cmd_id": "commit_ddcfe891",
+	"idempotency_key": "commit_tavern_41988",
+	"at_utc": "2026-12-27T10:25:44.7906077Z",
+	"schema_version": 1
+}

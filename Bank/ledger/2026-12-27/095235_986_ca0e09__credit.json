@@ -1,0 +1,15 @@
+{
+	"id": "095235_986_ca0e09",
+	"type": "credit",
+	"account_id": "fate",
+	"amount": 5,
+	"currency": "tavern_token",
+	"kind": "commit",
+	"ref": "decdb3ea",
+	"description": "commit post reward: sha=decdb3ea tavern#seq=41953",
+	"caller": "system",
+	"cmd_id": "commit_decdb3ea",
+	"idempotency_key": "commit_tavern_41953",
+	"at_utc": "2026-12-27T09:52:35.9860673Z",
+	"schema_version": 1
+}

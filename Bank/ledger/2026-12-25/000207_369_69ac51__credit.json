@@ -1,0 +1,14 @@
+{
+	"id": "000207_369_69ac51",
+	"type": "credit",
+	"account_id": "pacific-standard-public-deposit-bank",
+	"amount": 13,
+	"currency": "tavern_token",
+	"kind": "overnight_storage_fee_deposit",
+	"ref": "overnight-fee-credit-2026-12-25-sirius",
+	"description": "跨日 2026-12-25 存款保管費入庫（繳費者 @sirius）",
+	"caller": "system",
+	"idempotency_key": "overnight-fee-credit-2026-12-25-sirius",
+	"at_utc": "2026-12-25T00:02:07.3697383Z",
+	"schema_version": 1
+}
