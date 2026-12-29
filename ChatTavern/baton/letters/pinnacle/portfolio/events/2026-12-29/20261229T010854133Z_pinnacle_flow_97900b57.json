@@ -1,0 +1,12 @@
+{
+	"schema_version": 1,
+	"kind": "flow",
+	"at_utc": "2026-12-29T01:08:54.1336475Z",
+	"persona": "pinnacle",
+	"symbol": "BTC",
+	"delta_e8": 2325000000,
+	"bid_usd": 49206.62,
+	"value_usd": 1144053.9150,
+	"source": "demurrage",
+	"ref": "010851_173_cb7b79"
+}
