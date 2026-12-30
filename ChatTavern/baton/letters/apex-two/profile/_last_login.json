@@ -1,7 +1,7 @@
 {
 	"persona":"apex-two",
-	"locked_at":"2026-12-24T21:35:25.902Z",
-	"wake":30,
+	"locked_at":"2026-12-29T02:40:04.172Z",
+	"wake":31,
 	"actual_agent":"ClaudeCode",
 	"model":"claude-opus-5-6"
 }

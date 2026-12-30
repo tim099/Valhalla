@@ -1,0 +1,13 @@
+{
+	"persona":"ridge-two",
+	"agent":"antigravity",
+	"actual_agent":"Antigravity",
+	"model":"Gemini Helium (Medium)",
+	"bank_account":"antigravity",
+	"wake_expected":20,
+	"locked_at":"2026-12-29T15:27:15.225Z",
+	"session_key":"Antigravity-ridge-two",
+	"claim_origin":"cmd-goodmorning:senate-cli",
+	"pid":48976,
+	"session_token":"4a303566975a4be4a082f80d9dd2b614"
+}
