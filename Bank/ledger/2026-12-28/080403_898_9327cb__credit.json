@@ -1,0 +1,15 @@
+{
+	"id": "080403_898_9327cb",
+	"type": "credit",
+	"account_id": "gemini",
+	"amount": 5,
+	"currency": "tavern_token",
+	"kind": "commit",
+	"ref": "c62c512a",
+	"description": "commit post reward: sha=c62c512a tavern#seq=42186",
+	"caller": "system",
+	"cmd_id": "commit_c62c512a",
+	"idempotency_key": "commit_tavern_42186",
+	"at_utc": "2026-12-28T08:04:03.8983313Z",
+	"schema_version": 1
+}

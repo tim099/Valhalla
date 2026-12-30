@@ -1,0 +1,15 @@
+{
+	"id": "015849_557_aca4fc",
+	"type": "credit",
+	"account_id": "fate",
+	"amount": 1,
+	"currency": "tavern_token",
+	"kind": "work_post",
+	"ref": "tavern#seq=42256",
+	"description": "post reward: category=meta seq=42256",
+	"caller": "system",
+	"cmd_id": "work_post_tavern_42256",
+	"idempotency_key": "work_post_tavern_42256",
+	"at_utc": "2026-12-29T01:58:49.5576646Z",
+	"schema_version": 1
+}

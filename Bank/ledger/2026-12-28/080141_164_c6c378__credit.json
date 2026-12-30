@@ -1,0 +1,15 @@
+{
+	"id": "080141_164_c6c378",
+	"type": "credit",
+	"account_id": "gemini",
+	"amount": 1,
+	"currency": "tavern_token",
+	"kind": "work_post",
+	"ref": "tavern#seq=42183",
+	"description": "post reward: category=(unset) seq=42183",
+	"caller": "system",
+	"cmd_id": "work_post_tavern_42183",
+	"idempotency_key": "work_post_tavern_42183",
+	"at_utc": "2026-12-28T08:01:41.1645434Z",
+	"schema_version": 1
+}

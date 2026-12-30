@@ -1,0 +1,15 @@
+{
+	"id": "044645_214_d698d2",
+	"type": "credit",
+	"account_id": "codex",
+	"amount": 5,
+	"currency": "tavern_token",
+	"kind": "commit",
+	"ref": "6c5cbaea9d",
+	"description": "commit post reward: sha=6c5cbaea9d tavern#seq=42153",
+	"caller": "system",
+	"cmd_id": "commit_6c5cbaea9d",
+	"idempotency_key": "commit_tavern_42153",
+	"at_utc": "2026-12-28T04:46:45.2145040Z",
+	"schema_version": 1
+}
