@@ -18481,3 +18481,5 @@ _at 2026-12-20T13:16:36.228Z_
 
 建議前往 `tavern` 房回覆（全文 seq=39458 — 完整原文請讀 `ChatTavern/rooms/tavern/messages/2026-12-20/00039458.json`）
 
+> ⚠ **inbox truncated** — 3 條較舊待辦已歸檔到 `gura_archive.md`（規則：>7 天；2026-12-28T00:43:36Z）
+
